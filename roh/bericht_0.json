@@ -3,10 +3,18 @@
  "kerne": 4,
  "torch": "2.16.0+cpu",
  "zeilen": {
-  "kv_kunrad3_1": {
-   "ton": 7.12,
-   "zeit": 74.9
+  "kx_bbc7c564_1": {
+   "ton": 1.92,
+   "zeit": 26.8
+  },
+  "kx_413e44b1_1": {
+   "ton": 0.96,
+   "zeit": 17.1
+  },
+  "kx_50f052cf_1": {
+   "ton": 5.36,
+   "zeit": 57.7
   }
  },
- "laden_entwurf": 24
+ "laden_klon": 24
 }
