@@ -1,13 +1,135 @@
-===== microsoft/TRELLIS.2 zeig
+===== hirsch_trellis2 microsoft/TRELLIS.2
 Loaded as API: https://microsoft-trellis-2.hf.space
-{"named_endpoints": {"/start_session": {"parameters": [], "returns": [], "description": ""}, "/preprocess_image": {"parameters": [{"label": "Image Prompt", "parameter_name": "input", "parameter_has_default": false, "parameter_default": null, "type": {"properties": {"path": {"anyOf": [{"type": "string"}, {"type": "null"}], "default": null, "description": "Path to a local file", "title": "Path"}, "url": {"anyOf": [{"type": "string"}, {"type": "null"}], "default": null, "description": "Publicly available url or base64 encoded image", "title": "Url"}, "size": {"anyOf": [{"type": "integer"}, {"type": "null"}], "default": null, "description": "Size of image in bytes", "title": "Size"}, "orig_name": {"anyOf": [{"type": "string"}, {"type": "null"}], "default": null, "description": "Original filename", "title": "Orig Name"}, "mime_type": {"anyOf": [{"type": "string"}, {"type": "null"}], "default": null, "description": "mime type of image", "title": "Mime Type"}, "is_stream": {"default": false, "description": "Can always be set to False", "title": "Is Stream", "type": "boolean"}, "meta": {"additionalProperties": true, "default": {"_type": "gradio.FileData"}, "title": "Meta", "type": "object"}}, "title": "ImageData", "type": "object", "additional_description": "For input, either path or url must be provided. For output, path is always provided."}, "python_type": {"type": "dict(path: str | None (Path to a local file), url: str | None (Publicly available url or base64 encoded image), size: int | None (Size of image in bytes), orig_name: str | None (Original filename), mime_type: str | None (mime type of image), is_stream: bool (Can always be set to False), meta: dict(str, Any))", "description": "For input, either path or url must be provided. For output, path is always provided."}, "component": "Image", "example_input": {"path": "https://raw.githubusercontent.com/gradio-app/gradio/main/test/test_files/bus.png", "meta": {"_type": "gradio.FileData"}, "orig_name": "bus.png", "url": "https://raw.githubusercontent.com/gradio-app/gradio/main/test/test_files/bus.png"}}], "returns": [{"label": "Image Prompt", "type": {"properties": {"path": {"anyOf": [{"type": "string"}, {"type": "null"}], "default": null, "description": "Path to a local file", "title": "Path"}, "url": {"anyOf": [{"type": "string"}, {"type": "null"}], "default": null, "description": "Publicly available url or base64 encoded image", "title": "Url"}, "size": {"anyOf": [{"type": "integer"}, {"type": "null"}], "default": null, "description": "Size of image in bytes", "title": "Size"}, "orig_name": {"anyOf": [{"type": "string"}, {"type": "null"}], "default": null, "description": "Original filename", "title": "Orig Name"}, "mime_type": {"anyOf": [{"type": "string"}, {"type": "null"}], "default": null, "description": "mime type of image", "title": "Mime Type"}, "is_stream": {"default": false, "description": "Can always be set to False", "title": "Is Stream", "type": "boolean"}, "meta": {"additionalProperties": true, "default": {"_type": "gradio.FileData"}, "title": "Meta", "type": "object"}}, "title": "ImageData", "type": "object", "additional_description": "For input, either path or url must be provided. For output, path is always provided."}, "python_type": {"type": "dict(path: str | None (Path to a local file), url: str | None (Publicly available url or base64 encoded image), size: int | None (Size of image in bytes), orig_name: str | None (Original filename), mime_type: str | None (mime type of image), is_stream: bool (Can always be set to False), meta: dict(str, Any))", "description": ""}, "component": "Image"}], "description": "Preprocess the input image."}, "/start_generation": {"parameters": [{"label": "Randomize Seed", "parameter_name": "randomize_seed", "parameter_has_default": true, "parameter_default": true, "type": {"type": "boolean"}, "python_type": {"type": "bool", "description": ""}, "component": "Checkbox", "example_input": true}, {"label": "Seed", "parameter_name": "seed", "parameter_has_default": true, "parameter_default": 0, "type": {"type": "number", "description": "numeric value between 0 and 2147483647"}, "python_type": {"type": "float", "description": ""}, "component": "Slider", "example_input": 0}], "returns": [{"label": "Seed", "type": {"type": "number", "description": "numeric value between 0 and 2147483647"}, "python_type": {"type": "float", "description": "numeric value between 0 and 2147483647"}, "component": "Slider"}, {"label": "Download GLB", "type": {"$defs": {"FileDataMeta": {"properties": {"_type": {"const": "gradio.FileData", "title": "Type", "type": "string"}}, "required": ["_type"], "title": "FileDataMeta", "type": "object"}}, "properties": {"path": {"title": "Path", "type": "string"}, "url": {"anyOf": [{"type": "string"}, {"type": "null"}], "default": null, "title": "Url"}, "size": {"anyOf": [{"type": "integer"}, {"type": "null"}], "default": null, "title": "Size"}, "orig_name": {"anyOf": [{"type": "string"}, {"type": "null"}], "default": null, "title": "Orig Name"}, "mime_type": {"anyOf": [{"type": "string"}, {"type": "null"}], "default": null, "title": "Mime Type"}, "is_stream": {"default": false, "title": "Is Stream", "type": "boolean"}, "meta": {"$ref": "#/$defs/FileDataMeta"}}, "required": ["path"], "title": "FileData", "type": "object", "additional_description": "The FileData class is a subclass of the GradioModel class that represents a file object within a Gradio interface. It is used to store file data and metadata when a file is uploaded.\n\nAttributes:\n    path: The server file path where the file is stored.\n    url: The normalized server URL pointing to the file.\n    size: The size of the file in bytes.\n    orig_name: The original filename before upload.\n    mime_type: The MIME type of the file.\n    is_stream: Indicates whether the file is a stream.\n    meta: Additional metadata used internally (should not be changed)."}, "python_type": {"type": "filepath", "description": ""}, "component": "Downloadbutton"}], "description": ""}, "/generate_glb": {"parameters": [{"label": "Image Prompt", "parameter_name": "image", "parameter_has_default": false, "parameter_default": null, "type": {"properties": {"path": {"anyOf": [{"type": "string"}, {"type": "null"}], "default": null, "description": "Path to a local file", "title": "Path"}, "url": {"anyOf": [{"type": "string"}, {"type": "null"}], "default": null, "description": "Publicly available url or base64 encoded image", "title": "Url"}, "size": {"anyOf": [{"type": "integer"}, {"type": "null"}], "default": null, "description": "Size of image in bytes", "title": "Size"}, "orig_name": {"anyOf": [{"type": "string"}, {"type": "null"}], "default": null, "description": "Original filename", "title": "Orig Name"}, "mime_type": {"anyOf": [{"type": "string"}, {"type": "null"}], "default": null, "description": "mime type of image", "title": "Mime Type"}, "is_stream": {"default": false, "description": "Can always be set to False", "title": "Is Stream", "type": "boolean"}, "meta": {"additionalProperties": true, "default": {"_type": "gradio.FileData"}, "title": "Meta", "type": "object"}}, "title": "ImageData", "type": "object", "additional_description": "For input, either path or url must be provided. For output, path is always provided."}, "python_type": {"type": "dict(path: str | None (Path to a local file), url: str | None (Publicly available url or base64 encoded image), size: int | None (Size of image in bytes), orig_name: str | None (Original filename), mime_type: str | None (mime type of image), is_stream: bool (Can always be set to False), meta: dict(str, Any))", "description": "For input, either path or url must be provided. For output, path is always provided."}, "component": "Image", "example_input": {"path": "https://raw.githubusercontent.com/gradio-app/gradio/main/test/test_files/bus.png", "meta": {"_type": "gradio.FileData"}, "orig_name": "bus.png", "url": "https://raw.githubusercontent.com/gradio-app/gradio/main/test/test_files/bus.png"}}, {"label": "Seed", "parameter_name": "seed", "parameter_has_default": true, "parameter_default": 0, "type": {"type": "number", "description": "numeric value between 0 and 2147483647"}, "python_type": {"type": "float", "description": ""}, "component": "Slider", "example_input": 0}, {"label": "Resolution", "parameter_name": "resolution", "parameter_has_default": true, "parameter_default": "1024", "type": {"enum": ["512", "1024", "1536"], "title": "Radio", "type": "string"}, "python_type": {"type": "Literal['512', '1024', '1536']", "description": ""}, "component": "Radio", "example_input": "512"}, {"label": "Guidance Strength", "parameter_name": "ss_guidance_strength", "parameter_has_default": true, "parameter_default": 7.5, "type": {"type": "number", "description": "numeric value between 0.0 and 10.0"}, "python_type": {"type": "float", "description": ""}, "component": "Slider", "example_input": 0.0}, {"label": "Guidance Rescale", "parameter_name": "ss_guidanc
-===== TencentARC/Pixal3D zeig
+/start_session (  ) -> []
+/preprocess_image ( input ) -> ['Image Prompt']
+/start_generation ( randomize_seed=True, seed=0 ) -> ['Seed', 'Download GLB']
+/generate_glb ( image, seed=0, resolution=1024, ss_guidance_strength=7.5, ss_guidance_rescale=0.7, ss_sampling_steps=12, ss_rescale_t=5.0, shape_slat_guidance_strength=7.5, shape_slat_guidance_rescale=0.5, shape_slat_sampling_steps=12, shape_slat_rescale_t=3.0, tex_slat_guidance_strength=1.0, tex_slat_guidance_rescale=0.0, tex_slat_sampling_steps=12, tex_slat_rescale_t=3.0, decimation_target=300000, texture_size=2048 ) -> ['Download GLB']
+/lambda (  ) -> ['Download GLB']
+/start_session 0.4 s ()
 Traceback (most recent call last):
-  File "/home/runner/work/hades-ton/hades-ton/werkzeug/schnell.py", line 8, in <module>
-    c = Client(a['seite'], download_files='/tmp/dl');
-       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/gradio_client/client.py", line 162, in __init__
-    raise ValueError(
-ValueError: The current space is in the invalid state: PAUSED. Please contact the owner to fix this.
-FEHLER ValueError The current space is in the invalid state: PAUSED. Please contact the owner to fix this.
-Dauer 0.2 s
+  File "/home/runner/work/hades-ton/hades-ton/werkzeug/schnell.py", line 21, in <module>
+    kw = {k: handle_file(x[5:]) if isinstance(x, str) and x.startswith('bild:') else x for k, x in s.get('kw', {}).items()}; t1 = time.time(); r = c.predict(**kw, api_name=s['name']); print(s['name'], round(time.time() - t1, 1), 's', str(r)[:500], flush=True)
+                                                                                                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/gradio_client/client.py", line 606, in predict
+    ).result()
+      ^^^^^^^^
+gradio_client.exceptions.AppError: The requested GPU duration (360s) is larger than the maximum allowed. Subscribe to Hugging Face PRO to allow GPU tasks up to 40 min - https://huggingface.co/subscribe/pro?from=ZeroGPU
+FEHLER AppError The requested GPU duration (360s) is larger than the maximum allowed. Subscribe to Hugging Face PRO to allow GPU tasks up to 40 min - https://huggingface.co/subscribe/pro?from=ZeroGPU
+Dauer 1.9 s
+===== suche None
+  pixal3d victor/pixal3d-studio RUNNING zero-a10g 21
+  pixal3d ifire/Pixal3D RUNNING zero-a10g 4
+  pixal3d TencentARC/Pixal3D PAUSED None 425
+  pixal3d TencentARC/Pixal3D-D RUNTIME_ERROR None 1
+  pixal3d akhaliq/Pixal3D-T CONFIG_ERROR None 1
+  pixal3d acecalisto3/Pixal3D-T CONFIG_ERROR None 0
+  pixal3d maxm1990/Pixal3D-T CONFIG_ERROR None 0
+  pixal3d cmuscata/Pixal3D RUNTIME_ERROR None 0
+  pixal3d TencentARC/Pixal3D-Server RUNNING cpu-basic 39
+  pixal3d cpuai/Pixal3D RUNTIME_ERROR None 1
+  pixal3d Zhongyuan1995/Pixal3D PAUSED None 0
+  pixal3d jackmowden/Pixal3D PAUSED None 4
+  pixal3d jayman/Pixal3D PAUSED None 0
+  pixal3d Adammmmw/Pixal3D-Server RUNNING cpu-basic 0
+  pixal3d pccai1983/Pixal3D RUNTIME_ERROR None 0
+  pixal3d xfanta/Pixal3D RUNTIME_ERROR None 0
+  pixal3d kingdavezz/Pixal3D-Server RUNNING cpu-basic 0
+  pixal3d jangocheng/Pixal3D RUNTIME_ERROR None 0
+  pixal3d ej63/Pixal3D RUNTIME_ERROR None 0
+  pixal3d tassk/tencent-pixal3d BUILD_ERROR None 0
+  pixal3d Vincemacdonalf3/Pixal3D-Server RUNTIME_ERROR None 0
+  pixal3d VIDraft/Pixal3D PAUSED None 0
+  pixal3d marlow/Pixal3D PAUSED None 0
+  pixal3d sdfghfghgfhjg/Pixal3D RUNTIME_ERROR None 0
+  pixal3d refflerzera/Pixal3D-Heightmaps PAUSED None 0
+  pixal3d digikentro/Pixal3D PAUSED None 0
+  pixal3d vpyr/pixal3d-multiview-glb RUNNING zero-a10g 1
+  pixal3d sharktide/pixal3d-studio BUILD_ERROR None 0
+  pixal3d douccana/Pixal3D RUNNING zero-a10g 0
+  pixal3d OzzyGT/Pixal3D RUNNING zero-a10g 0
+  pixal3d joshvisler/Pixal3d RUNNING zero-a10g 0
+  pixal3d don-hunt/Pixal3D BUILD_ERROR None 0
+  pixal3d alex00009/Pixal3D BUILD_ERROR None 0
+  pixal3d r3lax/Pixal3D BUILD_ERROR None 0
+  pixal3d zephyrluo/Pixal3D BUILD_ERROR None 0
+  pixal3d r3lax/Pixal3D-r3lax BUILD_ERROR None 0
+  trellis.2 microsoft/TRELLIS.2 RUNNING zero-a10g 2573
+  trellis.2 Upsampler/trellis-2 RUNNING zero-a10g 8
+  trellis.2 hugging-apps/trellis-2-turbo RUNNING zero-a10g 4
+  trellis.2 prithivMLmods/TRELLIS.2-Text-to-3D RUNNING zero-a10g 71
+  trellis.2 cpuai/TRELLIS-2 RUNNING zero-a10g 6
+  trellis.2 StrangerInAStrangeLand/trellis2-studio RUNNING zero-a10g 1
+  trellis.2 rusandy/TRELLIS2 RUNTIME_ERROR None 0
+  trellis.2 dkatz2391/TRELLIS_TextTo3D_Try2 CONFIG_ERROR None 8
+  trellis.2 mdgh68/TRELLIS-Imagen3D-Single-V2 BUILD_ERROR None 0
+  trellis.2 grizzly33/TRELLIS.2 PAUSED None 0
+  trellis.2 AFindex/TRELLIS.2 CONFIG_ERROR None 0
+  trellis.2 Zainiii/TRELLIS.2 RUNTIME_ERROR None 0
+  trellis.2 simonpick/TRELLIS_2_4K CONFIG_ERROR None 2
+  trellis.2 johndoe321/TRELLIS.2 PAUSED None 1
+  trellis.2 mschri/TRELLIS.2 RUNTIME_ERROR None 0
+  trellis.2 LyImage/TRELLIS.2 CONFIG_ERROR None 0
+  trellis.2 Leo0412/TRELLIS.2 RUNTIME_ERROR None 0
+  trellis.2 RosticFACE/TRELLIS_2_4K PAUSED None 0
+  trellis.2 jeronismo/TRELLIS.2 RUNTIME_ERROR None 0
+  trellis.2 spwotton/TRELLIS.2 RUNTIME_ERROR None 0
+  trellis.2 justmywyw/TRELLIS.2 RUNTIME_ERROR None 0
+  trellis.2 iSolver-AI/TRELLIS.2 RUNTIME_ERROR None 0
+  trellis.2 hocoma/TRELLIS.2 CONFIG_ERROR None 0
+  trellis.2 DFHDGD/TRELLIS.2 RUNTIME_ERROR None 0
+  trellis.2 Translsis/TRELLIS.2 RUNTIME_ERROR None 0
+  trellis.2 albasti/TRELLIS.2 RUNTIME_ERROR None 0
+  trellis.2 TheTrice3/TRELLIS.2 CONFIG_ERROR None 1
+  trellis.2 Heartsync/TRELLIS2 PAUSED None 0
+  trellis.2 cmoss51/TRELLIS.2 CONFIG_ERROR None 0
+  trellis.2 xachmo/TRELLIS.2 CONFIG_ERROR None 0
+  trellis.2 Masteriti2004/TRELLIS.2 BUILD_ERROR None 0
+  trellis.2 andstor/TRELLIS.2 BUILD_ERROR None 0
+  trellis.2 SashaTheMan404/TRELLIS.2 BUILD_ERROR None 0
+  trellis.2 CaravenCREATE/TRELLIS.2 BUILD_ERROR None 0
+  trellis.2 Antony44/TRELLIS.2 BUILD_ERROR None 0
+  trellis.2 officialmoodi/TRELLIS.2 BUILD_ERROR None 0
+  trellis.2 olafclarson/TRELLIS.2 RUNTIME_ERROR None 0
+  trellis.2 opsiclear-admin/Trellis.2.multiview CONFIG_ERROR None 12
+  trellis.2 Deitrichii/TRELLIS.2 BUILD_ERROR None 0
+  trellis.2 hamadakoichi/TRELLIS.2 CONFIG_ERROR None 0
+  trellis2 microsoft/TRELLIS.2 RUNNING zero-a10g 2573
+  trellis2 Upsampler/trellis-2 RUNNING zero-a10g 8
+  trellis2 hugging-apps/trellis-2-turbo RUNNING zero-a10g 4
+  trellis2 prithivMLmods/TRELLIS.2-Text-to-3D RUNNING zero-a10g 71
+  trellis2 cpuai/TRELLIS-2 RUNNING zero-a10g 6
+  trellis2 StrangerInAStrangeLand/trellis2-studio RUNNING zero-a10g 1
+  trellis2 rusandy/TRELLIS2 RUNTIME_ERROR None 0
+  trellis2 grizzly33/TRELLIS.2 PAUSED None 0
+  trellis2 AFindex/TRELLIS.2 CONFIG_ERROR None 0
+  trellis2 Zainiii/TRELLIS.2 RUNTIME_ERROR None 0
+  trellis2 simonpick/TRELLIS_2_4K CONFIG_ERROR None 2
+  trellis2 johndoe321/TRELLIS.2 PAUSED None 1
+  trellis2 mschri/TRELLIS.2 RUNTIME_ERROR None 0
+  trellis2 LyImage/TRELLIS.2 CONFIG_ERROR None 0
+  trellis2 Leo0412/TRELLIS.2 RUNTIME_ERROR None 0
+  trellis2 RosticFACE/TRELLIS_2_4K PAUSED None 0
+  trellis2 jeronismo/TRELLIS.2 RUNTIME_ERROR None 0
+  trellis2 spwotton/TRELLIS.2 RUNTIME_ERROR None 0
+  trellis2 justmywyw/TRELLIS.2 RUNTIME_ERROR None 0
+  trellis2 iSolver-AI/TRELLIS.2 RUNTIME_ERROR None 0
+  trellis2 hocoma/TRELLIS.2 CONFIG_ERROR None 0
+  trellis2 DFHDGD/TRELLIS.2 RUNTIME_ERROR None 0
+  trellis2 Translsis/TRELLIS.2 RUNTIME_ERROR None 0
+  trellis2 albasti/TRELLIS.2 RUNTIME_ERROR None 0
+  trellis2 TheTrice3/TRELLIS.2 CONFIG_ERROR None 1
+  trellis2 Heartsync/TRELLIS2 PAUSED None 0
+  trellis2 cmoss51/TRELLIS.2 CONFIG_ERROR None 0
+  trellis2 xachmo/TRELLIS.2 CONFIG_ERROR None 0
+  trellis2 Masteriti2004/TRELLIS.2 BUILD_ERROR None 0
+  trellis2 andstor/TRELLIS.2 BUILD_ERROR None 0
+  trellis2 SashaTheMan404/TRELLIS.2 BUILD_ERROR None 0
+  trellis2 CaravenCREATE/TRELLIS.2 BUILD_ERROR None 0
+  trellis2 Antony44/TRELLIS.2 BUILD_ERROR None 0
+  trellis2 officialmoodi/TRELLIS.2 BUILD_ERROR None 0
+  trellis2 olafclarson/TRELLIS.2 RUNTIME_ERROR None 0
+  trellis2 opsiclear-admin/Trellis.2.multiview CONFIG_ERROR None 12
+  trellis2 Deitrichii/TRELLIS.2 BUILD_ERROR None 0
+  trellis2 hamadakoichi/TRELLIS.2 CONFIG_ERROR None 0
+  trellis2 rogrocks123/TRELLIS.2 CONFIG_ERROR None 0
+  trellis2 neyroryen/TRELLIS.2 BUILD_ERROR None 0
