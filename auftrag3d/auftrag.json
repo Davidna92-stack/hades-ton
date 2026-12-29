@@ -1,11 +1,5 @@
 [
  {
-  "id": "hilfe",
-  "programm": "raven38/pixal3d.cpp",
-  "gewichte": "q8 suche",
-  "args": "--help"
- },
- {
   "id": "hirsch_p3d_a",
   "programm": "raven38/pixal3d.cpp",
   "gewichte": "q8 pixal",
@@ -16,5 +10,11 @@
   "programm": "raven38/pixal3d.cpp",
   "gewichte": "q8 pixal",
   "args": "--views bilder3d/hirsch_b --mesh-scale 1.0 --models models --res 1024 --steps 12 --threads 4 --seed 42 "
+ },
+ {
+  "id": "hirsch_mv_512",
+  "programm": "raven38/pixal3d.cpp",
+  "gewichte": "q8 trellis",
+  "args": "--trellis2-mv bilder3d/hirsch_a --trellis2-mv-mode multidiffusion --models models --res 512 --atlas 2048 --steps 12 --threads 4 --seed 42 "
  }
 ]

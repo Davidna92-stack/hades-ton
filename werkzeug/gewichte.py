@@ -17,7 +17,7 @@ if 'pixal' in ART or 'suche' in ART:
     for r in R:
         F = liste(r['id']); q = [p for p, _ in F if p.endswith('.gguf')]
         if q: print(r['id'], [(p, f'{s / 1e6:.0f} MB') for p, s in F if p.endswith('.gguf')])
-        if any('mv' in p for p in q) and not best: best = (r['id'], q)
+        if r['id'] == 'raven38/pixal3d-q8_0-v1': best = (r['id'], q)
     if best and 'suche' not in ART:
         rep, q = best; print('nehme', rep)
         for p in q:
