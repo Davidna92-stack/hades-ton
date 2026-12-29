@@ -40,15 +40,15 @@ geholt ilintar/trellis2-gguf q8/tex_dec.gguf 881344576
 geholt ilintar/trellis2-gguf q8/birefnet.gguf 882749024
 geholt ilintar/trellis2-gguf q8/tex_flow_512.gguf 1376178176
 total 7075104
-drwxr-xr-x  2 runner runner       4096 Dec 29 06:22 .
-drwxr-xr-x 15 runner runner       4096 Dec 29 06:21 ..
--rw-r--r--  1 runner runner  882749024 Dec 29 06:22 birefnet.gguf
--rw-r--r--  1 runner runner  323657920 Dec 29 06:22 dinov3.gguf
--rw-r--r--  1 runner runner  881361568 Dec 29 06:22 shape_dec.gguf
--rw-r--r--  1 runner runner 1376125952 Dec 29 06:22 shape_flow_512.gguf
--rw-r--r--  1 runner runner  147379392 Dec 29 06:22 ss_dec.gguf
--rw-r--r--  1 runner runner 1376059040 Dec 29 06:22 ss_flow.gguf
--rw-r--r--  1 runner runner  881344576 Dec 29 06:22 tex_dec.gguf
--rw-r--r--  1 runner runner 1376178176 Dec 29 06:22 tex_flow_512.gguf
+drwxr-xr-x  2 runner runner       4096 Dec 29 06:42 .
+drwxr-xr-x 16 runner runner       4096 Dec 29 06:41 ..
+-rw-r--r--  1 runner runner  882749024 Dec 29 06:42 birefnet.gguf
+-rw-r--r--  1 runner runner  323657920 Dec 29 06:42 dinov3.gguf
+-rw-r--r--  1 runner runner  881361568 Dec 29 06:42 shape_dec.gguf
+-rw-r--r--  1 runner runner 1376125952 Dec 29 06:42 shape_flow_512.gguf
+-rw-r--r--  1 runner runner  147379392 Dec 29 06:42 ss_dec.gguf
+-rw-r--r--  1 runner runner 1376059040 Dec 29 06:42 ss_flow.gguf
+-rw-r--r--  1 runner runner  881344576 Dec 29 06:42 tex_dec.gguf
+-rw-r--r--  1 runner runner 1376178176 Dec 29 06:42 tex_flow_512.gguf
 /dev/root       145G   47G   98G  33% /
 
