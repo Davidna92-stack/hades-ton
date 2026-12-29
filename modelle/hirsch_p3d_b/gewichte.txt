@@ -52,16 +52,16 @@ geholt raven38/pixal3d-q8_0-v1 shape_dec.gguf 881361568
 geholt raven38/pixal3d-q8_0-v1 ss_dec.gguf 147379392
 geholt raven38/pixal3d-q8_0-v1 tex_dec.gguf 881344576
 total 7902376
-drwxr-xr-x  2 runner runner       4096 Dec 29 06:22 .
-drwxr-xr-x 15 runner runner       4096 Dec 29 06:20 ..
--rw-r--r--  1 runner runner  323657920 Dec 29 06:21 dinov3.gguf
--rw-r--r--  1 runner runner    1334656 Dec 29 06:21 pixal3d_naf.gguf
--rw-r--r--  1 runner runner 1476761760 Dec 29 06:22 pixal3d_shape_flow_1024_mv.gguf
--rw-r--r--  1 runner runner 1476761760 Dec 29 06:22 pixal3d_shape_flow_512_mv.gguf
--rw-r--r--  1 runner runner 1426559744 Dec 29 06:22 pixal3d_ss_flow_mv.gguf
--rw-r--r--  1 runner runner 1476813984 Dec 29 06:22 pixal3d_tex_flow_1024_mv.gguf
--rw-r--r--  1 runner runner  881361568 Dec 29 06:22 shape_dec.gguf
--rw-r--r--  1 runner runner  147379392 Dec 29 06:22 ss_dec.gguf
--rw-r--r--  1 runner runner  881344576 Dec 29 06:22 tex_dec.gguf
+drwxr-xr-x  2 runner runner       4096 Dec 29 06:41 .
+drwxr-xr-x 16 runner runner       4096 Dec 29 06:40 ..
+-rw-r--r--  1 runner runner  323657920 Dec 29 06:41 dinov3.gguf
+-rw-r--r--  1 runner runner    1334656 Dec 29 06:41 pixal3d_naf.gguf
+-rw-r--r--  1 runner runner 1476761760 Dec 29 06:41 pixal3d_shape_flow_1024_mv.gguf
+-rw-r--r--  1 runner runner 1476761760 Dec 29 06:41 pixal3d_shape_flow_512_mv.gguf
+-rw-r--r--  1 runner runner 1426559744 Dec 29 06:41 pixal3d_ss_flow_mv.gguf
+-rw-r--r--  1 runner runner 1476813984 Dec 29 06:41 pixal3d_tex_flow_1024_mv.gguf
+-rw-r--r--  1 runner runner  881361568 Dec 29 06:41 shape_dec.gguf
+-rw-r--r--  1 runner runner  147379392 Dec 29 06:41 ss_dec.gguf
+-rw-r--r--  1 runner runner  881344576 Dec 29 06:41 tex_dec.gguf
 /dev/root       145G   48G   98G  33% /
 

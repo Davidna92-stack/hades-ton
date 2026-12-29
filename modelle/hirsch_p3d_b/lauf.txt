@@ -1,93 +1,190 @@
-[trellis] unknown option: --steps
-usage: prog/build/trellis-cli <image.png> <out.glb> [options]
-   or: prog/build/trellis-cli --image <image.png> --output <out.glb> [options]
-
-  -i, --image PATH        input image                  (image->3D)
-  -o, --output PATH       output .glb                  (default model.glb)
-      --copyright TEXT    glTF asset.copyright metadata
-  -m, --models DIR        GGUF model directory
-      --gpu N             explicit GPU index, <0 = CPU (default: auto)
-  -s, --seed N            RNG seed                     (default 42)
-      --res 512|1024|1536 geometry resolution
-      --max-tokens N      HR token budget              (default 49152)
-      --trellis2-mv DIR   TRELLIS.2 multi-image mode: 2..8 images, natural order;
-                          pose-free fusion, no transforms.json/camera metadata
-      --trellis2-mv-mode M stochastic | multidiffusion (default stochastic)
-      --views DIR         Pixal3D multiview mode: DIR has transforms.json + RGBA
-      --sv-image PATH     Pixal3D single-view mode: one pre-matted RGBA image.
-                          Crops it like the reference preprocess, synthesizes the
-                          front gauge camera (mesh_scale 1.0) and runs the SV flow
-                          weights. Mutually exclusive with --views and an input image.
-                          The staged crop + transforms.json are kept next to the GLB.
-      --fov RAD           --sv-image gauge FOV in radians (default 0.349066 = 20 deg).
-      --pixal3d-weights V sv|mv flow weights (default mv). sv expects 1 view;
-                          mv expects 4. Requires --views.
-                          views (frame 0 = main/front view). Mutually exclusive
-                          with the positional/--image input; mandatory cascade
-                          (--res 512 is not supported -- no res-512 texture flow)
-      --num-views N       use only the first N transforms.json frames (default: all)
-      --mesh-scale F      Pixal3D projection scale (> 0). Required when --views DIR
-                          has no transforms.json (exactly 4 turntable views, natural
-                          filename order = front, right, back, left, elevation 0,
-                          FOV 20 deg); with transforms.json it overrides its value.
-      --bg-removal MODE   threshold | birefnet   (default: auto -- a pre-matted
-                          image keeps its alpha; otherwise BiRefNet when its model
-                          is present. The plain threshold matte cuts out specular
-                          highlights, which the flow then turns into holes.)
-      --birefnet          alias for --bg-removal birefnet
-      --no-texture        geometry only
-      --xatlas            xatlas UV unwrap (default)
-      --box-uv            voxel-native box projection (faster)
-      --band N            narrow-band DC remesh band width (default: auto —
-                          res/512, i.e. 1 @512 / 2 @1024, which suppresses the
-                          res-1024 outer-skin speckle; N forces that width)
-      --decim GRID        legacy cluster-grid decimation (default: quadric
-                          simplify to 300K faces @1024 / 150K @512; 0 = none)
-      --atlas PX          UV atlas size (default 2048 @1024 / 1024 @512)
-      --tex-res N         texture PBR resolution 512/1024 (default: auto — drops
-                          a dense res-1024 decode to a clean res-512 PBR volume)
-      --webp on|off       encode GLB textures as WebP (default: on when built with
-                          WebP support; off = PNG)
-      --dump-bg           also write the background-removal cutout as <out>_cutout.png
-      --dump-post PATH    write the raw decoded mesh + sparse PBR volume to PATH and
-                          exit (skips remesh/decimate/UV/bake/GLB) -- for external
-                          post-processing pipelines
-      --bg-only           background removal only: write the cutout and skip the rest
-      --f32               f32 sparse-conv compute
-      --no-fa             disable FlashAttention
-      --profile           time one forward of every flow DiT node by node and print
-                          the per-role / per-op / per-block breakdown
-      --profile-cond      print per-view / per-stage wall-clock laps of the conditioning
-                          (DINOv3 / NAF / projection) and the sparse decoders ([cond-v] lines;
-                          printf only, no extra compute -- unlike --profile)
-      --require-gpu       refuse CPU fallback
-      --threads N         CPU backend threads      (default all cores)
-      --gss F  --gsh F    guidance strengths
-      --host H  --port P  trellis-server bind address
-      --voxply            also dump the voxel point cloud as .ply
-      --dump-slat         dump the structured latent to disk
-  -h, --help              show this help
-Command exited with non-zero status 1
-	Command being timed: "timeout 20400 prog/build/trellis-cli --views bilder3d/hirsch_b --mesh-scale 1.0 --models models --res 1024 --steps 12 --threads 4 --seed 42 raus/hirsch_p3d_b.glb"
-	User time (seconds): 0.00
-	System time (seconds): 0.00
-	Percent of CPU this job got: 8%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.04
+[trellis] generating model with seed 42
+[1/6] Pixal3D multiview: load bilder3d/hirsch_b
+      no transforms.json: canonical turntable rig (front/right/back/left), mesh_scale=1.0000
+        1 1.png
+        2 2.png
+        3 3.png
+        4 4.png
+      V=4 views, mesh_scale=1.0000
+      flow weights: mv  (load 0.3s)
+[2/6] SS proj conditioning + flow
+[trellis] no GPU backend available; falling back to CPU
+[trellis] CPU backend using 4 threads
+      [cond] load dinov3 (0.2s)
+      [cond] cond_ss S=512 R=16 (host path) (38.8s)
+[trellis] no GPU backend available; falling back to CPU
+[trellis] CPU backend using 4 threads
+      [flow] [....................]  0/12    0.0s  starting    
+      [flow] [#...................]  1/12  461.6s  ~5078s left 
+      [flow] [###.................]  2/12  923.6s  ~4618s left 
+      [flow] [#####...............]  3/12  1385.3s  ~4156s left 
+      [flow] [######..............]  4/12  1846.7s  ~3693s left 
+      [flow] [########............]  5/12  2306.6s  ~3229s left 
+      [flow] [##########..........]  6/12  2767.1s  ~2767s left 
+      [flow] [###########.........]  7/12  3227.8s  ~2306s left 
+      [flow] [#############.......]  8/12  3688.4s  ~1844s left 
+      [flow] [###############.....]  9/12  4149.1s  ~1383s left 
+      [flow] [################....] 10/12  4609.8s  ~922s left  
+      [flow] [##################..] 11/12  4839.9s  ~440s left  
+      [flow] [####################] 12/12  5069.7s  ~0s left    
+      [flow] 12 steps, 22 forwards, 5069.7s
+      [cond] flow (load + runner + sampler) (5070.6s)
+[trellis] no GPU backend available; falling back to CPU
+[trellis] CPU backend using 4 threads
+      [cond] ss_decode (load + decode + coords) (14.5s)
+      [cond] SS accounted (5124.0s)
+      active voxels @res32 = 841  (5124.0s)
+[3/6] shape SLAT flow (LR 512 -> upsample -> HR 1024 cascade, max_tok=49152)
+[trellis] no GPU backend available; falling back to CPU
+[trellis] CPU backend using 4 threads
+[trellis] no GPU backend available; falling back to CPU
+[trellis] CPU backend using 4 threads
+      [cond] load dinov3 + naf (0.2s)
+      [cond] cond_slat S=512 R=32 T=512 (device sparse) (88.7s)
+      [cond] noise (0.0s)
+[trellis] no GPU backend available; falling back to CPU
+[trellis] CPU backend using 4 threads
+      [flow] [....................]  0/12    0.0s  starting    
+      [flow] [#...................]  1/12   62.4s  ~686s left  
+      [flow] [###.................]  2/12  124.8s  ~624s left  
+      [flow] [#####...............]  3/12  187.0s  ~561s left  
+      [flow] [######..............]  4/12  249.4s  ~499s left  
+      [flow] [########............]  5/12  311.5s  ~436s left  
+      [flow] [##########..........]  6/12  374.0s  ~374s left  
+      [flow] [###########.........]  7/12  436.2s  ~312s left  
+      [flow] [#############.......]  8/12  498.4s  ~249s left  
+      [flow] [###############.....]  9/12  560.6s  ~187s left  
+      [flow] [################....] 10/12  591.9s  ~118s left  
+      [flow] [##################..] 11/12  622.8s  ~57s left   
+      [flow] [####################] 12/12  654.4s  ~0s left    
+      [flow] 12 steps, 21 forwards, 654.4s
+      [cond] flow (load + runner + sampler) (655.2s)
+      [stats] LR slat (res32, MV) n=26912 mean=0.0776 std=5.7177 min=-21.730 max=22.296 nan/inf=0
+      [cond] denorm + stats (0.0s)
+      [cond] LR shape SLAT accounted (744.1s)
+      LR shape SLAT (744.1s)
+[trellis] no GPU backend available; falling back to CPU
+[trellis] CPU backend using 4 threads
+      [cond] load shape_dec (0.8s)
+      [cond] shape_upsample (decoder stages, coords only) (48.2s)
+      upsampled coords @res512=281940 -> quantized @res1024 (grid 64, Pixal3D round/grid-1 formula) = 3408 tokens
+      [cond] quantize res512 -> grid (std::set) (0.0s)
+[trellis] no GPU backend available; falling back to CPU
+[trellis] CPU backend using 4 threads
+[trellis] no GPU backend available; falling back to CPU
+[trellis] CPU backend using 4 threads
+      [cond] load dinov3 + naf (0.2s)
+      [cond] cond_slat S=1024 R=grid T=512 (device sparse) (448.8s)
+      [cond] noise (0.0s)
+[trellis] no GPU backend available; falling back to CPU
+[trellis] CPU backend using 4 threads
+      [flow] [....................]  0/12    0.0s  starting    
+      [flow] [#...................]  1/12  364.2s  ~4006s left 
+      [flow] [###.................]  2/12  728.6s  ~3643s left 
+      [flow] [#####...............]  3/12  1092.7s  ~3278s left 
+      [flow] [######..............]  4/12  1456.9s  ~2914s left 
+      [flow] [########............]  5/12  1820.9s  ~2549s left 
+      [flow] [##########..........]  6/12  2185.0s  ~2185s left 
+      [flow] [###########.........]  7/12  2549.5s  ~1821s left 
+      [flow] [#############.......]  8/12  2913.9s  ~1457s left 
+      [flow] [###############.....]  9/12  3277.6s  ~1093s left 
+      [flow] [################....] 10/12  3459.8s  ~692s left  
+      [flow] [##################..] 11/12  3642.1s  ~331s left  
+      [flow] [####################] 12/12  3824.6s  ~0s left    
+      [flow] 12 steps, 21 forwards, 3824.6s
+      [cond] flow (load + runner + sampler) (3825.5s)
+      [stats] HR slat (MV) n=109056 mean=0.0551 std=5.6383 min=-25.010 max=27.743 nan/inf=0
+      [cond] denorm + stats (+ dump) (0.0s)
+      [cond] HR shape SLAT accounted (4323.5s)
+      HR shape SLAT (4323.5s)
+[4/6] FlexiDualGrid shape decode -> mesh @res1024
+[trellis] no GPU backend available; falling back to CPU
+[trellis] CPU backend using 4 threads
+      [cond] load shape_dec (0.8s)
+      [cond] shape_decode (decoder stages) (199.6s)
+      decoded voxels @res1024 = 1169795
+      [cond] dual_grid_to_mesh (0.3s)
+      mesh V=1169795 F=2630486
+      filled 1819 small holes -> V=1171614 F=2641682
+      [cond] fill_holes (0.4s)
+      [cond] shape decode accounted (201.2s)
+      shape decode (201.2s)
+[5/6] texture SLAT flow (HR 1024, NAF@1024) + PBR decode
+[trellis] no GPU backend available; falling back to CPU
+[trellis] CPU backend using 4 threads
+[trellis] no GPU backend available; falling back to CPU
+[trellis] CPU backend using 4 threads
+      [cond] load dinov3 + naf (0.2s)
+      [cond] cond_slat S=1024 R=grid T=1024 (device sparse) (495.5s)
+[trellis] no GPU backend available; falling back to CPU
+[trellis] CPU backend using 4 threads
+      [flow] [....................]  0/12    0.0s  starting    
+      [flow] [#...................]  1/12  186.6s  ~2053s left 
+      [flow] [###.................]  2/12  372.8s  ~1864s left 
+      [flow] [#####...............]  3/12  559.1s  ~1677s left 
+      [flow] [######..............]  4/12  744.9s  ~1490s left 
+      [flow] [########............]  5/12  931.0s  ~1303s left 
+      [flow] [##########..........]  6/12  1116.9s  ~1117s left 
+      [flow] [###########.........]  7/12  1302.7s  ~931s left  
+      [flow] [#############.......]  8/12  1488.6s  ~744s left  
+      [flow] [###############.....]  9/12  1674.2s  ~558s left  
+      [flow] [################....] 10/12  1859.2s  ~372s left  
+      [flow] [##################..] 11/12  2044.3s  ~186s left  
+      [flow] [####################] 12/12  2229.4s  ~0s left    
+      [flow] 12 steps, 12 forwards, 2229.4s
+      [cond] flow (load + runner + sampler + denorm) (2230.3s)
+[trellis] no GPU backend available; falling back to CPU
+[trellis] CPU backend using 4 threads
+      [cond] load tex_dec (0.8s)
+      [cond] tex_decode (decoder stages) (199.1s)
+      PBR voxels=1169795 @res1024
+      [cond] pbr unpack (0.0s)
+      [cond] texture SLAT + decode accounted (2926.0s)
+      texture SLAT + decode (2926.0s)
+[6/6] write raus/hirsch_p3d_b.glb
+  weld: V 1171614->1168583 (3031 near-duplicates merged, eps=0.00012)
+  fill_holes: 2014 boundary loops filled (+8358 faces)
+      [post] weld + fill_small_holes (1.0s)
+      [post] bvh build (1.0s)
+  remesh_dc: 2426881 active voxels -> V=1918694 F=3843408 (eps=0.0009794, project_back=0.00)
+    [clean] faces=3843408, flipped 0 for consistent winding
+  remesh postproc: dropped 373 floater comps -> V=1903581 F=3814320
+      [post] remesh_dc + clean + drop_small_components (6.3s)
+  decimate_qem(target=1000000): V 1903581->473289, F 3814320->952198 (thresh=1.0e-07, 4 threads)
+  weld: V 473289->473204 (85 near-duplicates merged, eps=0.00012)
+  decimated postproc: dropped 6 more comps -> F=952004
+      [post] decimate + weld + fill + drop (10.6s)
+  uv_bake: 1 components (0 tiny, 0 faces -> strip S=0), 0 duplicate faces dropped
+  uv_bake: 3635 merge clusters
+  uv_bake: 3488 uncharted faces kept with point-collapsed UVs
+  uv_bake: atlas 4096x4096 (xatlas 1261x1251), Vo=717221 Fo=952004
+      [post] uv unwrap + PBR bake (105.9s)
+      textured GLB (atlas 4096, +raus/hirsch_p3d_b_base.png)
+      [post] GLB + PNG write (6.4s)
+      [post] PLY write (0.1s)
+      postprocess total (131.4s)
+done in 13450.5s -> raus/hirsch_p3d_b.glb (+ raus/hirsch_p3d_b.ply)
+	Command being timed: "timeout 20400 prog/build/trellis-cli --views bilder3d/hirsch_b --mesh-scale 1.0 --models models --res 1024 --threads 4 --seed 42 -o raus/hirsch_p3d_b.glb"
+	User time (seconds): 52062.82
+	System time (seconds): 205.28
+	Percent of CPU this job got: 388%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:44:10
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 7468
+	Maximum resident set size (kbytes): 5689772
 	Average resident set size (kbytes): 0
-	Major (requiring I/O) page faults: 0
-	Minor (reclaiming a frame) page faults: 718
-	Voluntary context switches: 5
-	Involuntary context switches: 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 94752897
+	Voluntary context switches: 20821
+	Involuntary context switches: 7681081
 	Swaps: 0
-	File system inputs: 8
-	File system outputs: 16
+	File system inputs: 240
+	File system outputs: 232616
 	Socket messages sent: 0
 	Socket messages received: 0
 	Signals delivered: 0
 	Page size (bytes): 4096
-	Exit status: 1
+	Exit status: 0
+ende 0
