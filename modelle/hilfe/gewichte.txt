@@ -1,0 +1,48 @@
+ilintar/trellis2-gguf .gitattributes 0 MB
+ilintar/trellis2-gguf README.md 0 MB
+ilintar/trellis2-gguf birefnet.gguf 883 MB
+ilintar/trellis2-gguf dinov3.gguf 607 MB
+ilintar/trellis2-gguf q4/birefnet.gguf 883 MB
+ilintar/trellis2-gguf q4/dinov3.gguf 173 MB
+ilintar/trellis2-gguf q4/shape_dec.gguf 845 MB
+ilintar/trellis2-gguf q4/shape_flow_1024.gguf 731 MB
+ilintar/trellis2-gguf q4/shape_flow_512.gguf 731 MB
+ilintar/trellis2-gguf q4/ss_dec.gguf 147 MB
+ilintar/trellis2-gguf q4/ss_flow.gguf 730 MB
+ilintar/trellis2-gguf q4/tex_dec.gguf 845 MB
+ilintar/trellis2-gguf q4/tex_flow_1024.gguf 731 MB
+ilintar/trellis2-gguf q4/tex_flow_512.gguf 731 MB
+ilintar/trellis2-gguf q8/birefnet.gguf 883 MB
+ilintar/trellis2-gguf q8/dinov3.gguf 324 MB
+ilintar/trellis2-gguf q8/shape_dec.gguf 881 MB
+ilintar/trellis2-gguf q8/shape_flow_1024.gguf 1376 MB
+ilintar/trellis2-gguf q8/shape_flow_512.gguf 1376 MB
+ilintar/trellis2-gguf q8/ss_dec.gguf 147 MB
+ilintar/trellis2-gguf q8/ss_flow.gguf 1376 MB
+ilintar/trellis2-gguf q8/tex_dec.gguf 881 MB
+ilintar/trellis2-gguf q8/tex_flow_1024.gguf 1376 MB
+ilintar/trellis2-gguf q8/tex_flow_512.gguf 1376 MB
+ilintar/trellis2-gguf shape_dec.gguf 949 MB
+ilintar/trellis2-gguf shape_enc.gguf 709 MB
+ilintar/trellis2-gguf shape_flow_1024.gguf 2587 MB
+ilintar/trellis2-gguf shape_flow_512.gguf 2587 MB
+ilintar/trellis2-gguf ss_dec.gguf 147 MB
+ilintar/trellis2-gguf ss_flow.gguf 2586 MB
+ilintar/trellis2-gguf tex_dec.gguf 949 MB
+ilintar/trellis2-gguf tex_flow_1024.gguf 2587 MB
+ilintar/trellis2-gguf tex_flow_512.gguf 2587 MB
+Pixal3D auf Hugging Face: ['Comfy-Org/Pixal3D', 'TencentARC/Pixal3D', 'TencentARC/Pixal3D-D', 'maxm1990/Pixal3D-T', 'EllaPriest45/Pixal3D', 'Aero-Ex/Pixal3D-GGUF', 'Andrettiaaa/Pixal3D', 'sebastianffx/Pixal3D-MLX', 'logonod/Pixal3D', 'szwagros/pixal3d', 'MaxeKorvi/Pixal3D', 'Pq234/Pixal3D', 'duharlequin/Pixal3D-GGUF', 'vuong69/pixal3d-models', 'ChrisColeTech/Pixal3D', 'ChrisColeTech/Pixal3D-GGUF', 'vegax87/Pixal3D', 'inferenceport-ai/Pixal3D', 'chibifire/pixal3d', 'chibifire/Pixal3D-GGUF', 'chibifire/Pixal3D-Comfy', 'mousebar01/Pixal3D.cpp-GGUF', 'raven38/pixal3d-q8_0-v1', 'biali/Pixal3D-GGUF', 'raven38/pixal3d-sv-q8_0-v1', 'suvadityamuk/Pixal3D-diffusers-3d', 'ifire/pixal3d-cuda-wheels', 'ddalcu/Pixal3D-MLX-Serve-8bit', 'OzzyGT/Pixal3D', 'OzzyGT/Pixal3D_Modular', 'OzzyGT/Pixal3D_sdnq_dynamic_4bit', 'OzzyGT/Pixal3D_sdnq_dynamic_8bit', 'ucalyptus/pixal3d-mlx-m3', 'bo11ox/Pixal3D', 'xocialize/pixal3d-mlx', 'JustAnotherUser1/Pixal3D-ROCm-INT4', 'sculptors-community/Pixal3D', 'peonist-ai/pixal3d-loom', 'peonist-ai/pixal3d-mv-loom']
+Aero-Ex/Pixal3D-GGUF [('Sparse/ss_flow_img_dit_1_3B_64_bf16.gguf', '2682 MB'), ('Sparse/ss_flow_img_dit_1_3B_64_bf16_Q4_K_M.gguf', '758 MB'), ('Sparse/ss_flow_img_dit_1_3B_64_bf16_Q5_K_M.gguf', '925 MB'), ('Sparse/ss_flow_img_dit_1_3B_64_bf16_Q6_K.gguf', '1103 MB'), ('Sparse/ss_flow_img_dit_1_3B_64_bf16_Q8_0.gguf', '1427 MB'), ('shape/slat_flow_img2shape_dit_1_3B_1024_bf16.gguf', '2776 MB'), ('shape/slat_flow_img2shape_dit_1_3B_1024_bf16_Q4_K_M.gguf', '784 MB'), ('shape/slat_flow_img2shape_dit_1_3B_1024_bf16_Q5_K_M.gguf', '957 MB'), ('shape/slat_flow_img2shape_dit_1_3B_1024_bf16_Q6_K.gguf', '1141 MB'), ('shape/slat_flow_img2shape_dit_1_3B_1024_bf16_Q8_0.gguf', '1477 MB'), ('shape/slat_flow_img2shape_dit_1_3B_512_bf16.gguf', '2776 MB'), ('shape/slat_flow_img2shape_dit_1_3B_512_bf16_Q4_K_M.gguf', '784 MB'), ('shape/slat_flow_img2shape_dit_1_3B_512_bf16_Q5_K_M.gguf', '957 MB'), ('shape/slat_flow_img2shape_dit_1_3B_512_bf16_Q6_K.gguf', '1141 MB'), ('shape/slat_flow_img2shape_dit_1_3B_512_bf16_Q8_0.gguf', '1477 MB'), ('texture/slat_flow_imgshape2tex_dit_1_3B_1024_bf16.gguf', '2776 MB'), ('texture/slat_flow_imgshape2tex_dit_1_3B_1024_bf16_Q4_K_M.gguf', '784 MB'), ('texture/slat_flow_imgshape2tex_dit_1_3B_1024_bf16_Q5_K_M.gguf', '957 MB'), ('texture/slat_flow_imgshape2tex_dit_1_3B_1024_bf16_Q6_K.gguf', '1141 MB'), ('texture/slat_flow_imgshape2tex_dit_1_3B_1024_bf16_Q8_0.gguf', '1477 MB')]
+duharlequin/Pixal3D-GGUF [('Sparse/ss_flow_img_dit_1_3B_64_bf16.gguf', '2682 MB'), ('Sparse/ss_flow_img_dit_1_3B_64_bf16_Q4_K_M.gguf', '758 MB'), ('Sparse/ss_flow_img_dit_1_3B_64_bf16_Q5_K_M.gguf', '925 MB'), ('Sparse/ss_flow_img_dit_1_3B_64_bf16_Q6_K.gguf', '1103 MB'), ('Sparse/ss_flow_img_dit_1_3B_64_bf16_Q8_0.gguf', '1427 MB'), ('shape/slat_flow_img2shape_dit_1_3B_1024_bf16.gguf', '2776 MB'), ('shape/slat_flow_img2shape_dit_1_3B_1024_bf16_Q4_K_M.gguf', '784 MB'), ('shape/slat_flow_img2shape_dit_1_3B_1024_bf16_Q5_K_M.gguf', '957 MB'), ('shape/slat_flow_img2shape_dit_1_3B_1024_bf16_Q6_K.gguf', '1141 MB'), ('shape/slat_flow_img2shape_dit_1_3B_1024_bf16_Q8_0.gguf', '1477 MB'), ('shape/slat_flow_img2shape_dit_1_3B_512_bf16.gguf', '2776 MB'), ('shape/slat_flow_img2shape_dit_1_3B_512_bf16_Q4_K_M.gguf', '784 MB'), ('shape/slat_flow_img2shape_dit_1_3B_512_bf16_Q5_K_M.gguf', '957 MB'), ('shape/slat_flow_img2shape_dit_1_3B_512_bf16_Q6_K.gguf', '1141 MB'), ('shape/slat_flow_img2shape_dit_1_3B_512_bf16_Q8_0.gguf', '1477 MB'), ('texture/slat_flow_imgshape2tex_dit_1_3B_1024_bf16.gguf', '2776 MB'), ('texture/slat_flow_imgshape2tex_dit_1_3B_1024_bf16_Q4_K_M.gguf', '784 MB'), ('texture/slat_flow_imgshape2tex_dit_1_3B_1024_bf16_Q5_K_M.gguf', '957 MB'), ('texture/slat_flow_imgshape2tex_dit_1_3B_1024_bf16_Q6_K.gguf', '1141 MB'), ('texture/slat_flow_imgshape2tex_dit_1_3B_1024_bf16_Q8_0.gguf', '1477 MB')]
+ChrisColeTech/Pixal3D-GGUF [('split/Sparse/ss_flow_img_dit_1_3B_64_bf16.gguf', '2682 MB'), ('split/shape/slat_flow_img2shape_dit_1_3B_1024_bf16.gguf', '2776 MB'), ('split/shape/slat_flow_img2shape_dit_1_3B_512_bf16.gguf', '2776 MB'), ('split/texture/slat_flow_imgshape2tex_dit_1_3B_1024_bf16.gguf', '2776 MB')]
+vegax87/Pixal3D [('pixal3d_naf.gguf', '1 MB'), ('pixal3d_shape_flow_1024.gguf', '2776 MB'), ('pixal3d_shape_flow_512.gguf', '2776 MB'), ('pixal3d_ss_flow.gguf', '2682 MB'), ('pixal3d_tex_flow_1024.gguf', '2776 MB')]
+chibifire/Pixal3D-GGUF [('Sparse/ss_flow_img_dit_1_3B_64_bf16.gguf', '2682 MB'), ('Sparse/ss_flow_img_dit_1_3B_64_bf16_Q4_K_M.gguf', '758 MB'), ('Sparse/ss_flow_img_dit_1_3B_64_bf16_Q5_K_M.gguf', '925 MB'), ('Sparse/ss_flow_img_dit_1_3B_64_bf16_Q6_K.gguf', '1103 MB'), ('Sparse/ss_flow_img_dit_1_3B_64_bf16_Q8_0.gguf', '1427 MB'), ('shape/slat_flow_img2shape_dit_1_3B_1024_bf16.gguf', '2776 MB'), ('shape/slat_flow_img2shape_dit_1_3B_1024_bf16_Q4_K_M.gguf', '784 MB'), ('shape/slat_flow_img2shape_dit_1_3B_1024_bf16_Q5_K_M.gguf', '957 MB'), ('shape/slat_flow_img2shape_dit_1_3B_1024_bf16_Q6_K.gguf', '1141 MB'), ('shape/slat_flow_img2shape_dit_1_3B_1024_bf16_Q8_0.gguf', '1477 MB'), ('shape/slat_flow_img2shape_dit_1_3B_512_bf16.gguf', '2776 MB'), ('shape/slat_flow_img2shape_dit_1_3B_512_bf16_Q4_K_M.gguf', '784 MB'), ('shape/slat_flow_img2shape_dit_1_3B_512_bf16_Q5_K_M.gguf', '957 MB'), ('shape/slat_flow_img2shape_dit_1_3B_512_bf16_Q6_K.gguf', '1141 MB'), ('shape/slat_flow_img2shape_dit_1_3B_512_bf16_Q8_0.gguf', '1477 MB'), ('texture/slat_flow_imgshape2tex_dit_1_3B_1024_bf16.gguf', '2776 MB'), ('texture/slat_flow_imgshape2tex_dit_1_3B_1024_bf16_Q4_K_M.gguf', '784 MB'), ('texture/slat_flow_imgshape2tex_dit_1_3B_1024_bf16_Q5_K_M.gguf', '957 MB'), ('texture/slat_flow_imgshape2tex_dit_1_3B_1024_bf16_Q6_K.gguf', '1141 MB'), ('texture/slat_flow_imgshape2tex_dit_1_3B_1024_bf16_Q8_0.gguf', '1477 MB')]
+mousebar01/Pixal3D.cpp-GGUF [('pixal3d-base-flow-f16.gguf', '11123 MB'), ('pixal3d-mv-flow-f16.gguf', '11123 MB'), ('pixal3d-shared-f16.gguf', '2045 MB')]
+raven38/pixal3d-q8_0-v1 [('dinov3.gguf', '324 MB'), ('pixal3d_naf.gguf', '1 MB'), ('pixal3d_shape_flow_1024_mv.gguf', '1477 MB'), ('pixal3d_shape_flow_512_mv.gguf', '1477 MB'), ('pixal3d_ss_flow_mv.gguf', '1427 MB'), ('pixal3d_tex_flow_1024_mv.gguf', '1477 MB'), ('shape_dec.gguf', '881 MB'), ('ss_dec.gguf', '147 MB'), ('tex_dec.gguf', '881 MB')]
+biali/Pixal3D-GGUF [('Sparse/ss_flow_img_dit_1_3B_64_bf16.gguf', '2682 MB'), ('Sparse/ss_flow_img_dit_1_3B_64_bf16_Q4_K_M.gguf', '758 MB'), ('Sparse/ss_flow_img_dit_1_3B_64_bf16_Q5_K_M.gguf', '925 MB'), ('Sparse/ss_flow_img_dit_1_3B_64_bf16_Q6_K.gguf', '1103 MB'), ('Sparse/ss_flow_img_dit_1_3B_64_bf16_Q8_0.gguf', '1427 MB'), ('shape/slat_flow_img2shape_dit_1_3B_1024_bf16.gguf', '2776 MB'), ('shape/slat_flow_img2shape_dit_1_3B_1024_bf16_Q4_K_M.gguf', '784 MB'), ('shape/slat_flow_img2shape_dit_1_3B_1024_bf16_Q5_K_M.gguf', '957 MB'), ('shape/slat_flow_img2shape_dit_1_3B_1024_bf16_Q6_K.gguf', '1141 MB'), ('shape/slat_flow_img2shape_dit_1_3B_1024_bf16_Q8_0.gguf', '1477 MB'), ('shape/slat_flow_img2shape_dit_1_3B_512_bf16.gguf', '2776 MB'), ('shape/slat_flow_img2shape_dit_1_3B_512_bf16_Q4_K_M.gguf', '784 MB'), ('shape/slat_flow_img2shape_dit_1_3B_512_bf16_Q5_K_M.gguf', '957 MB'), ('shape/slat_flow_img2shape_dit_1_3B_512_bf16_Q6_K.gguf', '1141 MB'), ('shape/slat_flow_img2shape_dit_1_3B_512_bf16_Q8_0.gguf', '1477 MB'), ('texture/slat_flow_imgshape2tex_dit_1_3B_1024_bf16.gguf', '2776 MB'), ('texture/slat_flow_imgshape2tex_dit_1_3B_1024_bf16_Q4_K_M.gguf', '784 MB'), ('texture/slat_flow_imgshape2tex_dit_1_3B_1024_bf16_Q5_K_M.gguf', '957 MB'), ('texture/slat_flow_imgshape2tex_dit_1_3B_1024_bf16_Q6_K.gguf', '1141 MB'), ('texture/slat_flow_imgshape2tex_dit_1_3B_1024_bf16_Q8_0.gguf', '1477 MB')]
+raven38/pixal3d-sv-q8_0-v1 [('dinov3.gguf', '324 MB'), ('pixal3d_naf.gguf', '1 MB'), ('pixal3d_shape_flow_1024_sv.gguf', '1477 MB'), ('pixal3d_shape_flow_512_sv.gguf', '1477 MB'), ('pixal3d_ss_flow_sv.gguf', '1427 MB'), ('pixal3d_tex_flow_1024_sv.gguf', '1477 MB'), ('shape_dec.gguf', '881 MB'), ('ss_dec.gguf', '147 MB'), ('tex_dec.gguf', '881 MB')]
+total 8
+drwxr-xr-x  2 runner runner 4096 Dec 29 06:15 .
+drwxr-xr-x 15 runner runner 4096 Dec 29 06:16 ..
+/dev/root       145G   40G  105G  28% /
+
