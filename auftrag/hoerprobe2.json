@@ -1,0 +1,128 @@
+[
+ {
+  "id": "l_treffer",
+  "t": "Ah! Hng!",
+  "wie": "A man, native German speaker, around forty, is hit by a blade, one short sharp gasp of pain, breath knocked out of him. No words other than the text, purely vocal acting, raw and realistic, like foley for a horror film.",
+  "mal": 2
+ },
+ {
+  "id": "l_schwer",
+  "t": "Aaaargh! Ah! Aaah!",
+  "wie": "A man, native German speaker, around forty, screams in agony as his arm is crushed, voice breaking. No words other than the text, purely vocal acting, raw and realistic, like foley for a horror film.",
+  "mal": 2
+ },
+ {
+  "id": "l_sterben",
+  "t": "Nein. Nicht so. Nicht … hier.",
+  "wie": "A man, native German speaker, dying, bleeding out, almost no air, long pauses, each word weaker than the last, ends in a final exhale.",
+  "mal": 2
+ },
+ {
+  "id": "l_roecheln",
+  "t": "Hhh. Ghhh. Hhhh. Ghh. Hhhh.",
+  "wie": "A man, native German speaker, choking on his own blood, wet gurgling breaths, no voice, only rattling air. No words other than the text, purely vocal acting, raw and realistic, like foley for a horror film.",
+  "mal": 2
+ },
+ {
+  "id": "l_weinen",
+  "t": "Nein. Nein, nein, nein. Bitte nicht.",
+  "wie": "A woman, native German speaker, around thirty, sobbing uncontrollably over a dead body, gasping for air between the words, crying hard.",
+  "mal": 2
+ },
+ {
+  "id": "l_lachen",
+  "t": "Ha ha ha ha! Haaa ha ha ha ha!",
+  "wie": "A cruel old witch, native German speaker, cackling laughter that grows louder and more insane. No words other than the text, purely vocal acting, raw and realistic, like foley for a horror film.",
+  "mal": 2
+ },
+ {
+  "id": "l_husten",
+  "t": "Khh! Khh khh! Hhh. Khh!",
+  "wie": "A man, native German speaker, very sick with plague, violent wet coughing fit, wheezing in between. No words other than the text, purely vocal acting, raw and realistic, like foley for a horror film.",
+  "mal": 2
+ },
+ {
+  "id": "l_keuchen",
+  "t": "Hah. Hah. Hah. Hah. Hah. Hah.",
+  "wie": "A man, native German speaker, mid-thirties, running for his life, panting hard and fast, exhausted. No words other than the text, purely vocal acting, raw and realistic, like foley for a horror film.",
+  "mal": 2
+ },
+ {
+  "id": "l_schrei",
+  "t": "Aaaaaaaah! Hilfe! Aaaaah!",
+  "wie": "A woman, native German speaker, around twenty-five, terrified high scream for help from a distance, voice cracking.",
+  "mal": 2
+ },
+ {
+  "id": "l_stoehnen",
+  "t": "Uuuuh. Rrrgh. Uuuuuh.",
+  "wie": "A rotting undead man, low hungry moaning, guttural, slow, wet throat. No words other than the text, purely vocal acting, raw and realistic, like foley for a horror film.",
+  "mal": 2
+ },
+ {
+  "id": "l_bruellen",
+  "t": "Rrraaaaaaargh! Raaaah!",
+  "wie": "A gigantic monster, deafening deep roar, bestial, throat full of gravel, not human. No words other than the text, purely vocal acting, raw and realistic, like foley for a horror film.",
+  "mal": 2
+ },
+ {
+  "id": "l_klagen",
+  "t": "Oooooh. Uuuuuh. Oooooh.",
+  "wie": "A woman, native German speaker, a ghost, long mournful wailing, thin and hollow, drifting in pitch, very sad. No words other than the text, purely vocal acting, raw and realistic, like foley for a horror film.",
+  "mal": 2
+ },
+ {
+  "id": "l_beten",
+  "t": "Vergib uns. Vergib uns. Vergib uns. Vergib uns.",
+  "wie": "A crowd member whispering a desperate prayer, native German speaker, breathy whisper, fast, monotone, obsessive.",
+  "mal": 2
+ },
+ {
+  "id": "v_magd",
+  "t": "Was willst du hier, Fremder? Um diese Zeit geht keiner mehr vor die Tür.",
+  "wie": "A woman, native German speaker, nineteen, bright and quick voice, curious but frightened, speaks in a hushed hurry.",
+  "mal": 1
+ },
+ {
+  "id": "v_wirt",
+  "t": "Was willst du hier, Fremder? Um diese Zeit geht keiner mehr vor die Tür.",
+  "wie": "A man, native German speaker, fifty, very fat innkeeper, booming jovial bass with a wheeze, slightly drunk.",
+  "mal": 1
+ },
+ {
+  "id": "v_fischer",
+  "t": "Was willst du hier, Fremder? Um diese Zeit geht keiner mehr vor die Tür.",
+  "wie": "A man, native German speaker, seventy, thin weathered fisherman, creaky slow voice, northern German colouring, mumbling through missing teeth.",
+  "mal": 1
+ },
+ {
+  "id": "v_dame",
+  "t": "Was willst du hier, Fremder? Um diese Zeit geht keiner mehr vor die Tür.",
+  "wie": "A woman, native German speaker, forty-five, noblewoman, cold, elegant, clipped and condescending alto.",
+  "mal": 1
+ },
+ {
+  "id": "v_schmied",
+  "t": "Was willst du hier, Fremder? Um diese Zeit geht keiner mehr vor die Tür.",
+  "wie": "A man, native German speaker, forty, blacksmith, rough smoky baritone, short of patience, blunt and loud.",
+  "mal": 1
+ },
+ {
+  "id": "v_schreiber",
+  "t": "Was willst du hier, Fremder? Um diese Zeit geht keiner mehr vor die Tür.",
+  "wie": "A man, native German speaker, thirty, nervous clerk, high nasal tenor, stammers slightly, swallowing between words.",
+  "mal": 1
+ },
+ {
+  "id": "v_nonne",
+  "t": "Was willst du hier, Fremder? Um diese Zeit geht keiner mehr vor die Tür.",
+  "wie": "A woman, native German speaker, sixty, nun, warm, calm and soft, with something hidden and threatening underneath.",
+  "mal": 1
+ },
+ {
+  "id": "v_soeldner",
+  "t": "Was willst du hier, Fremder? Um diese Zeit geht keiner mehr vor die Tür.",
+  "wie": "A man, native German speaker, thirty-five, mercenary, hoarse, mocking, chewing on something, amused by the danger.",
+  "mal": 1
+ }
+]
