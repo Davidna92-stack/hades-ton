@@ -1,0 +1,28 @@
+name: Schnelle Spur
+# Schickt ein Bild an eine öffentliche Vorführseite mit Grafikkarte (offizielle Schnittstelle von Gradio, ohne Konto, ein Versuch je Auftrag) und legt das Modell im Zweig modelle3d ab.
+on:
+  push:
+    branches: [main]
+    paths: ['auftrag_schnell/**']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  holen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet gradio_client
+      - run: python werkzeug/schnell.py 2>&1 | tee /tmp/schnell.txt
+      - name: Ablegen
+        if: always()
+        run: |
+          mkdir -p /tmp/raus; cp -r raus/. /tmp/raus/ 2>/dev/null || true; cp /tmp/schnell.txt /tmp/raus/ || true
+          git fetch -q origin modelle3d; git checkout -q -B modelle3d origin/modelle3d
+          mkdir -p modelle/schnell; cp -r /tmp/raus/. modelle/schnell/; git config user.name "Modelle von Hades"; git config user.email "modelle@users.noreply.github.com"
+          git add modelle; git diff --cached --quiet || git commit -qm "Schnelle Spur"
+          for i in $(seq 1 8); do git pull -q --rebase origin modelle3d && git push -q origin modelle3d && break; sleep $((RANDOM % 7 + 2)); done
