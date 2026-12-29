@@ -3,54 +3,46 @@
  "kerne": 4,
  "torch": "2.16.0+cpu",
  "zeilen": {
-  "sb_1d_e_1": {
-   "ton": 3.6,
-   "zeit": 32.0
+  "kv_irmhild_2": {
+   "ton": 7.6,
+   "zeit": 68.9
   },
-  "sb_2c_e_1": {
-   "ton": 2.4,
-   "zeit": 21.5
+  "kv_gerold_2": {
+   "ton": 5.68,
+   "zeit": 52.1
   },
-  "sb_3d_e_1": {
-   "ton": 2.0,
-   "zeit": 18.2
+  "kv_ennlin_f_2": {
+   "ton": 7.84,
+   "zeit": 71.6
   },
-  "sb_1a_e_2": {
-   "ton": 4.08,
-   "zeit": 35.8
+  "kv_bartel_2": {
+   "ton": 7.04,
+   "zeit": 63.9
   },
-  "sb_1c_e_2": {
-   "ton": 5.12,
-   "zeit": 44.7
+  "kv_harder_2": {
+   "ton": 8.32,
+   "zeit": 75.6
   },
-  "sb_1e_e_2": {
-   "ton": 4.56,
-   "zeit": 40.5
+  "kv_gast_2": {
+   "ton": 8.8,
+   "zeit": 80.0
   },
-  "sb_2b_e_2": {
-   "ton": 5.04,
-   "zeit": 44.3
+  "kv_geske_2": {
+   "ton": 4.64,
+   "zeit": 42.3
   },
-  "sb_2d_e_2": {
-   "ton": 5.76,
-   "zeit": 50.7
+  "kv_wenzel_2": {
+   "ton": 5.52,
+   "zeit": 49.7
   },
-  "sb_2e_e_2": {
-   "ton": 6.16,
-   "zeit": 53.9
+  "kv_veit_2": {
+   "ton": 2.8,
+   "zeit": 25.9
   },
-  "sb_3a_e_2": {
-   "ton": 3.36,
-   "zeit": 29.9
-  },
-  "sb_3c_e_2": {
-   "ton": 6.16,
-   "zeit": 54.0
-  },
-  "sb_3e_e_2": {
-   "ton": 4.56,
-   "zeit": 39.8
+  "kv_marga_2": {
+   "ton": 9.36,
+   "zeit": 84.7
   }
  },
- "laden_entwurf": 41
+ "laden_entwurf": 37
 }
