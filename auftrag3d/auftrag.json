@@ -6,18 +6,6 @@
   "args": "--help"
  },
  {
-  "id": "hirsch_t2_512",
-  "programm": "raven38/pixal3d.cpp",
-  "gewichte": "q8 trellis",
-  "args": "--models models --res 512 --faces 120000 --atlas 2048 --steps 12 --threads 4 --seed 42 bilder3d/hirsch_1.png"
- },
- {
-  "id": "hirsch_t2_1024",
-  "programm": "raven38/pixal3d.cpp",
-  "gewichte": "q8 trellis 1024",
-  "args": "--models models --res 1024 --faces 200000 --atlas 2048 --steps 12 --threads 4 --seed 42 bilder3d/hirsch_1.png"
- },
- {
   "id": "hirsch_p3d_a",
   "programm": "raven38/pixal3d.cpp",
   "gewichte": "q8 pixal",
