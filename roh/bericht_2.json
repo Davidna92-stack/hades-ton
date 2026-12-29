@@ -3,66 +3,46 @@
  "kerne": 4,
  "torch": "2.16.0+cpu",
  "zeilen": {
-  "sb_1b_k_1": {
-   "ton": 1.28,
-   "zeit": 9.8
+  "kv_irmhild_k_1": {
+   "ton": 6.96,
+   "zeit": 70.1
   },
-  "sb_1d_k_1": {
-   "ton": 2.0,
-   "zeit": 13.9
+  "kv_ennlin_1": {
+   "ton": 10.24,
+   "zeit": 102.3
   },
-  "sb_2a_k_1": {
-   "ton": 3.76,
-   "zeit": 25.0
+  "kv_volprecht_1": {
+   "ton": 8.24,
+   "zeit": 84.1
   },
-  "sb_2c_k_1": {
-   "ton": 3.12,
-   "zeit": 21.0
+  "kv_jost_1": {
+   "ton": 8.96,
+   "zeit": 91.0
   },
-  "sb_3b_k_1": {
-   "ton": 2.0,
-   "zeit": 13.7
+  "kv_kunrad_1": {
+   "ton": 10.32,
+   "zeit": 104.9
   },
-  "sb_3d_k_1": {
-   "ton": 2.0,
-   "zeit": 13.9
+  "kv_life_1": {
+   "ton": 4.96,
+   "zeit": 51.6
   },
-  "sb_1a_k_1": {
-   "ton": 2.16,
-   "zeit": 15.9
+  "kv_momme_1": {
+   "ton": 3.68,
+   "zeit": 38.2
   },
-  "sb_1c_k_1": {
-   "ton": 2.56,
-   "zeit": 18.0
-  },
-  "sb_1e_k_1": {
-   "ton": 4.8,
-   "zeit": 30.4
-  },
-  "sb_2b_k_1": {
+  "kv_hinz_1": {
    "ton": 4.24,
-   "zeit": 27.0
+   "zeit": 44.3
   },
-  "sb_2d_k_1": {
-   "ton": 4.88,
-   "zeit": 30.3
+  "kv_hungrig_1": {
+   "ton": 6.08,
+   "zeit": 62.5
   },
-  "sb_2e_k_1": {
-   "ton": 3.2,
-   "zeit": 21.0
-  },
-  "sb_3a_k_1": {
-   "ton": 2.8,
-   "zeit": 18.5
-  },
-  "sb_3c_k_1": {
-   "ton": 4.32,
-   "zeit": 26.7
-  },
-  "sb_3e_k_1": {
-   "ton": 3.36,
-   "zeit": 21.6
+  "kv_erz_1": {
+   "ton": 4.64,
+   "zeit": 47.6
   }
  },
- "laden_klon": 31
+ "laden_entwurf": 24
 }
