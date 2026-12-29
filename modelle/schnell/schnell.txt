@@ -1,7 +1,18 @@
-===== hirsch_kopf Upsampler/trellis-2
-Loaded as API: https://upsampler-trellis-2.hf.space
-/image_to_glb ( image, seed=-1, resolution=1024, decimation_target=200000, texture_size=2048 ) -> ['3D model (GLB)']
-/texture_mesh ( mesh_file, image, seed=-1, resolution=1024, texture_size=2048 ) -> ['Textured model (GLB)']
-/image_to_glb 57.8 s /tmp/dl/5c541af4edc377cba0694d9cae165ce0a98b5abfae5b87a818340b9d36d48833/trellis2-1798525031235.glb
-Datei /tmp/dl/5c541af4edc377cba0694d9cae165ce0a98b5abfae5b87a818340b9d36d48833/trellis2-1798525031235.glb 7163056
-Dauer 58.2 s
+===== gehaeutet_7 black-forest-labs/FLUX.1-schnell
+Loaded as API: https://black-forest-labs-flux-1-schnell.hf.space
+/infer ( prompt, seed=0, randomize_seed=True, width=1024, height=1024, num_inference_steps=4 ) -> ['Result', 'Seed']
+/infer 12.6 s ('/tmp/dl/3319b026b192b90781ef63445e4b48737cd921db703398f24585f45908caab46/image.webp', 7)
+Datei /tmp/dl/3319b026b192b90781ef63445e4b48737cd921db703398f24585f45908caab46/image.webp 47984
+Dauer 13.2 s
+===== gehaeutet_21 black-forest-labs/FLUX.1-schnell
+Loaded as API: https://black-forest-labs-flux-1-schnell.hf.space
+/infer ( prompt, seed=0, randomize_seed=True, width=1024, height=1024, num_inference_steps=4 ) -> ['Result', 'Seed']
+/infer 21.1 s ('/tmp/dl/f47a075f1ec92f743c3d347125b631c897c75f998984a22429e15690d0f06c91/image.webp', 21)
+Datei /tmp/dl/f47a075f1ec92f743c3d347125b631c897c75f998984a22429e15690d0f06c91/image.webp 63230
+Dauer 21.5 s
+===== zeig_z Tongyi-MAI/Z-Image-Turbo
+Loaded as API: https://tongyi-mai-z-image-turbo.hf.space
+/generate ( prompt, resolution=1024x1024 ( 1:1 ), seed=42, steps=8, shift=3.0, random_seed=True, gallery_images=[] ) -> ['Generated Images', 'Seed Used', 'Seed']
+===== zeig_q Qwen/Qwen-Image-2512
+Loaded as API: https://qwen-qwen-image-2512.hf.space
+/infer ( prompt, seed=0, randomize_seed=True, aspect_ratio=16:9, guidance_scale=4.0, num_inference_steps=50, prompt_enhance=True ) -> ['Result', 'Seed']
