@@ -2,5 +2,15 @@
  "rechner": "x86_64",
  "kerne": 4,
  "torch": "2.16.0+cpu",
- "zeilen": {}
+ "zeilen": {
+  "kx_620d2a85_1": {
+   "ton": 7.36,
+   "zeit": 48.5
+  },
+  "kx_978457aa_1": {
+   "ton": 3.44,
+   "zeit": 27.0
+  }
+ },
+ "laden_klon": 42
 }
