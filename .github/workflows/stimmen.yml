@@ -16,7 +16,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        teil: [0, 1, 2, 3]
+        teil: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -29,7 +29,7 @@ jobs:
       - name: Aufnehmen
         env:
           TEIL: ${{ matrix.teil }}
-          TEILE: 4
+          TEILE: 16
         run: python werkzeug/aufnehmen.py
       - name: Ablegen
         if: always()

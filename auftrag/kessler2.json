@@ -1,0 +1,2858 @@
+[
+{
+"id": "kz_17636203",
+"t": "Ja.",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_4db01261",
+"t": "Nichts.",
+"klon": "roh/david_fluestert_2.flac",
+"kt": "Mach kein Licht. Es steht genau hinter dir.",
+"mal": 1
+},
+{
+"id": "kz_25a1ab92",
+"t": "Auf dem Kesslerhof liegt ein Mann im Keller. Sie essen ihn.",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_e0620404",
+"t": "Er lebt noch.",
+"klon": "roh/david_trauert_2.flac",
+"kt": "Ich habe ihn zugedeckt. Er sah aus, als würde er nur schlafen.",
+"mal": 1
+},
+{
+"id": "kz_b9e24c64",
+"t": "Was haben deine Männer auf dem Kesslerhof gefunden?",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_bc6786ea",
+"t": "Und wo sind sie jetzt?",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_a87ab1cf",
+"t": "Veit und Ortwin kommen nicht zurück.",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_8df3f713",
+"t": "Es tut mir leid.",
+"klon": "roh/david_trauert_2.flac",
+"kt": "Ich habe ihn zugedeckt. Er sah aus, als würde er nur schlafen.",
+"mal": 1
+},
+{
+"id": "kz_6e58f3c8",
+"t": "Was hast du gesagt?",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_3be5d46f",
+"t": "Wie geht es dir?",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_580c4e42",
+"t": "Du hast frische Kohle.",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_017722d4",
+"t": "Was hat er erzählt?",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_aa2212d4",
+"t": "Was ist mit Jost?",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_1802217e",
+"t": "Er ist weg. Er wollte nur das Salz auf den Kesslerhof bringen und am selben Abend hier schlafen. Sein Bündel liegt noch oben.",
+"klon": "roh/kv_marga_1.flac",
+"kt": "Die haben immer welches. Hell, mager, ganz zart. Frag mich nicht, was für ein Tier das ist. Ich habe auch nicht gefragt.",
+"mal": 1
+},
+{
+"id": "kz_d15a43e1",
+"t": "Vielleicht ist er weitergezogen.",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_de55d6ec",
+"t": "Ohne seine Nadeln? Der zählt die nachts, damit er einschläft.",
+"klon": "roh/kv_marga_1.flac",
+"kt": "Die haben immer welches. Hell, mager, ganz zart. Frag mich nicht, was für ein Tier das ist. Ich habe auch nicht gefragt.",
+"mal": 1
+},
+{
+"id": "kz_6a4c7abe",
+"t": "Geh hin, David. Frag einfach nach ihm.",
+"klon": "roh/kv_marga_1.flac",
+"kt": "Die haben immer welches. Hell, mager, ganz zart. Frag mich nicht, was für ein Tier das ist. Ich habe auch nicht gefragt.",
+"mal": 1
+},
+{
+"id": "kz_ec475354",
+"t": "Warum gehst du nicht selbst?",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_cdf3b03e",
+"t": "Weil ich seit der Ernte ihr Fleisch brate. Und weil ich nicht wissen will, was du mir dann erzählst.",
+"klon": "roh/kv_marga_1.flac",
+"kt": "Die haben immer welches. Hell, mager, ganz zart. Frag mich nicht, was für ein Tier das ist. Ich habe auch nicht gefragt.",
+"mal": 1
+},
+{
+"id": "kz_c94c2047",
+"t": "Woher hast du noch Fleisch?",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_a3c900bd",
+"t": "Vom Kesslerhof, hinter den Feldern vom Hargenhof. Alle anderen haben seit der Ernte keins mehr.",
+"klon": "roh/kv_marga_1.flac",
+"kt": "Die haben immer welches. Hell, mager, ganz zart. Frag mich nicht, was für ein Tier das ist. Ich habe auch nicht gefragt.",
+"mal": 1
+},
+{
+"id": "kz_702222c7",
+"t": "Und die Kesslers schon?",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_1df1ba1c",
+"t": "Die haben immer welches. Hell, mager, ganz zart. Frag mich nicht, was für ein Tier das ist. Ich habe auch nicht gefragt.",
+"klon": "roh/kv_marga_1.flac",
+"kt": "Die haben immer welches. Hell, mager, ganz zart. Frag mich nicht, was für ein Tier das ist. Ich habe auch nicht gefragt.",
+"mal": 1
+},
+{
+"id": "kz_91388dcb",
+"t": "Kein Speck mehr auf der Tafel?",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_d8270fa7",
+"t": "Rüben. Ab heute gibt es Rüben. Neulich Nacht hatten drei Gäste auf einmal solchen Hunger, dass ich die Küche abschließen musste. Nach einer Stunde war es vorbei.",
+"klon": "roh/kv_marga_1.flac",
+"kt": "Die haben immer welches. Hell, mager, ganz zart. Frag mich nicht, was für ein Tier das ist. Ich habe auch nicht gefragt.",
+"mal": 1
+},
+{
+"id": "kz_9e4ab8fb",
+"t": "Und du?",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_f459a2b8",
+"t": "Ich koche nur. Ich esse nie, was ich koche. Alte Regel.",
+"klon": "roh/kv_marga_1.flac",
+"kt": "Die haben immer welches. Hell, mager, ganz zart. Frag mich nicht, was für ein Tier das ist. Ich habe auch nicht gefragt.",
+"mal": 1
+},
+{
+"id": "kz_b72edff3",
+"t": "Und dann?",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_4b0ed62c",
+"t": "Hat er noch etwas gesagt?",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_c4575504",
+"t": "Es hat nicht geregnet.",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_0201a82b",
+"t": "Ich weiß.",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_60e48537",
+"t": "Warum?",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_5ad61be8",
+"t": "Kennst du den Kesslerhof?",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_ac73cc77",
+"t": "Er liegt gleich hinter deinem Hügel.",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_a7126a89",
+"t": "Auf dem Kesslerhof ist es jetzt still.",
+"klon": "roh/david_trauert_2.flac",
+"kt": "Ich habe ihn zugedeckt. Er sah aus, als würde er nur schlafen.",
+"mal": 1
+},
+{
+"id": "kz_46ff2e7c",
+"t": "Und wie riecht es?",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_e7a16366",
+"t": "Nein.",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_aa635350",
+"t": "Was?",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_2e405d99",
+"t": "Wer hat dir das angetan?",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_0e17f7a8",
+"t": "Bote.",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_62171927",
+"t": "Was schreibst du da?",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_81192810",
+"t": "Genau.",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_1f51c5c6",
+"t": "Fleisch.",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_eee56094",
+"t": "Gut.",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_8f3ea3e4",
+"t": "Ein Gast! Und so dünn. Dreh dich mal um, Junge.",
+"klon": "roh/kv_irmhild_1.flac",
+"kt": "Und jetzt du. Mund auf. Du hast schon einmal gegessen, da ist das zweite Mal nur noch Höflichkeit.",
+"mal": 1
+},
+{
+"id": "kz_8e1dc55b",
+"t": "Damit ich sehe, wie viel in dich hineingeht.",
+"klon": "roh/kv_irmhild_1.flac",
+"kt": "Und jetzt du. Mund auf. Du hast schon einmal gegessen, da ist das zweite Mal nur noch Höflichkeit.",
+"mal": 1
+},
+{
+"id": "kz_4188dc95",
+"t": "Ich suche Jost, den Hausierer.",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_7d3de5a6",
+"t": "Den suchen wir auch. Sein Teller steht da, siehst du?",
+"klon": "roh/kv_irmhild_1.flac",
+"kt": "Und jetzt du. Mund auf. Du hast schon einmal gegessen, da ist das zweite Mal nur noch Höflichkeit.",
+"mal": 1
+},
+{
+"id": "kz_81df0d4a",
+"t": "Er wollte euch Salz bringen.",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_656ab610",
+"t": "Dann kommt er noch. Wer hier einmal gegessen hat, kommt wieder.",
+"klon": "roh/kv_irmhild_1.flac",
+"kt": "Und jetzt du. Mund auf. Du hast schon einmal gegessen, da ist das zweite Mal nur noch Höflichkeit.",
+"mal": 1
+},
+{
+"id": "kz_434016bb",
+"t": "Komm heute Abend, wenn es dunkel ist. Dann sitzen alle am Tisch, und einer weiß bestimmt etwas.",
+"klon": "roh/kv_irmhild_1.flac",
+"kt": "Und jetzt du. Mund auf. Du hast schon einmal gegessen, da ist das zweite Mal nur noch Höflichkeit.",
+"mal": 1
+},
+{
+"id": "kz_4aa1b8fb",
+"t": "Wie viele seid ihr hier?",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_d196bdca",
+"t": "Elf. Mit dir zwölf.",
+"klon": "roh/kv_irmhild_1.flac",
+"kt": "Und jetzt du. Mund auf. Du hast schon einmal gegessen, da ist das zweite Mal nur noch Höflichkeit.",
+"mal": 1
+},
+{
+"id": "kz_4c9aa475",
+"t": "Ich bleibe nicht.",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_b1bca538",
+"t": "Das hat Geske auch gesagt. Im Frühjahr.",
+"klon": "roh/kv_irmhild_1.flac",
+"kt": "Und jetzt du. Mund auf. Du hast schon einmal gegessen, da ist das zweite Mal nur noch Höflichkeit.",
+"mal": 1
+},
+{
+"id": "kz_b879b229",
+"t": "Kann ich jetzt schon etwas essen?",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_e63d96a7",
+"t": "Am Tag wird gekocht. Gegessen wird, wenn alle da sind.",
+"klon": "roh/kv_irmhild_1.flac",
+"kt": "Und jetzt du. Mund auf. Du hast schon einmal gegessen, da ist das zweite Mal nur noch Höflichkeit.",
+"mal": 1
+},
+{
+"id": "kz_0781804c",
+"t": "Auch kein Stück Brot?",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_8854d8eb",
+"t": "Brot haben wir keins. Brot braucht man nur, wenn das Fleisch nicht reicht.",
+"klon": "roh/kv_irmhild_1.flac",
+"kt": "Und jetzt du. Mund auf. Du hast schon einmal gegessen, da ist das zweite Mal nur noch Höflichkeit.",
+"mal": 1
+},
+{
+"id": "kz_0565d336",
+"t": "Da bin ich.",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_d2681ead",
+"t": "Setz dich. Nein, nicht da. Da sitzt mein Mann.",
+"klon": "roh/kv_irmhild_1.flac",
+"kt": "Und jetzt du. Mund auf. Du hast schon einmal gegessen, da ist das zweite Mal nur noch Höflichkeit.",
+"mal": 1
+},
+{
+"id": "kz_c38dc69d",
+"t": "Der Stuhl ist leer.",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_8068a719",
+"t": "Er kommt nur nicht mehr so oft herauf. … Es gibt Eintopf.",
+"klon": "roh/kv_irmhild_1.flac",
+"kt": "Und jetzt du. Mund auf. Du hast schon einmal gegessen, da ist das zweite Mal nur noch Höflichkeit.",
+"mal": 1
+},
+{
+"id": "kz_8e7291fe",
+"t": "Ich esse mit.",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_3a5ab1c0",
+"t": "Braver Junge. Langsam, es ist heiß.",
+"klon": "roh/kv_irmhild_1.flac",
+"kt": "Und jetzt du. Mund auf. Du hast schon einmal gegessen, da ist das zweite Mal nur noch Höflichkeit.",
+"mal": 1
+},
+{
+"id": "kz_bb290dee",
+"t": "Danke, ich habe keinen Hunger.",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_3f1867ab",
+"t": "Doch. Den haben alle. Manche merken es nur später.",
+"klon": "roh/kv_irmhild_1.flac",
+"kt": "Und jetzt du. Mund auf. Du hast schon einmal gegessen, da ist das zweite Mal nur noch Höflichkeit.",
+"mal": 1
+},
+{
+"id": "kz_61fee339",
+"t": "Wo soll ich nach Jost suchen?",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_3131de25",
+"t": "Sein Karren liegt im Dämmerholz, am alten Kohlenweg. Gerold hat ihn gefunden.",
+"klon": "roh/kv_irmhild_1.flac",
+"kt": "Und jetzt du. Mund auf. Du hast schon einmal gegessen, da ist das zweite Mal nur noch Höflichkeit.",
+"mal": 1
+},
+{
+"id": "kz_b63428db",
+"t": "Vorhin hast du noch gesagt, er kommt.",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_22fe84a0",
+"t": "Vorhin hast du noch nicht bei uns gesessen.",
+"klon": "roh/kv_irmhild_1.flac",
+"kt": "Und jetzt du. Mund auf. Du hast schon einmal gegessen, da ist das zweite Mal nur noch Höflichkeit.",
+"mal": 1
+},
+{
+"id": "kz_72fd9be6",
+"t": "Gleich dahinter haust Harder, der Köhler. War schon immer ein Finsterer. Frag ihn, was er da brennt, wenn es nachts so süß riecht.",
+"klon": "roh/kv_irmhild_1.flac",
+"kt": "Und jetzt du. Mund auf. Du hast schon einmal gegessen, da ist das zweite Mal nur noch Höflichkeit.",
+"mal": 1
+},
+{
+"id": "kz_79081575",
+"t": "Dein Mann will sterben.",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_19c65b62",
+"t": "Das will er seit acht Jahren, und ich würde ihn gern gehen lassen. Aber dann sitzen hier zwölf Leute am Tisch, und die haben Hunger.",
+"klon": "roh/kv_irmhild_k_1.flac",
+"kt": "Und jetzt du. Du hast den ganzen Herbst Margas Speck gegessen, Junge. Was glaubst du, woher der kommt?",
+"mal": 1
+},
+{
+"id": "kz_522dee96",
+"t": "Ihr esst ihn auf, und er hat sich bei mir entschuldigt. Er. Bei mir.",
+"klon": "roh/david_trauert_2.flac",
+"kt": "Ich habe ihn zugedeckt. Er sah aus, als würde er nur schlafen.",
+"mal": 1
+},
+{
+"id": "kz_6bba584f",
+"t": "Ja. So ist er. … So war er immer.",
+"klon": "roh/kv_irmhild_k_1.flac",
+"kt": "Und jetzt du. Du hast den ganzen Herbst Margas Speck gegessen, Junge. Was glaubst du, woher der kommt?",
+"mal": 1
+},
+{
+"id": "kz_d8746954",
+"t": "Gib mir den Tropfen, Irmhild.",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_15389fd9",
+"t": "Ich habe ihn jeden Abend in der Hand gehabt. Jeden Abend habe ich gedacht: morgen.",
+"klon": "roh/kv_irmhild_k_1.flac",
+"kt": "Und jetzt du. Du hast den ganzen Herbst Margas Speck gegessen, Junge. Was glaubst du, woher der kommt?",
+"mal": 1
+},
+{
+"id": "kz_459922dc",
+"t": "Heute ist es so weit.",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_c9405235",
+"t": "Dann lass mich das machen. Er soll meine Hände sehen und nicht deine.",
+"klon": "roh/kv_irmhild_k_1.flac",
+"kt": "Und jetzt du. Du hast den ganzen Herbst Margas Speck gegessen, Junge. Was glaubst du, woher der kommt?",
+"mal": 1
+},
+{
+"id": "kz_324a5635",
+"t": "Ich habe heute schon einen hergegeben.",
+"klon": "roh/kv_irmhild_k_1.flac",
+"kt": "Und jetzt du. Du hast den ganzen Herbst Margas Speck gegessen, Junge. Was glaubst du, woher der kommt?",
+"mal": 1
+},
+{
+"id": "kz_a311fba7",
+"t": "Er wartet unten. Auf dich, nicht auf mich.",
+"klon": "roh/david_fluestert_2.flac",
+"kt": "Mach kein Licht. Es steht genau hinter dir.",
+"mal": 1
+},
+{
+"id": "kz_8a746973",
+"t": "Acht Jahre habe ich nicht hingesehen. … Dann muss ich heute zweimal hinsehen.",
+"klon": "roh/kv_irmhild_k_1.flac",
+"kt": "Und jetzt du. Du hast den ganzen Herbst Margas Speck gegessen, Junge. Was glaubst du, woher der kommt?",
+"mal": 1
+},
+{
+"id": "kz_90d78600",
+"t": "Ich nehme ihn mir.",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_c755ebe3",
+"t": "Dann nimm. Ich halte still. Darin haben wir hier alle Übung.",
+"klon": "roh/kv_irmhild_k_1.flac",
+"kt": "Und jetzt du. Du hast den ganzen Herbst Margas Speck gegessen, Junge. Was glaubst du, woher der kommt?",
+"mal": 1
+},
+{
+"id": "kz_2734e1a5",
+"t": "Und mach die Klappe hinter dir zu. Es zieht.",
+"klon": "roh/kv_irmhild_k_1.flac",
+"kt": "Und jetzt du. Du hast den ganzen Herbst Margas Speck gegessen, Junge. Was glaubst du, woher der kommt?",
+"mal": 1
+},
+{
+"id": "kz_cc99dafb",
+"t": "Iss. Dann redet es sich leichter.",
+"klon": "roh/kv_irmhild_1.flac",
+"kt": "Und jetzt du. Mund auf. Du hast schon einmal gegessen, da ist das zweite Mal nur noch Höflichkeit.",
+"mal": 1
+},
+{
+"id": "kz_b480d4ea",
+"t": "Früher hatten wir einen Hund. Früher.",
+"klon": "roh/kv_irmhild_1.flac",
+"kt": "Und jetzt du. Mund auf. Du hast schon einmal gegessen, da ist das zweite Mal nur noch Höflichkeit.",
+"mal": 1
+},
+{
+"id": "kz_0213c0d8",
+"t": "Volprecht spricht das Gebet. Er hat es selbst geschrieben. Es ist sehr dankbar.",
+"klon": "roh/kv_irmhild_1.flac",
+"kt": "Und jetzt du. Mund auf. Du hast schon einmal gegessen, da ist das zweite Mal nur noch Höflichkeit.",
+"mal": 1
+},
+{
+"id": "kz_2af0827a",
+"t": "Keiner steht hungrig auf.",
+"klon": "roh/kv_irmhild_1.flac",
+"kt": "Und jetzt du. Mund auf. Du hast schon einmal gegessen, da ist das zweite Mal nur noch Höflichkeit.",
+"mal": 1
+},
+{
+"id": "kz_2beb1d4e",
+"t": "Der Kessel ist nie leer. Nie.",
+"klon": "roh/kv_irmhild_1.flac",
+"kt": "Und jetzt du. Mund auf. Du hast schon einmal gegessen, da ist das zweite Mal nur noch Höflichkeit.",
+"mal": 1
+},
+{
+"id": "kz_306a2262",
+"t": "Du bist dünn geworden, Junge.",
+"klon": "roh/kv_irmhild_1.flac",
+"kt": "Und jetzt du. Mund auf. Du hast schon einmal gegessen, da ist das zweite Mal nur noch Höflichkeit.",
+"mal": 1
+},
+{
+"id": "kz_09b23bd4",
+"t": "Die Leiter habe ich hier oben, Junge.",
+"klon": "roh/kv_irmhild_k_1.flac",
+"kt": "Und jetzt du. Du hast den ganzen Herbst Margas Speck gegessen, Junge. Was glaubst du, woher der kommt?",
+"mal": 1
+},
+{
+"id": "kz_a48bf852",
+"t": "Ruf ruhig. Man hört es nur hier.",
+"klon": "roh/kv_irmhild_k_1.flac",
+"kt": "Und jetzt du. Du hast den ganzen Herbst Margas Speck gegessen, Junge. Was glaubst du, woher der kommt?",
+"mal": 1
+},
+{
+"id": "kz_4e6158ba",
+"t": "Der Herr Kunrad hat auch gerufen. Jetzt ist er ganz artig.",
+"klon": "roh/kv_irmhild_k_1.flac",
+"kt": "Und jetzt du. Du hast den ganzen Herbst Margas Speck gegessen, Junge. Was glaubst du, woher der kommt?",
+"mal": 1
+},
+{
+"id": "kz_0198028c",
+"t": "Ich sitze gern auf der Klappe. Man spürt durchs Holz, wie einer müde wird.",
+"klon": "roh/kv_irmhild_k_1.flac",
+"kt": "Und jetzt du. Du hast den ganzen Herbst Margas Speck gegessen, Junge. Was glaubst du, woher der kommt?",
+"mal": 1
+},
+{
+"id": "kz_1c7e7cfe",
+"t": "Schlaf ein bisschen. Wer schläft, bleibt zart.",
+"klon": "roh/kv_irmhild_k_1.flac",
+"kt": "Und jetzt du. Du hast den ganzen Herbst Margas Speck gegessen, Junge. Was glaubst du, woher der kommt?",
+"mal": 1
+},
+{
+"id": "kz_8117520e",
+"t": "Leonhard? … Hast du Durst, mein Herz?",
+"klon": "roh/kv_irmhild_k_1.flac",
+"kt": "Und jetzt du. Du hast den ganzen Herbst Margas Speck gegessen, Junge. Was glaubst du, woher der kommt?",
+"mal": 1
+},
+{
+"id": "kz_1c60c47a",
+"t": "Gerold. Bring deinem Vater Wasser.",
+"klon": "roh/kv_irmhild_1.flac",
+"kt": "Und jetzt du. Mund auf. Du hast schon einmal gegessen, da ist das zweite Mal nur noch Höflichkeit.",
+"mal": 1
+},
+{
+"id": "kz_c63d0dfd",
+"t": "Er sagt, du wärmst vorher das Messer an.",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_891041fd",
+"t": "Unter der Achsel. Weil es ihm einmal zu kalt war.",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_96fd6b26",
+"t": "Das weiß er noch.",
+"klon": "roh/kv_gerold_2.flac",
+"kt": "Ich weiß. Ich schneide ihn jeden Morgen, und jeden Morgen sagt er danke.",
+"mal": 1
+},
+{
+"id": "kz_cba5d329",
+"t": "Er will sterben, Gerold.",
+"klon": "roh/david_trauert_2.flac",
+"kt": "Ich habe ihn zugedeckt. Er sah aus, als würde er nur schlafen.",
+"mal": 1
+},
+{
+"id": "kz_7c042e13",
+"t": "Ich weiß. Ich schneide ihn jeden Morgen, und jeden Morgen sagt er danke.",
+"klon": "roh/kv_gerold_2.flac",
+"kt": "Ich weiß. Ich schneide ihn jeden Morgen, und jeden Morgen sagt er danke.",
+"mal": 1
+},
+{
+"id": "kz_374082e9",
+"t": "Mutter trägt den Tropfen um den Hals. Komm. Ich gehe vor.",
+"klon": "roh/kv_gerold_2.flac",
+"kt": "Ich weiß. Ich schneide ihn jeden Morgen, und jeden Morgen sagt er danke.",
+"mal": 1
+},
+{
+"id": "kz_6b8738cb",
+"t": "Ich tue dir nichts. Lass mich hinauf.",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_737bb715",
+"t": "Das entscheidet Mutter.",
+"klon": "roh/kv_gerold_2.flac",
+"kt": "Ich weiß. Ich schneide ihn jeden Morgen, und jeden Morgen sagt er danke.",
+"mal": 1
+},
+{
+"id": "kz_206adf81",
+"t": "Und was entscheidest du?",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_8dad352d",
+"t": "Ich schneide.",
+"klon": "roh/kv_gerold_2.flac",
+"kt": "Ich weiß. Ich schneide ihn jeden Morgen, und jeden Morgen sagt er danke.",
+"mal": 1
+},
+{
+"id": "kz_b6d63784",
+"t": "Geh mir aus dem Weg.",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_9ef30b64",
+"t": "Mutter sagt, du bleibst.",
+"klon": "roh/kv_gerold_2.flac",
+"kt": "Ich weiß. Ich schneide ihn jeden Morgen, und jeden Morgen sagt er danke.",
+"mal": 1
+},
+{
+"id": "kz_01292fde",
+"t": "Was hackst du da?",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_17b5cb6c",
+"t": "Fleisch.",
+"klon": "roh/kv_gerold_2.flac",
+"kt": "Ich weiß. Ich schneide ihn jeden Morgen, und jeden Morgen sagt er danke.",
+"mal": 1
+},
+{
+"id": "kz_6a139115",
+"t": "Von welchem Tier?",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_c3bfa974",
+"t": "Gesprächig bist du nicht.",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_b61478d7",
+"t": "Hacken geht auch ohne Reden.",
+"klon": "roh/kv_gerold_2.flac",
+"kt": "Ich weiß. Ich schneide ihn jeden Morgen, und jeden Morgen sagt er danke.",
+"mal": 1
+},
+{
+"id": "kz_1f0d42f0",
+"t": "Redest du auch über etwas anderes?",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_667a5971",
+"t": "Er schreit nicht mehr. Früher hat er geschrien. Das war besser.",
+"klon": "roh/kv_gerold_2.flac",
+"kt": "Ich weiß. Ich schneide ihn jeden Morgen, und jeden Morgen sagt er danke.",
+"mal": 1
+},
+{
+"id": "kz_98bac32a",
+"t": "Wer hat geschrien?",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_8d1f3add",
+"t": "Frag Mutter.",
+"klon": "roh/kv_gerold_2.flac",
+"kt": "Ich weiß. Ich schneide ihn jeden Morgen, und jeden Morgen sagt er danke.",
+"mal": 1
+},
+{
+"id": "kz_cfac6893",
+"t": "Geh zurück in die Ecke.",
+"klon": "roh/kv_gerold_2.flac",
+"kt": "Ich weiß. Ich schneide ihn jeden Morgen, und jeden Morgen sagt er danke.",
+"mal": 1
+},
+{
+"id": "kz_46084c2f",
+"t": "Vater. Wasser.",
+"klon": "roh/kv_gerold_2.flac",
+"kt": "Ich weiß. Ich schneide ihn jeden Morgen, und jeden Morgen sagt er danke.",
+"mal": 1
+},
+{
+"id": "kz_c652ef90",
+"t": "Morgen wieder.",
+"klon": "roh/kv_gerold_2.flac",
+"kt": "Ich weiß. Ich schneide ihn jeden Morgen, und jeden Morgen sagt er danke.",
+"mal": 1
+},
+{
+"id": "kz_5c4e2e48",
+"t": "Komm. Ich gehe vor.",
+"klon": "roh/kv_gerold_2.flac",
+"kt": "Ich weiß. Ich schneide ihn jeden Morgen, und jeden Morgen sagt er danke.",
+"mal": 1
+},
+{
+"id": "kz_d028f212",
+"t": "Pökelfleisch vom Kesslerhof. Vier Heller das Stück.",
+"klon": "roh/kv_ennlin_f_1.flac",
+"kt": "Er war kein böser Mensch. Er war nur der Einzige, der nie Nein gesagt hat.",
+"mal": 1
+},
+{
+"id": "kz_882b08c7",
+"t": "Riecht gut.",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_0264c51e",
+"t": "Kauf keins.",
+"klon": "roh/kv_ennlin_2.flac",
+"kt": "Er hat die Tür zugehalten, von innen, damit sie mir nicht nachlaufen. Lauf, Ennlin, hat er gesagt. Immer wieder.",
+"mal": 1
+},
+{
+"id": "kz_bf20e0f2",
+"t": "Vier Heller, habe ich gesagt.",
+"klon": "roh/kv_ennlin_f_1.flac",
+"kt": "Er war kein böser Mensch. Er war nur der Einzige, der nie Nein gesagt hat.",
+"mal": 1
+},
+{
+"id": "kz_2008600e",
+"t": "Du. … Setz dich, wenn du willst. Es gibt Kohl.",
+"klon": "roh/kv_ennlin_f_1.flac",
+"kt": "Er war kein böser Mensch. Er war nur der Einzige, der nie Nein gesagt hat.",
+"mal": 1
+},
+{
+"id": "kz_2db417b1",
+"t": "Warum soll ich keins kaufen?",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_6b345850",
+"t": "Das habe ich nicht gesagt.",
+"klon": "roh/kv_ennlin_2.flac",
+"kt": "Er hat die Tür zugehalten, von innen, damit sie mir nicht nachlaufen. Lauf, Ennlin, hat er gesagt. Immer wieder.",
+"mal": 1
+},
+{
+"id": "kz_97ad807a",
+"t": "Doch.",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_cb629539",
+"t": "Dann hast du dich verhört. Das passiert hier vielen. Die leben am längsten.",
+"klon": "roh/kv_ennlin_2.flac",
+"kt": "Er hat die Tür zugehalten, von innen, damit sie mir nicht nachlaufen. Lauf, Ennlin, hat er gesagt. Immer wieder.",
+"mal": 1
+},
+{
+"id": "kz_86590654",
+"t": "Wer hat dir die Hände zerkratzt?",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_4caa6015",
+"t": "Ich selbst, nachts im Schlaf. Wenn der Hunger kommt, müssen die Hände irgendwohin.",
+"klon": "roh/kv_ennlin_2.flac",
+"kt": "Er hat die Tür zugehalten, von innen, damit sie mir nicht nachlaufen. Lauf, Ennlin, hat er gesagt. Immer wieder.",
+"mal": 1
+},
+{
+"id": "kz_60a66d59",
+"t": "Kann ich mit dir allein reden?",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_0fe85947",
+"t": "Auf dem Hof ist man nie allein. Unter den Dielen liegt etwas, das hört immer mit.",
+"klon": "roh/kv_ennlin_2.flac",
+"kt": "Er hat die Tür zugehalten, von innen, damit sie mir nicht nachlaufen. Lauf, Ennlin, hat er gesagt. Immer wieder.",
+"mal": 1
+},
+{
+"id": "kz_4d53060a",
+"t": "Ich habe nichts gehört.",
+"klon": "roh/david_fluestert_2.flac",
+"kt": "Mach kein Licht. Es steht genau hinter dir.",
+"mal": 1
+},
+{
+"id": "kz_f6239ad8",
+"t": "Dann hast du noch nicht genug von unserer Suppe gegessen.",
+"klon": "roh/kv_ennlin_2.flac",
+"kt": "Er hat die Tür zugehalten, von innen, damit sie mir nicht nachlaufen. Lauf, Ennlin, hat er gesagt. Immer wieder.",
+"mal": 1
+},
+{
+"id": "kz_89b0a8ec",
+"t": "Ich habe Hunger. Ganz normalen. Um zwölf und um sechs. Weißt du, wie schön das ist?",
+"klon": "roh/kv_ennlin_f_1.flac",
+"kt": "Er war kein böser Mensch. Er war nur der Einzige, der nie Nein gesagt hat.",
+"mal": 1
+},
+{
+"id": "kz_a1f78c23",
+"t": "Was kochst du?",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_f91c5f27",
+"t": "Kohl. Nur Kohl. Ich esse nie wieder etwas, das Danke sagen kann.",
+"klon": "roh/kv_ennlin_f_1.flac",
+"kt": "Er war kein böser Mensch. Er war nur der Einzige, der nie Nein gesagt hat.",
+"mal": 1
+},
+{
+"id": "kz_ad7ef7a3",
+"t": "Was ist aus Gerold geworden?",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_7a7db00f",
+"t": "Er lebt nicht mehr. Er hat die Tür zugehalten, von innen, damit sie mir nicht nachlaufen. Dabei hat er immer dasselbe gesagt: Lauf, Ennlin. Acht Jahre kein Wort, und dann das.",
+"klon": "roh/kv_ennlin_f_1.flac",
+"kt": "Er war kein böser Mensch. Er war nur der Einzige, der nie Nein gesagt hat.",
+"mal": 1
+},
+{
+"id": "kz_80a44f8f",
+"t": "Du hast ihn unten liegen lassen. Ich habe ihn neben seinen Vater gelegt. Er war kein böser Mensch. Er hat nur nie Nein gesagt.",
+"klon": "roh/kv_ennlin_f_1.flac",
+"kt": "Er war kein böser Mensch. Er war nur der Einzige, der nie Nein gesagt hat.",
+"mal": 1
+},
+{
+"id": "kz_60ab8214",
+"t": "Er hat die Tür zugehalten, von innen, damit sie mir nicht nachlaufen. Lauf, Ennlin, hat er gesagt. Immer wieder.",
+"klon": "roh/kv_ennlin_f_1.flac",
+"kt": "Er war kein böser Mensch. Er war nur der Einzige, der nie Nein gesagt hat.",
+"mal": 1
+},
+{
+"id": "kz_64a90824",
+"t": "Zweimal in seinem Leben hat er Nein gesagt. Beide Male in derselben Nacht.",
+"klon": "roh/kv_ennlin_f_1.flac",
+"kt": "Er war kein böser Mensch. Er war nur der Einzige, der nie Nein gesagt hat.",
+"mal": 1
+},
+{
+"id": "kz_d04dbc3c",
+"t": "Du hast ihn unten liegen lassen. Ich habe ihn neben seinen Vater gelegt. Er war kein böser Mensch. Er war nur der Einzige, der nie Nein gesagt hat.",
+"klon": "roh/kv_ennlin_f_1.flac",
+"kt": "Er war kein böser Mensch. Er war nur der Einzige, der nie Nein gesagt hat.",
+"mal": 1
+},
+{
+"id": "kz_a849cbba",
+"t": "Hörst du das? Nichts. Schön, oder?",
+"klon": "roh/kv_ennlin_f_1.flac",
+"kt": "Er war kein böser Mensch. Er war nur der Einzige, der nie Nein gesagt hat.",
+"mal": 1
+},
+{
+"id": "kz_1d14ed59",
+"t": "Der Kohl steht gut. Ich weiß nicht, warum. Ich will es auch nicht wissen.",
+"klon": "roh/kv_ennlin_f_1.flac",
+"kt": "Er war kein böser Mensch. Er war nur der Einzige, der nie Nein gesagt hat.",
+"mal": 1
+},
+{
+"id": "kz_124d1c0d",
+"t": "Pökelfleisch vom Kesslerhof!",
+"klon": "roh/kv_ennlin_f_1.flac",
+"kt": "Er war kein böser Mensch. Er war nur der Einzige, der nie Nein gesagt hat.",
+"mal": 1
+},
+{
+"id": "kz_2950ee67",
+"t": "Vier Heller das Stück.",
+"klon": "roh/kv_ennlin_f_1.flac",
+"kt": "Er war kein böser Mensch. Er war nur der Einzige, der nie Nein gesagt hat.",
+"mal": 1
+},
+{
+"id": "kz_6d0f5475",
+"t": "Geh weiter. Bitte.",
+"klon": "roh/kv_ennlin_2.flac",
+"kt": "Er hat die Tür zugehalten, von innen, damit sie mir nicht nachlaufen. Lauf, Ennlin, hat er gesagt. Immer wieder.",
+"mal": 1
+},
+{
+"id": "kz_b40164cc",
+"t": "Setz dich zu uns, Bruder. Wo zwei oder drei beisammen sind, da ist ein Teller mehr.",
+"klon": "roh/kv_volprecht_2.flac",
+"kt": "Setz dich zu uns, Bruder. Wo zwei oder drei beisammen sind, da ist ein Teller mehr.",
+"mal": 1
+},
+{
+"id": "kz_ddc577ac",
+"t": "Zu welchem Gott betet ihr?",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_d445324b",
+"t": "Zu dem, der satt macht. Die anderen hatten lange genug Zeit.",
+"klon": "roh/kv_volprecht_2.flac",
+"kt": "Setz dich zu uns, Bruder. Wo zwei oder drei beisammen sind, da ist ein Teller mehr.",
+"mal": 1
+},
+{
+"id": "kz_b96b4aef",
+"t": "Wer sind die Leute am Tisch?",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_c89eeb31",
+"t": "Gäste. Jeder von ihnen wollte nur eine Nacht bleiben.",
+"klon": "roh/kv_volprecht_2.flac",
+"kt": "Setz dich zu uns, Bruder. Wo zwei oder drei beisammen sind, da ist ein Teller mehr.",
+"mal": 1
+},
+{
+"id": "kz_5f5cacd4",
+"t": "Und wann gehen sie nach Hause?",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_b7b9fcd0",
+"t": "Das ist eine schöne Frage. Die hat hier lange keiner mehr gestellt.",
+"klon": "roh/kv_volprecht_2.flac",
+"kt": "Setz dich zu uns, Bruder. Wo zwei oder drei beisammen sind, da ist ein Teller mehr.",
+"mal": 1
+},
+{
+"id": "kz_2157e516",
+"t": "Du siehst nicht aus wie ein Bauer.",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_f57c28d1",
+"t": "Ich war Prediger in Karrow. Ich habe vierzig Winter lang gesagt: Nehmet und esset. Hier hat es zum ersten Mal jemand ernst gemeint.",
+"klon": "roh/kv_volprecht_2.flac",
+"kt": "Setz dich zu uns, Bruder. Wo zwei oder drei beisammen sind, da ist ein Teller mehr.",
+"mal": 1
+},
+{
+"id": "kz_a83aaada",
+"t": "Hunger ist nur Heimweh, das im Bauch sitzt.",
+"klon": "roh/kv_volprecht_2.flac",
+"kt": "Setz dich zu uns, Bruder. Wo zwei oder drei beisammen sind, da ist ein Teller mehr.",
+"mal": 1
+},
+{
+"id": "kz_f7619878",
+"t": "Wir danken dem, der bleibt.",
+"klon": "roh/kv_volprecht_2.flac",
+"kt": "Setz dich zu uns, Bruder. Wo zwei oder drei beisammen sind, da ist ein Teller mehr.",
+"mal": 1
+},
+{
+"id": "kz_77adf9d0",
+"t": "Ein Teller mehr macht keinen Topf leer. Nicht diesen.",
+"klon": "roh/kv_volprecht_2.flac",
+"kt": "Setz dich zu uns, Bruder. Wo zwei oder drei beisammen sind, da ist ein Teller mehr.",
+"mal": 1
+},
+{
+"id": "kz_b0bde9e8",
+"t": "Pass auf, wo du hintrittst. Es ist glatt.",
+"klon": "roh/kv_bartel_2.flac",
+"kt": "Ich wische jeden Morgen das Blut auf. Vom Schlachten. Und jeden Morgen ist es wieder da.",
+"mal": 1
+},
+{
+"id": "kz_810a0932",
+"t": "Nein. … Ich bin Bartel, der Knecht. Ich mache hier jeden Morgen sauber.",
+"klon": "roh/kv_bartel_2.flac",
+"kt": "Ich wische jeden Morgen das Blut auf. Vom Schlachten. Und jeden Morgen ist es wieder da.",
+"mal": 1
+},
+{
+"id": "kz_d25a688b",
+"t": "Wo hast du deinen Arm gelassen?",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_b2a7bb4c",
+"t": "Den habe ich im ersten Hungerwinter hergegeben, noch vor dem Bauern. Freiwillig. Alle haben geweint. Dann haben alle gegessen.",
+"klon": "roh/kv_bartel_2.flac",
+"kt": "Ich wische jeden Morgen das Blut auf. Vom Schlachten. Und jeden Morgen ist es wieder da.",
+"mal": 1
+},
+{
+"id": "kz_3e14a30f",
+"t": "Das ist ein Scherz.",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_84eb004f",
+"t": "Ja. … Genau. Ein Scherz.",
+"klon": "roh/kv_bartel_2.flac",
+"kt": "Ich wische jeden Morgen das Blut auf. Vom Schlachten. Und jeden Morgen ist es wieder da.",
+"mal": 1
+},
+{
+"id": "kz_380252f3",
+"t": "Wo ist euer Hund?",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_90abf636",
+"t": "Weg.",
+"klon": "roh/kv_bartel_2.flac",
+"kt": "Ich wische jeden Morgen das Blut auf. Vom Schlachten. Und jeden Morgen ist es wieder da.",
+"mal": 1
+},
+{
+"id": "kz_1f69bda8",
+"t": "Und die Hühner?",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_bdbd83f6",
+"t": "Die Katze?",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_33020474",
+"t": "Die ist von selbst gegangen. Kluges Tier.",
+"klon": "roh/kv_bartel_2.flac",
+"kt": "Ich wische jeden Morgen das Blut auf. Vom Schlachten. Und jeden Morgen ist es wieder da.",
+"mal": 1
+},
+{
+"id": "kz_db7511a8",
+"t": "Ich wische jeden Morgen das Blut auf. Vom Schlachten. Und jeden Morgen ist es wieder da.",
+"klon": "roh/kv_bartel_2.flac",
+"kt": "Ich wische jeden Morgen das Blut auf. Vom Schlachten. Und jeden Morgen ist es wieder da.",
+"mal": 1
+},
+{
+"id": "kz_4f363c98",
+"t": "Pass auf, wo du hintrittst.",
+"klon": "roh/kv_bartel_2.flac",
+"kt": "Ich wische jeden Morgen das Blut auf. Vom Schlachten. Und jeden Morgen ist es wieder da.",
+"mal": 1
+},
+{
+"id": "kz_d4855db5",
+"t": "Schönes Wetter. Riecht nach Suppe.",
+"klon": "roh/kv_bartel_2.flac",
+"kt": "Ich wische jeden Morgen das Blut auf. Vom Schlachten. Und jeden Morgen ist es wieder da.",
+"mal": 1
+},
+{
+"id": "kz_49f4e59d",
+"t": "Bänder, Nadeln, Salz! Und für dich ein ehrliches Gesicht, das kostet nichts.",
+"klon": "roh/kv_jost_2.flac",
+"kt": "Zum Kesslerhof. Die beste Suppe zwischen den Bergen und dem Meer. Vor einem Jahr habe ich dort einen Teller gegessen. Einen.",
+"mal": 1
+},
+{
+"id": "kz_4804e569",
+"t": "Das ist selten.",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_aae7a95d",
+"t": "Das Gesicht oder der Preis?",
+"klon": "roh/kv_jost_2.flac",
+"kt": "Zum Kesslerhof. Die beste Suppe zwischen den Bergen und dem Meer. Vor einem Jahr habe ich dort einen Teller gegessen. Einen.",
+"mal": 1
+},
+{
+"id": "kz_e3e48481",
+"t": "Zeig mir, was du hast.",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_926f0556",
+"t": "Alles, was klein ist und klappert.",
+"klon": "roh/kv_jost_2.flac",
+"kt": "Zum Kesslerhof. Die beste Suppe zwischen den Bergen und dem Meer. Vor einem Jahr habe ich dort einen Teller gegessen. Einen.",
+"mal": 1
+},
+{
+"id": "kz_e3738977",
+"t": "Wohin ziehst du als Nächstes?",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_1b7b0c6e",
+"t": "Zum Kesslerhof. Die beste Suppe zwischen den Bergen und dem Meer. Vor einem Jahr habe ich dort einen Teller gegessen. Einen.",
+"klon": "roh/kv_jost_2.flac",
+"kt": "Zum Kesslerhof. Die beste Suppe zwischen den Bergen und dem Meer. Vor einem Jahr habe ich dort einen Teller gegessen. Einen.",
+"mal": 1
+},
+{
+"id": "kz_4628d5af",
+"t": "Seitdem träume ich davon, und wenn ich aufwache, kaue ich.",
+"klon": "roh/kv_jost_2.flac",
+"kt": "Zum Kesslerhof. Die beste Suppe zwischen den Bergen und dem Meer. Vor einem Jahr habe ich dort einen Teller gegessen. Einen.",
+"mal": 1
+},
+{
+"id": "kz_78464c29",
+"t": "Klingt nach guter Suppe.",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_f2ad7a1c",
+"t": "Ja. … Ja, das wird es sein.",
+"klon": "roh/kv_jost_2.flac",
+"kt": "Zum Kesslerhof. Die beste Suppe zwischen den Bergen und dem Meer. Vor einem Jahr habe ich dort einen Teller gegessen. Einen.",
+"mal": 1
+},
+{
+"id": "kz_9867d60e",
+"t": "Du kaust an deiner Hand.",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_d2f48e7e",
+"t": "Was? Ach. Dumme Angewohnheit.",
+"klon": "roh/kv_jost_2.flac",
+"kt": "Zum Kesslerhof. Die beste Suppe zwischen den Bergen und dem Meer. Vor einem Jahr habe ich dort einen Teller gegessen. Einen.",
+"mal": 1
+},
+{
+"id": "kz_52449f4c",
+"t": "Hier, nimm meinen Glücksheller. Wenn du je zum Kesslerhof kommst, iss einen Teller auf meine Rechnung.",
+"klon": "roh/kv_jost_2.flac",
+"kt": "Zum Kesslerhof. Die beste Suppe zwischen den Bergen und dem Meer. Vor einem Jahr habe ich dort einen Teller gegessen. Einen.",
+"mal": 1
+},
+{
+"id": "kz_d66fc801",
+"t": "Salz brauchen alle. Weißt du, wer das meiste kauft? Der Kesslerhof. Säckeweise.",
+"klon": "roh/kv_jost_2.flac",
+"kt": "Zum Kesslerhof. Die beste Suppe zwischen den Bergen und dem Meer. Vor einem Jahr habe ich dort einen Teller gegessen. Einen.",
+"mal": 1
+},
+{
+"id": "kz_486bee14",
+"t": "Bänder! Nadeln! Salz!",
+"klon": "roh/kv_jost_2.flac",
+"kt": "Zum Kesslerhof. Die beste Suppe zwischen den Bergen und dem Meer. Vor einem Jahr habe ich dort einen Teller gegessen. Einen.",
+"mal": 1
+},
+{
+"id": "kz_621db0f8",
+"t": "Kaufst du nichts, freut mich das Gespräch. Kaufst du was, freut mich beides.",
+"klon": "roh/kv_jost_2.flac",
+"kt": "Zum Kesslerhof. Die beste Suppe zwischen den Bergen und dem Meer. Vor einem Jahr habe ich dort einen Teller gegessen. Einen.",
+"mal": 1
+},
+{
+"id": "kz_e3832b6c",
+"t": "Weg da. Hier gibt es nichts.",
+"klon": "roh/kv_harder_1.flac",
+"kt": "Marthe. Sie ist vom Kesslerhof geflohen, und ich verstecke sie. Komm mit in die Hütte und mach die Tür hinter dir zu.",
+"mal": 1
+},
+{
+"id": "kz_db890394",
+"t": "Ich suche Jost, den Hausierer. Sein Karren liegt gleich da vorn.",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_b0c25eb3",
+"t": "Kenne ich nicht. Ich brenne Kohle, sonst nichts.",
+"klon": "roh/kv_harder_1.flac",
+"kt": "Marthe. Sie ist vom Kesslerhof geflohen, und ich verstecke sie. Komm mit in die Hütte und mach die Tür hinter dir zu.",
+"mal": 1
+},
+{
+"id": "kz_8bba7beb",
+"t": "Du lebst. Und du bist dünner geworden. Gut.",
+"klon": "roh/kv_harder_1.flac",
+"kt": "Marthe. Sie ist vom Kesslerhof geflohen, und ich verstecke sie. Komm mit in die Hütte und mach die Tür hinter dir zu.",
+"mal": 1
+},
+{
+"id": "kz_a927fff9",
+"t": "Warum riecht es hier nachts so süß?",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_5b4b492e",
+"t": "Harz.",
+"klon": "roh/kv_harder_1.flac",
+"kt": "Marthe. Sie ist vom Kesslerhof geflohen, und ich verstecke sie. Komm mit in die Hütte und mach die Tür hinter dir zu.",
+"mal": 1
+},
+{
+"id": "kz_3bf1888e",
+"t": "Das ist kein Harz.",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_509607e5",
+"t": "Dann hast du eine gute Nase. Steck sie woanders hinein.",
+"klon": "roh/kv_harder_1.flac",
+"kt": "Marthe. Sie ist vom Kesslerhof geflohen, und ich verstecke sie. Komm mit in die Hütte und mach die Tür hinter dir zu.",
+"mal": 1
+},
+{
+"id": "kz_0fa2f656",
+"t": "In deinem Meiler liegen Menschenknochen.",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_7b00cee8",
+"t": "Leise, Mann. Du weckst sie.",
+"klon": "roh/kv_harder_1.flac",
+"kt": "Marthe. Sie ist vom Kesslerhof geflohen, und ich verstecke sie. Komm mit in die Hütte und mach die Tür hinter dir zu.",
+"mal": 1
+},
+{
+"id": "kz_dcb47831",
+"t": "Wen?",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_9e04a491",
+"t": "Marthe. Sie ist vom Kesslerhof geflohen, und ich verstecke sie. Komm mit in die Hütte und mach die Tür hinter dir zu.",
+"klon": "roh/kv_harder_1.flac",
+"kt": "Marthe. Sie ist vom Kesslerhof geflohen, und ich verstecke sie. Komm mit in die Hütte und mach die Tür hinter dir zu.",
+"mal": 1
+},
+{
+"id": "kz_10c3d9ec",
+"t": "Wenn sie dich riecht und zittert, dann hast du etwas vom Hof gegessen. Sie riecht das.",
+"klon": "roh/kv_harder_1.flac",
+"kt": "Marthe. Sie ist vom Kesslerhof geflohen, und ich verstecke sie. Komm mit in die Hütte und mach die Tür hinter dir zu.",
+"mal": 1
+},
+{
+"id": "kz_bb65c942",
+"t": "Wessen Knochen sind das?",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_da1aa32a",
+"t": "Sie kommen vom Kesslerhof. Gerold kippt sie in die Schlucht. Ich hole sie heraus und gebe sie dem Feuer. Einer muss es ja tun.",
+"klon": "roh/kv_harder_1.flac",
+"kt": "Marthe. Sie ist vom Kesslerhof geflohen, und ich verstecke sie. Komm mit in die Hütte und mach die Tür hinter dir zu.",
+"mal": 1
+},
+{
+"id": "kz_1fb2bfc4",
+"t": "Und wer sind die Toten?",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_a29ddebd",
+"t": "Das ist es ja. Zähl die Schulterblätter. Ich komme seit acht Jahren immer auf denselben Mann.",
+"klon": "roh/kv_harder_1.flac",
+"kt": "Marthe. Sie ist vom Kesslerhof geflohen, und ich verstecke sie. Komm mit in die Hütte und mach die Tür hinter dir zu.",
+"mal": 1
+},
+{
+"id": "kz_8f14b58d",
+"t": "Wie geht es Marthe?",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_4273a942",
+"t": "Sie hat mich gebeten, sie festzubinden, noch bevor du auf den Hof bist. Sie hat gewusst, was kommt.",
+"klon": "roh/kv_harder_1.flac",
+"kt": "Marthe. Sie ist vom Kesslerhof geflohen, und ich verstecke sie. Komm mit in die Hütte und mach die Tür hinter dir zu.",
+"mal": 1
+},
+{
+"id": "kz_f3df26a5",
+"t": "Und dann kam der Hunger.",
+"klon": "roh/david_trauert_2.flac",
+"kt": "Ich habe ihn zugedeckt. Er sah aus, als würde er nur schlafen.",
+"mal": 1
+},
+{
+"id": "kz_55df7295",
+"t": "Eine Stunde lang. Den Bettpfosten hat sie halb durchgebissen. Jetzt schläft sie. Zum ersten Mal seit einem Jahr mit geschlossenem Mund.",
+"klon": "roh/kv_harder_1.flac",
+"kt": "Marthe. Sie ist vom Kesslerhof geflohen, und ich verstecke sie. Komm mit in die Hütte und mach die Tür hinter dir zu.",
+"mal": 1
+},
+{
+"id": "kz_f3a97df9",
+"t": "Du gräbst hier Gräber.",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_248dc6bc",
+"t": "Acht Jahre habe ich seine Knochen verbrannt. Jetzt hat er zum ersten Mal ein Grab, und ich weiß nicht, wie viel ich hineinlegen soll.",
+"klon": "roh/kv_harder_1.flac",
+"kt": "Marthe. Sie ist vom Kesslerhof geflohen, und ich verstecke sie. Komm mit in die Hütte und mach die Tür hinter dir zu.",
+"mal": 1
+},
+{
+"id": "kz_cf36ba79",
+"t": "Was sagt Ennlin?",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_4a6a23a1",
+"t": "Sie hat gesagt: alles. Also grabe ich tief.",
+"klon": "roh/kv_harder_1.flac",
+"kt": "Marthe. Sie ist vom Kesslerhof geflohen, und ich verstecke sie. Komm mit in die Hütte und mach die Tür hinter dir zu.",
+"mal": 1
+},
+{
+"id": "kz_bb05b9ae",
+"t": "Kohle ist ehrlich. Man sieht ihr an, dass sie einmal etwas anderes war.",
+"klon": "roh/kv_harder_1.flac",
+"kt": "Marthe. Sie ist vom Kesslerhof geflohen, und ich verstecke sie. Komm mit in die Hütte und mach die Tür hinter dir zu.",
+"mal": 1
+},
+{
+"id": "kz_9aa02b97",
+"t": "Holz schreit auch, wenn man es brennt. Man hört nur nicht hin.",
+"klon": "roh/kv_harder_1.flac",
+"kt": "Marthe. Sie ist vom Kesslerhof geflohen, und ich verstecke sie. Komm mit in die Hütte und mach die Tür hinter dir zu.",
+"mal": 1
+},
+{
+"id": "kz_c6cace0d",
+"t": "Kannst du reden?",
+"klon": "roh/david_fluestert_2.flac",
+"kt": "Mach kein Licht. Es steht genau hinter dir.",
+"mal": 1
+},
+{
+"id": "kz_11636c59",
+"t": "Nein. Seit der ersten Woche ohne Suppe hat Marthe keine Zunge mehr. Aber sie schreibt mit Kohle auf ein Brett, und ich lese es dir vor. An Kohle fehlt es hier ja nicht.",
+"klon": "roh/kv_harder_1.flac",
+"kt": "Marthe. Sie ist vom Kesslerhof geflohen, und ich verstecke sie. Komm mit in die Hütte und mach die Tür hinter dir zu.",
+"mal": 1
+},
+{
+"id": "kz_00f95c4d",
+"t": "Sie schreibt. Warte.",
+"klon": "roh/kv_harder_1.flac",
+"kt": "Marthe. Sie ist vom Kesslerhof geflohen, und ich verstecke sie. Komm mit in die Hütte und mach die Tür hinter dir zu.",
+"mal": 1
+},
+{
+"id": "kz_be502f73",
+"t": "Da steht: Keiner. Ich hatte Hunger.",
+"klon": "roh/kv_harder_1.flac",
+"kt": "Marthe. Sie ist vom Kesslerhof geflohen, und ich verstecke sie. Komm mit in die Hütte und mach die Tür hinter dir zu.",
+"mal": 1
+},
+{
+"id": "kz_7b45d29e",
+"t": "Du hast deine eigene Zunge … Und dein Bein?",
+"klon": "roh/david_fluestert_2.flac",
+"kt": "Mach kein Licht. Es steht genau hinter dir.",
+"mal": 1
+},
+{
+"id": "kz_60b721ab",
+"t": "Da steht dasselbe.",
+"klon": "roh/kv_harder_1.flac",
+"kt": "Marthe. Sie ist vom Kesslerhof geflohen, und ich verstecke sie. Komm mit in die Hütte und mach die Tür hinter dir zu.",
+"mal": 1
+},
+{
+"id": "kz_65ab465c",
+"t": "Was wird auf dem Hof gekocht?",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_3ac72d93",
+"t": "Sie schreibt: Sie kochen den Gast.",
+"klon": "roh/kv_harder_1.flac",
+"kt": "Marthe. Sie ist vom Kesslerhof geflohen, und ich verstecke sie. Komm mit in die Hütte und mach die Tür hinter dir zu.",
+"mal": 1
+},
+{
+"id": "kz_77ddc62e",
+"t": "Welchen Gast?",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_fe967465",
+"t": "Das hat sie wieder weggewischt. Jetzt steht da: Hast du davon gegessen?",
+"klon": "roh/kv_harder_1.flac",
+"kt": "Marthe. Sie ist vom Kesslerhof geflohen, und ich verstecke sie. Komm mit in die Hütte und mach die Tür hinter dir zu.",
+"mal": 1
+},
+{
+"id": "kz_67595b3e",
+"t": "Ja. Einen Teller.",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_76d892c6",
+"t": "Sie schreibt: Dann hörst du ihn bald.",
+"klon": "roh/kv_harder_1.flac",
+"kt": "Marthe. Sie ist vom Kesslerhof geflohen, und ich verstecke sie. Komm mit in die Hütte und mach die Tür hinter dir zu.",
+"mal": 1
+},
+{
+"id": "kz_649aecc3",
+"t": "Den, von dem du gegessen hast. … Das schreibt sie, nicht ich. Ich hätte es netter gesagt.",
+"klon": "roh/kv_harder_1.flac",
+"kt": "Marthe. Sie ist vom Kesslerhof geflohen, und ich verstecke sie. Komm mit in die Hütte und mach die Tür hinter dir zu.",
+"mal": 1
+},
+{
+"id": "kz_4e1081f4",
+"t": "Nein. Keinen Bissen.",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_51f2d541",
+"t": "Sie schreibt: Und der Speck bei Marga, im Letzten Heller?",
+"klon": "roh/kv_harder_1.flac",
+"kt": "Marthe. Sie ist vom Kesslerhof geflohen, und ich verstecke sie. Komm mit in die Hütte und mach die Tür hinter dir zu.",
+"mal": 1
+},
+{
+"id": "kz_f15e93c3",
+"t": "Den isst dort jeder.",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_ecf45db1",
+"t": "Sie schreibt: Der kommt auch vom Kesslerhof. … Jetzt hat sie das Brett umgedreht.",
+"klon": "roh/kv_harder_1.flac",
+"kt": "Marthe. Sie ist vom Kesslerhof geflohen, und ich verstecke sie. Komm mit in die Hütte und mach die Tür hinter dir zu.",
+"mal": 1
+},
+{
+"id": "kz_a0b99ec6",
+"t": "Wie beweise ich das?",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_85401df4",
+"t": "Sie schreibt: Rauch. Buch. Nachts.",
+"klon": "roh/kv_harder_1.flac",
+"kt": "Marthe. Sie ist vom Kesslerhof geflohen, und ich verstecke sie. Komm mit in die Hütte und mach die Tür hinter dir zu.",
+"mal": 1
+},
+{
+"id": "kz_385bddd2",
+"t": "Sie meint die Räucherkammer. Da hängt Irmhilds Haushaltsbuch, und Irmhild schreibt alles auf. Geh nachts hin, wenn sie am Tisch sitzen.",
+"klon": "roh/kv_harder_1.flac",
+"kt": "Marthe. Sie ist vom Kesslerhof geflohen, und ich verstecke sie. Komm mit in die Hütte und mach die Tür hinter dir zu.",
+"mal": 1
+},
+{
+"id": "kz_ad16b4c0",
+"t": "Namen. Für die Bretter. Sie zieht jeden Buchstaben zweimal nach.",
+"klon": "roh/kv_harder_1.flac",
+"kt": "Marthe. Sie ist vom Kesslerhof geflohen, und ich verstecke sie. Komm mit in die Hütte und mach die Tür hinter dir zu.",
+"mal": 1
+},
+{
+"id": "kz_02713d00",
+"t": "Und was steht darunter?",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_f625fb60",
+"t": "Da steht: Hunger. Und dann hat sie es durchgestrichen und Appetit geschrieben.",
+"klon": "roh/kv_harder_1.flac",
+"kt": "Marthe. Sie ist vom Kesslerhof geflohen, und ich verstecke sie. Komm mit in die Hütte und mach die Tür hinter dir zu.",
+"mal": 1
+},
+{
+"id": "kz_bbc7c564",
+"t": "Wer ist da? Gerold?",
+"klon": "roh/kv_kunrad_1.flac",
+"kt": "In dem, in dem wir alle stehen. … Ich habe ihn gefunden. Er hat sich entschuldigt, dass er nicht bezahlen kann.",
+"mal": 1
+},
+{
+"id": "kz_da1d9eda",
+"t": "Nein. Der vom Tisch.",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_b0688e2c",
+"t": "Ach. Der, an dem noch alles dran ist.",
+"klon": "roh/kv_kunrad_1.flac",
+"kt": "In dem, in dem wir alle stehen. … Ich habe ihn gefunden. Er hat sich entschuldigt, dass er nicht bezahlen kann.",
+"mal": 1
+},
+{
+"id": "kz_ca9c7eef",
+"t": "Wie lange bin ich schon hier unten?",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_ff555762",
+"t": "Eine Nacht und einen Tag. Sie haben dich liegen lassen. Abhängen, sagt Irmhild dazu.",
+"klon": "roh/kv_kunrad_1.flac",
+"kt": "In dem, in dem wir alle stehen. … Ich habe ihn gefunden. Er hat sich entschuldigt, dass er nicht bezahlen kann.",
+"mal": 1
+},
+{
+"id": "kz_7d2e2ceb",
+"t": "Halt still. Ich mache dich los.",
+"klon": "roh/david_fluestert_2.flac",
+"kt": "Mach kein Licht. Es steht genau hinter dir.",
+"mal": 1
+},
+{
+"id": "kz_892acd25",
+"t": "Da ist nicht mehr viel, das stillhalten muss.",
+"klon": "roh/kv_kunrad_1.flac",
+"kt": "In dem, in dem wir alle stehen. … Ich habe ihn gefunden. Er hat sich entschuldigt, dass er nicht bezahlen kann.",
+"mal": 1
+},
+{
+"id": "kz_620d2a85",
+"t": "Hör zu. Ich treibe Schulden ein. Leonhard Kessler ist seit acht Jahren überfällig. So steht es im Buch.",
+"klon": "roh/kv_kunrad_1.flac",
+"kt": "In dem, in dem wir alle stehen. … Ich habe ihn gefunden. Er hat sich entschuldigt, dass er nicht bezahlen kann.",
+"mal": 1
+},
+{
+"id": "kz_8c01e563",
+"t": "In welchem Buch?",
+"klon": "roh/david_fluestert_2.flac",
+"kt": "Mach kein Licht. Es steht genau hinter dir.",
+"mal": 1
+},
+{
+"id": "kz_d6bda5b8",
+"t": "In dem, in dem wir alle stehen. … Ich habe ihn gefunden. Er hat sich entschuldigt, dass er nicht bezahlen kann.",
+"klon": "roh/kv_kunrad_1.flac",
+"kt": "In dem, in dem wir alle stehen. … Ich habe ihn gefunden. Er hat sich entschuldigt, dass er nicht bezahlen kann.",
+"mal": 1
+},
+{
+"id": "kz_e9791f7a",
+"t": "Nimm den Schuldschein. Er schuldet einen Tod, seinen eigenen. Sorg dafür, dass er ihn … bekommt.",
+"klon": "roh/kv_kunrad_1.flac",
+"kt": "In dem, in dem wir alle stehen. … Ich habe ihn gefunden. Er hat sich entschuldigt, dass er nicht bezahlen kann.",
+"mal": 1
+},
+{
+"id": "kz_f99f00ab",
+"t": "Wasser.",
+"klon": "roh/kv_kunrad_1.flac",
+"kt": "In dem, in dem wir alle stehen. … Ich habe ihn gefunden. Er hat sich entschuldigt, dass er nicht bezahlen kann.",
+"mal": 1
+},
+{
+"id": "kz_413e44b1",
+"t": "Esst es nicht.",
+"klon": "roh/kv_kunrad_1.flac",
+"kt": "In dem, in dem wir alle stehen. … Ich habe ihn gefunden. Er hat sich entschuldigt, dass er nicht bezahlen kann.",
+"mal": 1
+},
+{
+"id": "kz_5cdab62e",
+"t": "Wasser. Nur Wasser. Nichts anderes.",
+"klon": "roh/kv_kunrad_1.flac",
+"kt": "In dem, in dem wir alle stehen. … Ich habe ihn gefunden. Er hat sich entschuldigt, dass er nicht bezahlen kann.",
+"mal": 1
+},
+{
+"id": "kz_5f9a88b4",
+"t": "Du bist nicht Gerold. Gerold geht schwerer.",
+"klon": "roh/kv_gast_2.flac",
+"kt": "Ich bin das Abendessen. … Entschuldige. Man verlernt, wie man sich vorstellt. Leonhard Kessler. Irmhild ist meine Frau.",
+"mal": 1
+},
+{
+"id": "kz_7e1839ea",
+"t": "Wer bist du?",
+"klon": "roh/david_fluestert_2.flac",
+"kt": "Mach kein Licht. Es steht genau hinter dir.",
+"mal": 1
+},
+{
+"id": "kz_1418474a",
+"t": "Ich bin das Abendessen. … Entschuldige. Man verlernt, wie man sich vorstellt. Leonhard Kessler. Irmhild ist meine Frau.",
+"klon": "roh/kv_gast_2.flac",
+"kt": "Ich bin das Abendessen. … Entschuldige. Man verlernt, wie man sich vorstellt. Leonhard Kessler. Irmhild ist meine Frau.",
+"mal": 1
+},
+{
+"id": "kz_6d1d7fc3",
+"t": "Was haben sie mit dir gemacht?",
+"klon": "roh/david_fluestert_2.flac",
+"kt": "Mach kein Licht. Es steht genau hinter dir.",
+"mal": 1
+},
+{
+"id": "kz_903e73b6",
+"t": "Nichts, was ich nicht wollte. Der erste Hungerwinter war so lang. Irmhild hatte aufgehört zu weinen, weil auch das Kraft kostet. Da habe ich meinen Arm in den Kessel gelegt.",
+"klon": "roh/kv_gast_2.flac",
+"kt": "Ich bin das Abendessen. … Entschuldige. Man verlernt, wie man sich vorstellt. Leonhard Kessler. Irmhild ist meine Frau.",
+"mal": 1
+},
+{
+"id": "kz_2b9d255d",
+"t": "Am Morgen war er wieder da. Und an meinem Bett saß einer mit einem Buch und sagte: Solange sie Hunger haben, stirbst du nicht. Unterschreib hier.",
+"klon": "roh/kv_gast_2.flac",
+"kt": "Ich bin das Abendessen. … Entschuldige. Man verlernt, wie man sich vorstellt. Leonhard Kessler. Irmhild ist meine Frau.",
+"mal": 1
+},
+{
+"id": "kz_51d2ab37",
+"t": "Und du hast unterschrieben.",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_f65c95a3",
+"t": "Du hättest auch unterschrieben. Man liest so etwas nicht bis zum Ende, wenn am Tisch alle hungern.",
+"klon": "roh/kv_gast_2.flac",
+"kt": "Ich bin das Abendessen. … Entschuldige. Man verlernt, wie man sich vorstellt. Leonhard Kessler. Irmhild ist meine Frau.",
+"mal": 1
+},
+{
+"id": "kz_77785631",
+"t": "Ganz unten steht: Wer von mir isst, hat danach mehr Hunger als vorher. Also haben sie immer Hunger. Also sterbe ich nicht. Die Rechnung geht sehr schön auf.",
+"klon": "roh/kv_gast_2.flac",
+"kt": "Ich bin das Abendessen. … Entschuldige. Man verlernt, wie man sich vorstellt. Leonhard Kessler. Irmhild ist meine Frau.",
+"mal": 1
+},
+{
+"id": "kz_32aa8ac1",
+"t": "Ich habe von dir gegessen.",
+"klon": "roh/david_trauert_2.flac",
+"kt": "Ich habe ihn zugedeckt. Er sah aus, als würde er nur schlafen.",
+"mal": 1
+},
+{
+"id": "kz_ab325217",
+"t": "Ich weiß. Ich spüre das. Bei dir ist es ganz still da drin. Die meisten schmatzen.",
+"klon": "roh/kv_gast_2.flac",
+"kt": "Ich bin das Abendessen. … Entschuldige. Man verlernt, wie man sich vorstellt. Leonhard Kessler. Irmhild ist meine Frau.",
+"mal": 1
+},
+{
+"id": "kz_46100add",
+"t": "Das hat noch keiner gesagt. … Acht Jahre, und noch keiner.",
+"klon": "roh/kv_gast_2.flac",
+"kt": "Ich bin das Abendessen. … Entschuldige. Man verlernt, wie man sich vorstellt. Leonhard Kessler. Irmhild ist meine Frau.",
+"mal": 1
+},
+{
+"id": "kz_5ace954a",
+"t": "Wer schneidet das Fleisch?",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_d7fb60fc",
+"t": "Gerold. Jeden Morgen, wenn es noch dunkel ist.",
+"klon": "roh/kv_gast_2.flac",
+"kt": "Ich bin das Abendessen. … Entschuldige. Man verlernt, wie man sich vorstellt. Leonhard Kessler. Irmhild ist meine Frau.",
+"mal": 1
+},
+{
+"id": "kz_4155f5f3",
+"t": "Dein eigener Sohn.",
+"klon": "roh/david_trauert_2.flac",
+"kt": "Ich habe ihn zugedeckt. Er sah aus, als würde er nur schlafen.",
+"mal": 1
+},
+{
+"id": "kz_83b49d4d",
+"t": "Er wärmt vorher das Messer an. Unter der Achsel, weil ich einmal gesagt habe, es ist kalt. Da war er sechzehn.",
+"klon": "roh/kv_gast_2.flac",
+"kt": "Ich bin das Abendessen. … Entschuldige. Man verlernt, wie man sich vorstellt. Leonhard Kessler. Irmhild ist meine Frau.",
+"mal": 1
+},
+{
+"id": "kz_aff6c2c2",
+"t": "Acht Jahre, und er hat es kein einziges Mal vergessen.",
+"klon": "roh/kv_gast_2.flac",
+"kt": "Ich bin das Abendessen. … Entschuldige. Man verlernt, wie man sich vorstellt. Leonhard Kessler. Irmhild ist meine Frau.",
+"mal": 1
+},
+{
+"id": "kz_4889865d",
+"t": "Wie komme ich hier heraus?",
+"klon": "roh/david_fluestert_2.flac",
+"kt": "Mach kein Licht. Es steht genau hinter dir.",
+"mal": 1
+},
+{
+"id": "kz_2411873a",
+"t": "Gar nicht. Die Leiter liegt oben, und Irmhild sitzt auf der Klappe.",
+"klon": "roh/kv_gast_2.flac",
+"kt": "Ich bin das Abendessen. … Entschuldige. Man verlernt, wie man sich vorstellt. Leonhard Kessler. Irmhild ist meine Frau.",
+"mal": 1
+},
+{
+"id": "kz_de281a65",
+"t": "Es muss etwas geben.",
+"klon": "roh/david_fluestert_2.flac",
+"kt": "Mach kein Licht. Es steht genau hinter dir.",
+"mal": 1
+},
+{
+"id": "kz_c486a4de",
+"t": "Siehst du den dicken Balken neben mir? Der trägt die Stube. Klopf dreimal dagegen, nicht fest. So klopfe ich, wenn ich Durst habe.",
+"klon": "roh/kv_gast_2.flac",
+"kt": "Ich bin das Abendessen. … Entschuldige. Man verlernt, wie man sich vorstellt. Leonhard Kessler. Irmhild ist meine Frau.",
+"mal": 1
+},
+{
+"id": "kz_28a33baf",
+"t": "Dann hören sie oben auf zu beten, und Gerold bringt mir Wasser. Allein. Irmhild kommt nicht herunter. Acht Jahre nicht.",
+"klon": "roh/kv_gast_2.flac",
+"kt": "Ich bin das Abendessen. … Entschuldige. Man verlernt, wie man sich vorstellt. Leonhard Kessler. Irmhild ist meine Frau.",
+"mal": 1
+},
+{
+"id": "kz_f2ca83c9",
+"t": "Dein Sohn ist tot.",
+"klon": "roh/david_trauert_2.flac",
+"kt": "Ich habe ihn zugedeckt. Er sah aus, als würde er nur schlafen.",
+"mal": 1
+},
+{
+"id": "kz_3f786d39",
+"t": "Er war so leise. … Hat er noch etwas gesagt?",
+"klon": "roh/kv_gast_2.flac",
+"kt": "Ich bin das Abendessen. … Entschuldige. Man verlernt, wie man sich vorstellt. Leonhard Kessler. Irmhild ist meine Frau.",
+"mal": 1
+},
+{
+"id": "kz_dc52d6c8",
+"t": "Er hat das Messer immer angewärmt. Unter der Achsel. Weil ich einmal gesagt habe, es ist kalt.",
+"klon": "roh/kv_gast_2.flac",
+"kt": "Ich bin das Abendessen. … Entschuldige. Man verlernt, wie man sich vorstellt. Leonhard Kessler. Irmhild ist meine Frau.",
+"mal": 1
+},
+{
+"id": "kz_c87b035e",
+"t": "Geh jetzt hinauf. Und mach es kurz mit mir.",
+"klon": "roh/kv_gast_2.flac",
+"kt": "Ich bin das Abendessen. … Entschuldige. Man verlernt, wie man sich vorstellt. Leonhard Kessler. Irmhild ist meine Frau.",
+"mal": 1
+},
+{
+"id": "kz_4f5e841c",
+"t": "Dann wärmt morgen keiner mehr das Messer an.",
+"klon": "roh/kv_gast_2.flac",
+"kt": "Ich bin das Abendessen. … Entschuldige. Man verlernt, wie man sich vorstellt. Leonhard Kessler. Irmhild ist meine Frau.",
+"mal": 1
+},
+{
+"id": "kz_aff8c95c",
+"t": "Wie stirbst du?",
+"klon": "roh/david_trauert_2.flac",
+"kt": "Ich habe ihn zugedeckt. Er sah aus, als würde er nur schlafen.",
+"mal": 1
+},
+{
+"id": "kz_f506242f",
+"t": "Wie alle. Mit einem Tropfen Blut unter der Zunge. Meinen trägt Irmhild um den Hals, an einem roten Band. Zur Hochzeit haben wir uns jeder einen geschenkt. Da war er noch rot.",
+"klon": "roh/kv_gast_2.flac",
+"kt": "Ich bin das Abendessen. … Entschuldige. Man verlernt, wie man sich vorstellt. Leonhard Kessler. Irmhild ist meine Frau.",
+"mal": 1
+},
+{
+"id": "kz_bbde8ef8",
+"t": "Dann bin ich tot. Und alle, die gegessen haben, haben auf einmal ihren ganzen Hunger. Acht Winter in einer Stunde. Du auch. Überleg es dir gut.",
+"klon": "roh/kv_gast_2.flac",
+"kt": "Ich bin das Abendessen. … Entschuldige. Man verlernt, wie man sich vorstellt. Leonhard Kessler. Irmhild ist meine Frau.",
+"mal": 1
+},
+{
+"id": "kz_5ce1afbc",
+"t": "Sag Irmhild, die Suppe war heute zu salzig. … Das war ein Scherz.",
+"klon": "roh/kv_gast_2.flac",
+"kt": "Ich bin das Abendessen. … Entschuldige. Man verlernt, wie man sich vorstellt. Leonhard Kessler. Irmhild ist meine Frau.",
+"mal": 1
+},
+{
+"id": "kz_93d1b377",
+"t": "Schmeckt es?",
+"klon": "roh/kv_gast_2.flac",
+"kt": "Ich bin das Abendessen. … Entschuldige. Man verlernt, wie man sich vorstellt. Leonhard Kessler. Irmhild ist meine Frau.",
+"mal": 1
+},
+{
+"id": "kz_f32d8c90",
+"t": "Iss ruhig auf.",
+"klon": "roh/kv_gast_2.flac",
+"kt": "Ich bin das Abendessen. … Entschuldige. Man verlernt, wie man sich vorstellt. Leonhard Kessler. Irmhild ist meine Frau.",
+"mal": 1
+},
+{
+"id": "kz_6841cce0",
+"t": "Ich spüre dich, weißt du. In dir drin.",
+"klon": "roh/kv_gast_2.flac",
+"kt": "Ich bin das Abendessen. … Entschuldige. Man verlernt, wie man sich vorstellt. Leonhard Kessler. Irmhild ist meine Frau.",
+"mal": 1
+},
+{
+"id": "kz_fc65c4c0",
+"t": "Bist du schon satt? Ich warte.",
+"klon": "roh/kv_gast_2.flac",
+"kt": "Ich bin das Abendessen. … Entschuldige. Man verlernt, wie man sich vorstellt. Leonhard Kessler. Irmhild ist meine Frau.",
+"mal": 1
+},
+{
+"id": "kz_3eb1c5d1",
+"t": "Nicht erschrecken. Ich bin nur das Abendessen.",
+"klon": "roh/kv_gast_2.flac",
+"kt": "Ich bin das Abendessen. … Entschuldige. Man verlernt, wie man sich vorstellt. Leonhard Kessler. Irmhild ist meine Frau.",
+"mal": 1
+},
+{
+"id": "kz_536b9177",
+"t": "Danke, mein Junge.",
+"klon": "roh/kv_gast_2.flac",
+"kt": "Ich bin das Abendessen. … Entschuldige. Man verlernt, wie man sich vorstellt. Leonhard Kessler. Irmhild ist meine Frau.",
+"mal": 1
+},
+{
+"id": "kz_b65df997",
+"t": "Morgen wieder?",
+"klon": "roh/kv_gast_2.flac",
+"kt": "Ich bin das Abendessen. … Entschuldige. Man verlernt, wie man sich vorstellt. Leonhard Kessler. Irmhild ist meine Frau.",
+"mal": 1
+},
+{
+"id": "kz_e2c5fd08",
+"t": "Nicht den Jungen! … Gerold, leg es weg!",
+"klon": "roh/kv_gast_2.flac",
+"kt": "Ich bin das Abendessen. … Entschuldige. Man verlernt, wie man sich vorstellt. Leonhard Kessler. Irmhild ist meine Frau.",
+"mal": 1
+},
+{
+"id": "kz_7bb8be30",
+"t": "Gerold? … Du bist so leise, Junge.",
+"klon": "roh/kv_gast_2.flac",
+"kt": "Ich bin das Abendessen. … Entschuldige. Man verlernt, wie man sich vorstellt. Leonhard Kessler. Irmhild ist meine Frau.",
+"mal": 1
+},
+{
+"id": "kz_0ffcd69e",
+"t": "Bist du neu? Setz dich zu mir, da ist es warm.",
+"klon": "roh/kv_life_1.flac",
+"kt": "Mein Mann und ich wollten nur eine Nacht bleiben. Das war im Frühjahr.",
+"mal": 1
+},
+{
+"id": "kz_b240a996",
+"t": "Und morgen ist alles wieder da.",
+"klon": "roh/kv_life_1.flac",
+"kt": "Mein Mann und ich wollten nur eine Nacht bleiben. Das war im Frühjahr.",
+"mal": 1
+},
+{
+"id": "kz_f98157e1",
+"t": "Mein Mann und ich wollten nur eine Nacht bleiben. Das war im Frühjahr.",
+"klon": "roh/kv_life_1.flac",
+"kt": "Mein Mann und ich wollten nur eine Nacht bleiben. Das war im Frühjahr.",
+"mal": 1
+},
+{
+"id": "kz_773ea3c9",
+"t": "Isst du das noch?",
+"klon": "roh/kv_geske_1.flac",
+"kt": "Ich bin zweiundachtzig und habe noch alle Zähne. Man braucht sie ja.",
+"mal": 1
+},
+{
+"id": "kz_6872f625",
+"t": "Ich bin zweiundachtzig und habe noch alle Zähne. Man braucht sie ja.",
+"klon": "roh/kv_geske_1.flac",
+"kt": "Ich bin zweiundachtzig und habe noch alle Zähne. Man braucht sie ja.",
+"mal": 1
+},
+{
+"id": "kz_efecd366",
+"t": "Schafe? Hatte ich mal.",
+"klon": "roh/kv_momme_2.flac",
+"kt": "Vierzig Schafe hatte ich. Dann hatte ich Hunger.",
+"mal": 1
+},
+{
+"id": "kz_119b1e8d",
+"t": "Vierzig Schafe hatte ich. Dann hatte ich Hunger.",
+"klon": "roh/kv_momme_2.flac",
+"kt": "Vierzig Schafe hatte ich. Dann hatte ich Hunger.",
+"mal": 1
+},
+{
+"id": "kz_d6a59d95",
+"t": "Es ist kein Diebstahl, wenn einer es gibt.",
+"klon": "roh/kv_momme_2.flac",
+"kt": "Vierzig Schafe hatte ich. Dann hatte ich Hunger.",
+"mal": 1
+},
+{
+"id": "kz_5cb60043",
+"t": "Pst. Es gibt gleich Nachschlag.",
+"klon": "roh/kv_wenzel_1.flac",
+"kt": "Ich gehe morgen nach Hause. Morgen ganz bestimmt.",
+"mal": 1
+},
+{
+"id": "kz_5407509a",
+"t": "Es gibt immer Nachschlag.",
+"klon": "roh/kv_wenzel_1.flac",
+"kt": "Ich gehe morgen nach Hause. Morgen ganz bestimmt.",
+"mal": 1
+},
+{
+"id": "kz_bf14525a",
+"t": "Ich gehe morgen nach Hause. Morgen ganz bestimmt.",
+"klon": "roh/kv_wenzel_1.flac",
+"kt": "Ich gehe morgen nach Hause. Morgen ganz bestimmt.",
+"mal": 1
+},
+{
+"id": "kz_78d2912c",
+"t": "Hast du Hunger? Du siehst aus wie jemand, der bald Hunger hat.",
+"klon": "roh/kv_hinz_2.flac",
+"kt": "Früher hatte ich es im Rücken. Seit wir hier sind, habe ich nur noch Hunger.",
+"mal": 1
+},
+{
+"id": "kz_5dfb74a4",
+"t": "Früher hatte ich es im Rücken. Seit wir hier sind, habe ich nur noch Hunger.",
+"klon": "roh/kv_hinz_2.flac",
+"kt": "Früher hatte ich es im Rücken. Seit wir hier sind, habe ich nur noch Hunger.",
+"mal": 1
+},
+{
+"id": "kz_3c75f22f",
+"t": "Meine Frau sagt, wir bleiben noch bis zum Schlachtfest.",
+"klon": "roh/kv_hinz_2.flac",
+"kt": "Früher hatte ich es im Rücken. Seit wir hier sind, habe ich nur noch Hunger.",
+"mal": 1
+},
+{
+"id": "kz_768574ab",
+"t": "Halt still.",
+"klon": "roh/david_fluestert_2.flac",
+"kt": "Mach kein Licht. Es steht genau hinter dir.",
+"mal": 1
+},
+{
+"id": "kz_86e4c414",
+"t": "Keiner.",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_85fd3df5",
+"t": "Einen.",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_dae6c88a",
+"t": "Alle.",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_4e66577d",
+"t": "Das habe ich nicht gesagt.",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_d058a9b7",
+"t": "Ich warte.",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_e0d565d9",
+"t": "Entschuldige.",
+"klon": "roh/david_trauert_2.flac",
+"kt": "Ich habe ihn zugedeckt. Er sah aus, als würde er nur schlafen.",
+"mal": 1
+},
+{
+"id": "kz_116bf7e2",
+"t": "Wir sind dienstlich hier.",
+"klon": "roh/kv_veit_2.flac",
+"kt": "Sag dem Hauptmann, hier ist alles in Ordnung.",
+"mal": 1
+},
+{
+"id": "kz_812f6c29",
+"t": "Und der Löffel?",
+"klon": "roh/david_fluestert_2.flac",
+"kt": "Mach kein Licht. Es steht genau hinter dir.",
+"mal": 1
+},
+{
+"id": "kz_ceaa0362",
+"t": "Der ist auch dienstlich.",
+"klon": "roh/kv_veit_2.flac",
+"kt": "Sag dem Hauptmann, hier ist alles in Ordnung.",
+"mal": 1
+},
+{
+"id": "kz_7f89f2ae",
+"t": "Nur noch bis zum Nachschlag.",
+"klon": "roh/kv_veit_2.flac",
+"kt": "Sag dem Hauptmann, hier ist alles in Ordnung.",
+"mal": 1
+},
+{
+"id": "kz_edfa99d7",
+"t": "Sag dem Hauptmann, hier ist alles in Ordnung.",
+"klon": "roh/kv_veit_2.flac",
+"kt": "Sag dem Hauptmann, hier ist alles in Ordnung.",
+"mal": 1
+},
+{
+"id": "kz_34cacb6b",
+"t": "Wir sind dienstlich hier.",
+"klon": "roh/kv_veit_1.flac",
+"kt": "Sag dem Hauptmann, hier ist alles in Ordnung.",
+"mal": 1
+},
+{
+"id": "kz_8e4a8559",
+"t": "Der ist auch dienstlich.",
+"klon": "roh/kv_veit_1.flac",
+"kt": "Sag dem Hauptmann, hier ist alles in Ordnung.",
+"mal": 1
+},
+{
+"id": "kz_678e5e0d",
+"t": "Nur noch bis zum Nachschlag.",
+"klon": "roh/kv_veit_1.flac",
+"kt": "Sag dem Hauptmann, hier ist alles in Ordnung.",
+"mal": 1
+},
+{
+"id": "kz_e2d3bbf6",
+"t": "Sag dem Hauptmann, hier ist alles in Ordnung.",
+"klon": "roh/kv_veit_1.flac",
+"kt": "Sag dem Hauptmann, hier ist alles in Ordnung.",
+"mal": 1
+},
+{
+"id": "kz_b2ff08f7",
+"t": "Nur einen Bissen.",
+"klon": "roh/kv_hungrig_2.flac",
+"kt": "Es tut mir leid. Es tut mir so leid. Ich kann nicht aufhören.",
+"mal": 1
+},
+{
+"id": "kz_2bbf921d",
+"t": "Halt still. Es geht ganz schnell.",
+"klon": "roh/kv_hungrig_2.flac",
+"kt": "Es tut mir leid. Es tut mir so leid. Ich kann nicht aufhören.",
+"mal": 1
+},
+{
+"id": "kz_978457aa",
+"t": "Ich teile doch. Ich teile doch!",
+"klon": "roh/kv_hungrig_2.flac",
+"kt": "Es tut mir leid. Es tut mir so leid. Ich kann nicht aufhören.",
+"mal": 1
+},
+{
+"id": "kz_90202405",
+"t": "Du riechst so warm.",
+"klon": "roh/kv_hungrig_2.flac",
+"kt": "Es tut mir leid. Es tut mir so leid. Ich kann nicht aufhören.",
+"mal": 1
+},
+{
+"id": "kz_d1f8df84",
+"t": "Hunger. Hunger. Hunger.",
+"klon": "roh/kv_hungrig_2.flac",
+"kt": "Es tut mir leid. Es tut mir so leid. Ich kann nicht aufhören.",
+"mal": 1
+},
+{
+"id": "kz_99808225",
+"t": "Es tut mir leid. Es tut mir so leid.",
+"klon": "roh/kv_hungrig_2.flac",
+"kt": "Es tut mir leid. Es tut mir so leid. Ich kann nicht aufhören.",
+"mal": 1
+},
+{
+"id": "kz_d5f78796",
+"t": "Wir danken.",
+"klon": "roh/kv_life_1.flac",
+"kt": "Mein Mann und ich wollten nur eine Nacht bleiben. Das war im Frühjahr.",
+"mal": 1
+},
+{
+"id": "kz_f8f3c732",
+"t": "Wir danken für den Arm und für das Bein. Und für das Herz am Sonntag.",
+"klon": "roh/kv_volprecht_2.flac",
+"kt": "Setz dich zu uns, Bruder. Wo zwei oder drei beisammen sind, da ist ein Teller mehr.",
+"mal": 1
+},
+{
+"id": "kz_caef550c",
+"t": "Und morgen ist alles wieder da.",
+"klon": "roh/kv_momme_2.flac",
+"kt": "Vierzig Schafe hatte ich. Dann hatte ich Hunger.",
+"mal": 1
+},
+{
+"id": "kz_c9fdfd00",
+"t": "Warum bin ich festgebunden?",
+"klon": "roh/david_fluestert_2.flac",
+"kt": "Mach kein Licht. Es steht genau hinter dir.",
+"mal": 1
+},
+{
+"id": "kz_fed19ac8",
+"t": "Damit du nicht vom Stuhl fällst.",
+"klon": "roh/kv_irmhild_1.flac",
+"kt": "Und jetzt du. Mund auf. Du hast schon einmal gegessen, da ist das zweite Mal nur noch Höflichkeit.",
+"mal": 1
+},
+{
+"id": "kz_ae61bd8b",
+"t": "Jost?",
+"klon": "roh/david_fluestert_2.flac",
+"kt": "Mach kein Licht. Es steht genau hinter dir.",
+"mal": 1
+},
+{
+"id": "kz_7403e9ee",
+"t": "Bote! Du hast meinen Karren gefunden.",
+"klon": "roh/kv_jost_2.flac",
+"kt": "Zum Kesslerhof. Die beste Suppe zwischen den Bergen und dem Meer. Vor einem Jahr habe ich dort einen Teller gegessen. Einen.",
+"mal": 1
+},
+{
+"id": "kz_d0f7a75d",
+"t": "Du bist auf allen vieren hierher zurückgekrochen.",
+"klon": "roh/david_trauert_2.flac",
+"kt": "Ich habe ihn zugedeckt. Er sah aus, als würde er nur schlafen.",
+"mal": 1
+},
+{
+"id": "kz_fac0e152",
+"t": "Ja. Das war ein weiter Weg. Und die ganze Zeit habe ich mich gefreut.",
+"klon": "roh/kv_jost_2.flac",
+"kt": "Zum Kesslerhof. Die beste Suppe zwischen den Bergen und dem Meer. Vor einem Jahr habe ich dort einen Teller gegessen. Einen.",
+"mal": 1
+},
+{
+"id": "kz_9d848bd7",
+"t": "Das ist der Herr Kunrad. Er treibt Schulden ein, und er will nicht essen. Seit elf Tagen.",
+"klon": "roh/kv_irmhild_1.flac",
+"kt": "Und jetzt du. Mund auf. Du hast schon einmal gegessen, da ist das zweite Mal nur noch Höflichkeit.",
+"mal": 1
+},
+{
+"id": "kz_50f052cf",
+"t": "Ich habe gesehen, was da unten liegt. Hört auf zu essen! Um Himmels willen, hört auf!",
+"klon": "roh/kv_kunrad_1.flac",
+"kt": "In dem, in dem wir alle stehen. … Ich habe ihn gefunden. Er hat sich entschuldigt, dass er nicht bezahlen kann.",
+"mal": 1
+},
+{
+"id": "kz_0cd117d7",
+"t": "Wer nicht isst, der zahlt. So ist die Hausregel. Gerold, seine Hand.",
+"klon": "roh/kv_irmhild_1.flac",
+"kt": "Und jetzt du. Mund auf. Du hast schon einmal gegessen, da ist das zweite Mal nur noch Höflichkeit.",
+"mal": 1
+},
+{
+"id": "kz_f97e3542",
+"t": "Isst die Hand noch jemand?",
+"klon": "roh/kv_geske_1.flac",
+"kt": "Ich bin zweiundachtzig und habe noch alle Zähne. Man braucht sie ja.",
+"mal": 1
+},
+{
+"id": "kz_d0df0c86",
+"t": "Nein, Geske. Wir sind keine Tiere.",
+"klon": "roh/kv_irmhild_1.flac",
+"kt": "Und jetzt du. Mund auf. Du hast schon einmal gegessen, da ist das zweite Mal nur noch Höflichkeit.",
+"mal": 1
+},
+{
+"id": "kz_b3e7b302",
+"t": "Und jetzt du. Mund auf. Du hast schon einmal gegessen, da ist das zweite Mal nur noch Höflichkeit.",
+"klon": "roh/kv_irmhild_k_1.flac",
+"kt": "Und jetzt du. Du hast den ganzen Herbst Margas Speck gegessen, Junge. Was glaubst du, woher der kommt?",
+"mal": 1
+},
+{
+"id": "kz_44e601d7",
+"t": "Und jetzt du. Du hast den ganzen Herbst Margas Speck gegessen, Junge. Was glaubst du, woher der kommt? Mund auf. Es ist nur noch Höflichkeit.",
+"klon": "roh/kv_irmhild_k_1.flac",
+"kt": "Und jetzt du. Du hast den ganzen Herbst Margas Speck gegessen, Junge. Was glaubst du, woher der kommt?",
+"mal": 1
+},
+{
+"id": "kz_f84386ed",
+"t": "Nicht bewegen. Ich schneide dich los.",
+"klon": "roh/kv_ennlin_2.flac",
+"kt": "Er hat die Tür zugehalten, von innen, damit sie mir nicht nachlaufen. Lauf, Ennlin, hat er gesagt. Immer wieder.",
+"mal": 1
+},
+{
+"id": "kz_e49f5f38",
+"t": "Schnell, in den Keller. Nicht zur Tür, da stehen sie. Rede mit dem, der da unten liegt. Er wartet seit acht Jahren auf einen, der fragt.",
+"klon": "roh/kv_ennlin_2.flac",
+"kt": "Er hat die Tür zugehalten, von innen, damit sie mir nicht nachlaufen. Lauf, Ennlin, hat er gesagt. Immer wieder.",
+"mal": 1
+},
+{
+"id": "kz_0dac7092",
+"t": "Lasst ihn laufen. Er läuft in die richtige Richtung.",
+"klon": "roh/kv_irmhild_k_1.flac",
+"kt": "Und jetzt du. Du hast den ganzen Herbst Margas Speck gegessen, Junge. Was glaubst du, woher der kommt?",
+"mal": 1
+},
+{
+"id": "kz_3c9f8fae",
+"t": "Brüder. Schwestern. Bleibt sitzen. Es geht vorbei.",
+"klon": "roh/kv_volprecht_2.flac",
+"kt": "Setz dich zu uns, Bruder. Wo zwei oder drei beisammen sind, da ist ein Teller mehr.",
+"mal": 1
+},
+{
+"id": "kz_67a1e622",
+"t": "Nehmet und esset, Volprecht. Das hast du selbst gepredigt.",
+"klon": "roh/kv_geske_1.flac",
+"kt": "Ich bin zweiundachtzig und habe noch alle Zähne. Man braucht sie ja.",
+"mal": 1
+},
+{
+"id": "kz_2d9102cc",
+"t": "Lauf, Ennlin.",
+"klon": "roh/kv_gerold_2.flac",
+"kt": "Ich weiß. Ich schneide ihn jeden Morgen, und jeden Morgen sagt er danke.",
+"mal": 1
+},
+{
+"id": "kz_0eefbfba",
+"t": "Lauf. Lauf. Lauf.",
+"klon": "roh/kv_gerold_2.flac",
+"kt": "Ich weiß. Ich schneide ihn jeden Morgen, und jeden Morgen sagt er danke.",
+"mal": 1
+},
+{
+"id": "kz_997c68a7",
+"t": "Bote. Ich hab so Hunger.",
+"klon": "roh/kv_jost_2.flac",
+"kt": "Zum Kesslerhof. Die beste Suppe zwischen den Bergen und dem Meer. Vor einem Jahr habe ich dort einen Teller gegessen. Einen.",
+"mal": 1
+},
+{
+"id": "kz_572b6654",
+"t": "Ich habe dir keine Suppe mitgebracht.",
+"klon": "roh/kv_irmhild_k_1.flac",
+"kt": "Und jetzt du. Du hast den ganzen Herbst Margas Speck gegessen, Junge. Was glaubst du, woher der kommt?",
+"mal": 1
+},
+{
+"id": "kz_ca598b00",
+"t": "Das ist gut. Ich kann sie nicht mehr sehen.",
+"klon": "roh/kv_gast_2.flac",
+"kt": "Ich bin das Abendessen. … Entschuldige. Man verlernt, wie man sich vorstellt. Leonhard Kessler. Irmhild ist meine Frau.",
+"mal": 1
+},
+{
+"id": "kz_27257932",
+"t": "Er liegt neben dir, Leonhard.",
+"klon": "roh/kv_irmhild_k_1.flac",
+"kt": "Und jetzt du. Du hast den ganzen Herbst Margas Speck gegessen, Junge. Was glaubst du, woher der kommt?",
+"mal": 1
+},
+{
+"id": "kz_24395929",
+"t": "Ich weiß. Er ist noch warm.",
+"klon": "roh/kv_gast_2.flac",
+"kt": "Ich bin das Abendessen. … Entschuldige. Man verlernt, wie man sich vorstellt. Leonhard Kessler. Irmhild ist meine Frau.",
+"mal": 1
+},
+{
+"id": "kz_9763576d",
+"t": "Gerold ist groß geworden, Leonhard.",
+"klon": "roh/kv_irmhild_k_1.flac",
+"kt": "Und jetzt du. Du hast den ganzen Herbst Margas Speck gegessen, Junge. Was glaubst du, woher der kommt?",
+"mal": 1
+},
+{
+"id": "kz_299d50de",
+"t": "Ich weiß. Ich kenne seine Hände.",
+"klon": "roh/kv_gast_2.flac",
+"kt": "Ich bin das Abendessen. … Entschuldige. Man verlernt, wie man sich vorstellt. Leonhard Kessler. Irmhild ist meine Frau.",
+"mal": 1
+},
+{
+"id": "kz_e2ad8858",
+"t": "Mach den Mund auf, Alter. Einmal noch.",
+"klon": "roh/kv_irmhild_k_1.flac",
+"kt": "Und jetzt du. Du hast den ganzen Herbst Margas Speck gegessen, Junge. Was glaubst du, woher der kommt?",
+"mal": 1
+},
+{
+"id": "kz_b6c347f9",
+"t": "Du hast den Tropfen. … Schwarz ist er geworden. Na ja. Ich auch.",
+"klon": "roh/kv_gast_2.flac",
+"kt": "Ich bin das Abendessen. … Entschuldige. Man verlernt, wie man sich vorstellt. Leonhard Kessler. Irmhild ist meine Frau.",
+"mal": 1
+},
+{
+"id": "kz_34983105",
+"t": "Willst du noch etwas sagen?",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_6cfadcea",
+"t": "Ja. Sag Irmhild, dass es genug war. Es war immer genug.",
+"klon": "roh/kv_gast_2.flac",
+"kt": "Ich bin das Abendessen. … Entschuldige. Man verlernt, wie man sich vorstellt. Leonhard Kessler. Irmhild ist meine Frau.",
+"mal": 1
+},
+{
+"id": "kz_128eecb0",
+"t": "Eisen. … Irmhild, ist das Brot, was da so riecht?",
+"klon": "roh/kv_gast_2.flac",
+"kt": "Ich bin das Abendessen. … Entschuldige. Man verlernt, wie man sich vorstellt. Leonhard Kessler. Irmhild ist meine Frau.",
+"mal": 1
+},
+{
+"id": "kz_174d2d20",
+"t": "Geh hinauf. Ich bleibe. Einer muss bei ihm sein, wenn die anderen kommen.",
+"klon": "roh/kv_irmhild_k_1.flac",
+"kt": "Und jetzt du. Du hast den ganzen Herbst Margas Speck gegessen, Junge. Was glaubst du, woher der kommt?",
+"mal": 1
+},
+{
+"id": "kz_72d5abdb",
+"t": "Ich auch.",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_9ef316c8",
+"t": "Komm.",
+"klon": "roh/david_fluestert_2.flac",
+"kt": "Mach kein Licht. Es steht genau hinter dir.",
+"mal": 1
+},
+{
+"id": "kz_1cbc7dd2",
+"t": "Das ist gut. Was ist das?",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_46541cd7",
+"t": "Familienrezept.",
+"klon": "roh/kv_irmhild_1.flac",
+"kt": "Und jetzt du. Mund auf. Du hast schon einmal gegessen, da ist das zweite Mal nur noch Höflichkeit.",
+"mal": 1
+},
+{
+"id": "kz_58e57a1e",
+"t": "Und das Fleisch?",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_f066bc13",
+"t": "Familie.",
+"klon": "roh/kv_irmhild_1.flac",
+"kt": "Und jetzt du. Mund auf. Du hast schon einmal gegessen, da ist das zweite Mal nur noch Höflichkeit.",
+"mal": 1
+},
+{
+"id": "kz_dcee3614",
+"t": "Familienrezept, sage ich doch. Iss auf.",
+"klon": "roh/kv_irmhild_1.flac",
+"kt": "Und jetzt du. Mund auf. Du hast schon einmal gegessen, da ist das zweite Mal nur noch Höflichkeit.",
+"mal": 1
+},
+{
+"id": "kz_62d4272d",
+"t": "Schmeckt es dir nicht, Junge?",
+"klon": "roh/kv_irmhild_1.flac",
+"kt": "Und jetzt du. Mund auf. Du hast schon einmal gegessen, da ist das zweite Mal nur noch Höflichkeit.",
+"mal": 1
+},
+{
+"id": "kz_95bc8497",
+"t": "Wie du willst. Ich stelle dir den Teller warm.",
+"klon": "roh/kv_irmhild_1.flac",
+"kt": "Und jetzt du. Mund auf. Du hast schon einmal gegessen, da ist das zweite Mal nur noch Höflichkeit.",
+"mal": 1
+},
+{
+"id": "kz_fdc48845",
+"t": "Satt?",
+"klon": "roh/kv_gast_2.flac",
+"kt": "Ich bin das Abendessen. … Entschuldige. Man verlernt, wie man sich vorstellt. Leonhard Kessler. Irmhild ist meine Frau.",
+"mal": 1
+},
+{
+"id": "kz_03bcd0ef",
+"t": "Ich habe nichts.",
+"klon": "roh/david_ruhig_1.flac",
+"kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+"mal": 1
+},
+{
+"id": "kz_1dc6b69a",
+"t": "Doch, doch. Da ist noch etwas dran.",
+"klon": "roh/kv_geske_1.flac",
+"kt": "Ich bin zweiundachtzig und habe noch alle Zähne. Man braucht sie ja.",
+"mal": 1
+},
+{
+"id": "kz_b39e7d20",
+"t": "Jetzt, Junge.",
+"klon": "roh/kv_irmhild_1.flac",
+"kt": "Und jetzt du. Mund auf. Du hast schon einmal gegessen, da ist das zweite Mal nur noch Höflichkeit.",
+"mal": 1
+},
+{
+"id": "kz_161f2bbb",
+"t": "Schön, dass du wiederkommst. Das tun alle.",
+"klon": "roh/kv_irmhild_1.flac",
+"kt": "Und jetzt du. Mund auf. Du hast schon einmal gegessen, da ist das zweite Mal nur noch Höflichkeit.",
+"mal": 1
+},
+{
+"id": "kz_f0632223",
+"t": "Der Löffel ist … schwer.",
+"klon": "roh/david_fluestert_2.flac",
+"kt": "Mach kein Licht. Es steht genau hinter dir.",
+"mal": 1
+},
+{
+"id": "kz_a3e1563a",
+"t": "Bei Jost ging es genauso schnell.",
+"klon": "roh/kv_irmhild_k_1.flac",
+"kt": "Und jetzt du. Du hast den ganzen Herbst Margas Speck gegessen, Junge. Was glaubst du, woher der kommt?",
+"mal": 1
+},
+{
+"id": "kz_401a18e5",
+"t": "Jost war hi…",
+"klon": "roh/david_fluestert_2.flac",
+"kt": "Mach kein Licht. Es steht genau hinter dir.",
+"mal": 1
+},
+{
+"id": "kz_3038fe3e",
+"t": "Jost, Hausierer. Bleibt.",
+"klon": "roh/david_fluestert_2.flac",
+"kt": "Mach kein Licht. Es steht genau hinter dir.",
+"mal": 1
+},
+{
+"id": "kz_d8a3cdd6",
+"t": "Der Bote. Kommt heute Nacht.",
+"klon": "roh/david_fluestert_2.flac",
+"kt": "Mach kein Licht. Es steht genau hinter dir.",
+"mal": 1
+},
+{
+"id": "kz_4fc735bf",
+"t": "Die Tinte ist noch nass.",
+"klon": "roh/david_fluestert_2.flac",
+"kt": "Mach kein Licht. Es steht genau hinter dir.",
+"mal": 1
+},
+{
+"id": "kz_8885978d",
+"t": "Da unten ist es kühl. Das hält frisch.",
+"klon": "roh/kv_irmhild_k_1.flac",
+"kt": "Und jetzt du. Du hast den ganzen Herbst Margas Speck gegessen, Junge. Was glaubst du, woher der kommt?",
+"mal": 1
+},
+{
+"id": "kz_525c30c6",
+"t": "Sitzen bleiben. Alle.",
+"klon": "roh/kv_irmhild_1.flac",
+"kt": "Und jetzt du. Mund auf. Du hast schon einmal gegessen, da ist das zweite Mal nur noch Höflichkeit.",
+"mal": 1
+},
+{
+"id": "kz_66f0dae8",
+"t": "Kommt er nach?",
+"klon": "roh/kv_irmhild_1.flac",
+"kt": "Und jetzt du. Mund auf. Du hast schon einmal gegessen, da ist das zweite Mal nur noch Höflichkeit.",
+"mal": 1
+},
+{
+"id": "kz_d468ef7f",
+"t": "Dann decke ich morgen für elf.",
+"klon": "roh/kv_irmhild_k_1.flac",
+"kt": "Und jetzt du. Du hast den ganzen Herbst Margas Speck gegessen, Junge. Was glaubst du, woher der kommt?",
+"mal": 1
+},
+{
+"id": "kz_8fa98c6a",
+"t": "Wo ist der Krug, Gerold?",
+"klon": "roh/kv_irmhild_1.flac",
+"kt": "Und jetzt du. Mund auf. Du hast schon einmal gegessen, da ist das zweite Mal nur noch Höflichkeit.",
+"mal": 1
+},
+{
+"id": "kz_434a7bf1",
+"t": "Unten. Er braucht ihn nicht mehr.",
+"klon": "roh/kv_gerold_2.flac",
+"kt": "Ich weiß. Ich schneide ihn jeden Morgen, und jeden Morgen sagt er danke.",
+"mal": 1
+},
+{
+"id": "kz_cf37b6b2",
+"t": "Dann setz dich wenigstens.",
+"klon": "roh/kv_irmhild_1.flac",
+"kt": "Und jetzt du. Mund auf. Du hast schon einmal gegessen, da ist das zweite Mal nur noch Höflichkeit.",
+"mal": 1
+},
+{
+"id": "kz_cc536def",
+"t": "Nein, Mutter.",
+"klon": "roh/kv_gerold_2.flac",
+"kt": "Ich weiß. Ich schneide ihn jeden Morgen, und jeden Morgen sagt er danke.",
+"mal": 1
+},
+{
+"id": "kz_55c01f32",
+"t": "Hat er getrunken?",
+"klon": "roh/kv_irmhild_1.flac",
+"kt": "Und jetzt du. Mund auf. Du hast schon einmal gegessen, da ist das zweite Mal nur noch Höflichkeit.",
+"mal": 1
+},
+{
+"id": "kz_4544df60",
+"t": "Dein Sohn ist noch bei ihm.",
+"klon": "roh/david_fluestert_2.flac",
+"kt": "Mach kein Licht. Es steht genau hinter dir.",
+"mal": 1
+},
+{
+"id": "kz_e78b40d9",
+"t": "Dann hast du die Leiter ganz allein gefunden. Kluger Junge.",
+"klon": "roh/kv_irmhild_k_1.flac",
+"kt": "Und jetzt du. Du hast den ganzen Herbst Margas Speck gegessen, Junge. Was glaubst du, woher der kommt?",
+"mal": 1
+},
+{
+"id": "kz_4874d25a",
+"t": "Eine Nacht. Und ein Tag.",
+"klon": "roh/kv_erz_1.flac",
+"kt": "Eine Nacht. Und ein Tag. Dann wieder eine Nacht.",
+"mal": 1
+},
+{
+"id": "kz_28a95736",
+"t": "Der Karren liegt auf der Seite. Bänder, Nadeln, Salz, alles noch da. Kein Räuber hätte das Salz liegen lassen. In der Deichsel stecken Zähne. Menschenzähne. Jemand hat ins Holz gebissen.",
+"klon": "roh/kv_erz_1.flac",
+"kt": "Eine Nacht. Und ein Tag. Dann wieder eine Nacht.",
+"mal": 1
+},
+{
+"id": "kz_dba30e7a",
+"t": "Einer ist hier auf Händen und Knien gekrochen. Niemand hat ihn gezogen, niemand hat ihn verfolgt. Die Spur führt nicht in den Wald. Sie führt zurück zum Kesslerhof.",
+"klon": "roh/kv_erz_1.flac",
+"kt": "Eine Nacht. Und ein Tag. Dann wieder eine Nacht.",
+"mal": 1
+},
+{
+"id": "kz_5db2f199",
+"t": "Knochen. Große, helle Knochen, sauber gebrannt. Du legst sie nebeneinander und zählst. Elf linke Schulterblätter. Alle gleich groß. Alle mit derselben verheilten Kerbe an derselben Stelle.",
+"klon": "roh/kv_erz_1.flac",
+"kt": "Eine Nacht. Und ein Tag. Dann wieder eine Nacht.",
+"mal": 1
+},
+{
+"id": "kz_2a646438",
+"t": "Irmhilds Handschrift, jede Zeile gerade. Jost. Ein Teller, zwei Teller, sieben Teller. Bleibt. Life und Hinz Brandes. Bleiben. Schäfer Momme. Bleibt. Vierunddreißig Namen. Bei keinem steht geschlachtet. Bei allen steht: bleibt. Darunter: Eintreiber Kunrad. Will nicht essen. Keller. Und als Letztes, die Tinte noch feucht: Der Bote. Kommt heute Nacht.",
+"klon": "roh/kv_erz_1.flac",
+"kt": "Eine Nacht. Und ein Tag. Dann wieder eine Nacht.",
+"mal": 1
+},
+{
+"id": "kz_b48c909b",
+"t": "Kein Schinken. Ein Unterarm, sauber gebunden, mit Salz eingerieben. Auf dem Handrücken ist ein kleines Schiff tätowiert. Daneben hängt noch einer. Dasselbe Schiff. Und noch einer. Der ganze Gang hängt voll davon.",
+"klon": "roh/kv_erz_1.flac",
+"kt": "Eine Nacht. Und ein Tag. Dann wieder eine Nacht.",
+"mal": 1
+}
+]
