@@ -1,1 +1,2 @@
-[{"id": "zeig_t2", "seite": "microsoft/TRELLIS.2", "art": "zeig"}, {"id": "zeig_p3d", "seite": "TencentARC/Pixal3D", "art": "zeig"}]
+[{"id": "hirsch_trellis2", "seite": "microsoft/TRELLIS.2", "schritte": [{"name": "/start_session"}, {"name": "/generate_glb", "kw": {"image": "bild:bilder3d/hirsch_1.png", "seed": 42, "resolution": "1024"}, "behalten": 1}]},
+ {"id": "suche", "art": "suche", "worte": ["pixal3d", "trellis.2", "trellis2"]}]
