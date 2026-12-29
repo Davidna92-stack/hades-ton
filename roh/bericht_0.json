@@ -3,46 +3,110 @@
  "kerne": 4,
  "torch": "2.16.0+cpu",
  "zeilen": {
-  "kv_irmhild_1": {
-   "ton": 8.56,
-   "zeit": 79.6
+  "kz_17636203_1": {
+   "ton": 0.88,
+   "zeit": 9.0
   },
-  "kv_gerold_1": {
+  "kz_6a4c7abe_1": {
+   "ton": 3.28,
+   "zeit": 30.1
+  },
+  "kz_5ad61be8_1": {
+   "ton": 1.92,
+   "zeit": 16.0
+  },
+  "kz_81df0d4a_1": {
+   "ton": 1.84,
+   "zeit": 15.2
+  },
+  "kz_3a5ab1c0_1": {
+   "ton": 3.6,
+   "zeit": 31.7
+  },
+  "kz_324a5635_1": {
+   "ton": 2.56,
+   "zeit": 22.8
+  },
+  "kz_1c7e7cfe_1": {
+   "ton": 3.2,
+   "zeit": 27.4
+  },
+  "kz_17b5cb6c_1": {
+   "ton": 1.36,
+   "zeit": 14.1
+  },
+  "kz_2008600e_1": {
+   "ton": 4.4,
+   "zeit": 34.7
+  },
+  "kz_80a44f8f_1": {
+   "ton": 8.96,
+   "zeit": 64.8
+  },
+  "kz_2157e516_1": {
+   "ton": 2.24,
+   "zeit": 17.7
+  },
+  "kz_db7511a8_1": {
+   "ton": 6.32,
+   "zeit": 48.4
+  },
+  "kz_d66fc801_1": {
    "ton": 6.24,
-   "zeit": 58.5
+   "zeit": 50.1
   },
-  "kv_ennlin_f_1": {
-   "ton": 5.92,
-   "zeit": 55.5
+  "kz_bb65c942_1": {
+   "ton": 1.52,
+   "zeit": 13.4
   },
-  "kv_bartel_1": {
-   "ton": 6.88,
-   "zeit": 64.1
+  "kz_00f95c4d_1": {
+   "ton": 1.92,
+   "zeit": 19.5
   },
-  "kv_harder_1": {
-   "ton": 8.4,
-   "zeit": 77.8
+  "kz_85401df4_1": {
+   "ton": 4.08,
+   "zeit": 34.7
   },
-  "kv_gast_1": {
-   "ton": 10.32,
-   "zeit": 96.3
+  "kz_f99f00ab_1": {
+   "ton": 1.2,
+   "zeit": 16.0
   },
-  "kv_geske_1": {
-   "ton": 6.08,
-   "zeit": 56.9
-  },
-  "kv_wenzel_1": {
-   "ton": 3.76,
-   "zeit": 35.7
-  },
-  "kv_veit_1": {
+  "kz_d7fb60fc_1": {
    "ton": 2.96,
-   "zeit": 28.1
+   "zeit": 27.3
   },
-  "kv_marga_1": {
-   "ton": 9.52,
-   "zeit": 88.9
+  "kz_bbde8ef8_1": {
+   "ton": 8.8,
+   "zeit": 63.6
+  },
+  "kz_efecd366_1": {
+   "ton": 2.72,
+   "zeit": 21.8
+  },
+  "kz_116bf7e2_1": {
+   "ton": 1.68,
+   "zeit": 12.9
+  },
+  "kz_f8f3c732_1": {
+   "ton": 5.6,
+   "zeit": 43.1
+  },
+  "kz_e49f5f38_1": {
+   "ton": 9.92,
+   "zeit": 70.4
+  },
+  "kz_6cfadcea_1": {
+   "ton": 4.32,
+   "zeit": 35.0
+  },
+  "kz_161f2bbb_1": {
+   "ton": 3.36,
+   "zeit": 27.9
+  },
+  "kz_4544df60_1": {
+   "ton": 2.32,
+   "zeit": 18.0
   }
  },
- "laden_entwurf": 34
+ "laden_klon": 37
 }
