@@ -41,19 +41,27 @@ mousebar01/Pixal3D.cpp-GGUF [('pixal3d-base-flow-f16.gguf', '11123 MB'), ('pixal
 raven38/pixal3d-q8_0-v1 [('dinov3.gguf', '324 MB'), ('pixal3d_naf.gguf', '1 MB'), ('pixal3d_shape_flow_1024_mv.gguf', '1477 MB'), ('pixal3d_shape_flow_512_mv.gguf', '1477 MB'), ('pixal3d_ss_flow_mv.gguf', '1427 MB'), ('pixal3d_tex_flow_1024_mv.gguf', '1477 MB'), ('shape_dec.gguf', '881 MB'), ('ss_dec.gguf', '147 MB'), ('tex_dec.gguf', '881 MB')]
 biali/Pixal3D-GGUF [('Sparse/ss_flow_img_dit_1_3B_64_bf16.gguf', '2682 MB'), ('Sparse/ss_flow_img_dit_1_3B_64_bf16_Q4_K_M.gguf', '758 MB'), ('Sparse/ss_flow_img_dit_1_3B_64_bf16_Q5_K_M.gguf', '925 MB'), ('Sparse/ss_flow_img_dit_1_3B_64_bf16_Q6_K.gguf', '1103 MB'), ('Sparse/ss_flow_img_dit_1_3B_64_bf16_Q8_0.gguf', '1427 MB'), ('shape/slat_flow_img2shape_dit_1_3B_1024_bf16.gguf', '2776 MB'), ('shape/slat_flow_img2shape_dit_1_3B_1024_bf16_Q4_K_M.gguf', '784 MB'), ('shape/slat_flow_img2shape_dit_1_3B_1024_bf16_Q5_K_M.gguf', '957 MB'), ('shape/slat_flow_img2shape_dit_1_3B_1024_bf16_Q6_K.gguf', '1141 MB'), ('shape/slat_flow_img2shape_dit_1_3B_1024_bf16_Q8_0.gguf', '1477 MB'), ('shape/slat_flow_img2shape_dit_1_3B_512_bf16.gguf', '2776 MB'), ('shape/slat_flow_img2shape_dit_1_3B_512_bf16_Q4_K_M.gguf', '784 MB'), ('shape/slat_flow_img2shape_dit_1_3B_512_bf16_Q5_K_M.gguf', '957 MB'), ('shape/slat_flow_img2shape_dit_1_3B_512_bf16_Q6_K.gguf', '1141 MB'), ('shape/slat_flow_img2shape_dit_1_3B_512_bf16_Q8_0.gguf', '1477 MB'), ('texture/slat_flow_imgshape2tex_dit_1_3B_1024_bf16.gguf', '2776 MB'), ('texture/slat_flow_imgshape2tex_dit_1_3B_1024_bf16_Q4_K_M.gguf', '784 MB'), ('texture/slat_flow_imgshape2tex_dit_1_3B_1024_bf16_Q5_K_M.gguf', '957 MB'), ('texture/slat_flow_imgshape2tex_dit_1_3B_1024_bf16_Q6_K.gguf', '1141 MB'), ('texture/slat_flow_imgshape2tex_dit_1_3B_1024_bf16_Q8_0.gguf', '1477 MB')]
 raven38/pixal3d-sv-q8_0-v1 [('dinov3.gguf', '324 MB'), ('pixal3d_naf.gguf', '1 MB'), ('pixal3d_shape_flow_1024_sv.gguf', '1477 MB'), ('pixal3d_shape_flow_512_sv.gguf', '1477 MB'), ('pixal3d_ss_flow_sv.gguf', '1427 MB'), ('pixal3d_tex_flow_1024_sv.gguf', '1477 MB'), ('shape_dec.gguf', '881 MB'), ('ss_dec.gguf', '147 MB'), ('tex_dec.gguf', '881 MB')]
-nehme mousebar01/Pixal3D.cpp-GGUF
-geholt mousebar01/Pixal3D.cpp-GGUF pixal3d-mv-flow-f16.gguf 11122608032
-geholt ilintar/trellis2-gguf dinov3.gguf 606773440
-geholt ilintar/trellis2-gguf ss_dec.gguf 147379392
-geholt ilintar/trellis2-gguf shape_dec.gguf 948745344
-geholt ilintar/trellis2-gguf tex_dec.gguf 948713888
-total 13451420
-drwxr-xr-x  2 runner runner        4096 Dec 29 06:20 .
-drwxr-xr-x 15 runner runner        4096 Dec 29 06:17 ..
--rw-r--r--  1 runner runner   606773440 Dec 29 06:20 dinov3.gguf
--rw-r--r--  1 runner runner 11122608032 Dec 29 06:20 pixal3d-mv-flow-f16.gguf
--rw-r--r--  1 runner runner   948745344 Dec 29 06:20 shape_dec.gguf
--rw-r--r--  1 runner runner   147379392 Dec 29 06:20 ss_dec.gguf
--rw-r--r--  1 runner runner   948713888 Dec 29 06:20 tex_dec.gguf
-/dev/root       145G   53G   92G  37% /
+nehme raven38/pixal3d-q8_0-v1
+geholt raven38/pixal3d-q8_0-v1 dinov3.gguf 323657920
+geholt raven38/pixal3d-q8_0-v1 pixal3d_naf.gguf 1334656
+geholt raven38/pixal3d-q8_0-v1 pixal3d_shape_flow_1024_mv.gguf 1476761760
+geholt raven38/pixal3d-q8_0-v1 pixal3d_shape_flow_512_mv.gguf 1476761760
+geholt raven38/pixal3d-q8_0-v1 pixal3d_ss_flow_mv.gguf 1426559744
+geholt raven38/pixal3d-q8_0-v1 pixal3d_tex_flow_1024_mv.gguf 1476813984
+geholt raven38/pixal3d-q8_0-v1 shape_dec.gguf 881361568
+geholt raven38/pixal3d-q8_0-v1 ss_dec.gguf 147379392
+geholt raven38/pixal3d-q8_0-v1 tex_dec.gguf 881344576
+total 7902376
+drwxr-xr-x  2 runner runner       4096 Dec 29 06:22 .
+drwxr-xr-x 15 runner runner       4096 Dec 29 06:20 ..
+-rw-r--r--  1 runner runner  323657920 Dec 29 06:21 dinov3.gguf
+-rw-r--r--  1 runner runner    1334656 Dec 29 06:21 pixal3d_naf.gguf
+-rw-r--r--  1 runner runner 1476761760 Dec 29 06:22 pixal3d_shape_flow_1024_mv.gguf
+-rw-r--r--  1 runner runner 1476761760 Dec 29 06:22 pixal3d_shape_flow_512_mv.gguf
+-rw-r--r--  1 runner runner 1426559744 Dec 29 06:22 pixal3d_ss_flow_mv.gguf
+-rw-r--r--  1 runner runner 1476813984 Dec 29 06:22 pixal3d_tex_flow_1024_mv.gguf
+-rw-r--r--  1 runner runner  881361568 Dec 29 06:22 shape_dec.gguf
+-rw-r--r--  1 runner runner  147379392 Dec 29 06:22 ss_dec.gguf
+-rw-r--r--  1 runner runner  881344576 Dec 29 06:22 tex_dec.gguf
+/dev/root       145G   48G   98G  33% /
 
