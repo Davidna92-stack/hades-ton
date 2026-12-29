@@ -1,2 +1,1 @@
-[{"id": "hirsch_trellis2", "seite": "Upsampler/trellis-2", "schritte": [{"name": "/image_to_glb", "kw": {"image": "bild:bilder3d/hirsch_1.png", "seed": 42, "resolution": "1024", "decimation_target": 200000, "texture_size": 2048}, "behalten": 1}]},
- {"id": "hirsch_turbo", "seite": "hugging-apps/trellis-2-turbo", "schritte": [{"name": "/generate", "kw": {"image": "bild:bilder3d/hirsch_1.png", "resolution": "1024", "seed": 42}, "behalten": 1}]}]
+[{"id": "hirsch_kopf", "seite": "Upsampler/trellis-2", "schritte": [{"name": "/image_to_glb", "kw": {"image": "bild:bilder3d/hirsch_kopf.png", "seed": 42, "resolution": "1024", "decimation_target": 200000, "texture_size": 2048}, "behalten": 1}]}]
