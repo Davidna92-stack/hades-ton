@@ -1,40 +1,15 @@
-===== z1 vpyr/pixal3d-multiview-glb
-Loaded as API: https://vpyr-pixal3d-multiview-glb.hf.space
-/generate_calibrated_glb ( archive, seed=42, mesh_scale=1.0, resolution=1024, generate_textured=True ) -> ['Validated calibrated GLB preview', 'Download calibrated GLB', 'Safe calibrated-rig diagnostics']
-===== z2 hugging-apps/trellis-2-turbo
-Loaded as API: https://hugging-apps-trellis-2-turbo.hf.space
-/generate ( image, resolution=1024, seed=0, randomize_seed=False, decimation_target=300000, texture_size=2048, ss_steps=12, ss_guidance=7.5, shape_steps=4, shape_guidance=1.0, tex_steps=12, tex_guidance=1.0 ) -> ['3D model', 'Download GLB', 'Preprocessed input', 'Seed']
-===== z3 Upsampler/trellis-2
+===== hirsch_trellis2 Upsampler/trellis-2
 Loaded as API: https://upsampler-trellis-2.hf.space
 /image_to_glb ( image, seed=-1, resolution=1024, decimation_target=200000, texture_size=2048 ) -> ['3D model (GLB)']
 /texture_mesh ( mesh_file, image, seed=-1, resolution=1024, texture_size=2048 ) -> ['Textured model (GLB)']
-===== z4 cpuai/TRELLIS-2
-Loaded as API: https://cpuai-trellis-2.hf.space
-/start_session (  ) -> []
-/preprocess_image ( input ) -> ['Image Prompt']
-/get_seed ( randomize_seed=True, seed=0 ) -> ['Seed']
-/lambda (  ) -> []
-/image_to_3d ( image, seed=0, resolution=1024, ss_guidance_strength=7.5, ss_guidance_rescale=0.7, ss_sampling_steps=12, ss_rescale_t=5.0, shape_slat_guidance_strength=7.5, shape_slat_guidance_rescale=0.5, shape_slat_sampling_steps=12, shape_slat_rescale_t=3.0, tex_slat_guidance_strength=1.0, tex_slat_guidance_rescale=0.0, tex_slat_sampling_steps=12, tex_slat_rescale_t=3.0 ) -> ['3D Asset Preview']
-/lambda_1 (  ) -> []
-/extract_glb ( decimation_target=300000, texture_size=2048 ) -> ['Extracted GLB', 'Download GLB']
-===== z5 victor/pixal3d-studio
-Loaded as API: https://victor-pixal3d-studio.hf.space
-/generate ( image, prompt, seed=-1, resolution=1024, quality=balanced, manual_fov=-1.0, share_to_community=False ) -> ['1st']
-/generate_preview ( image, prompt, seed=-1, resolution=1024, quality=balanced, manual_fov=-1.0, share_to_community=False ) -> ['1st']
-/generate_fast ( image, prompt, seed=-1, resolution=1024, quality=balanced, manual_fov=-1.0, share_to_community=False ) -> ['1st']
-/extract ( asset_id, share_to_community=False ) -> ['1st']
-/share ( asset_id, title=, prompt= ) -> ['1st']
-/community (  ) -> ['1st']
-===== z6 douccana/Pixal3D
-Loaded as API: https://douccana-pixal3d.hf.space
-/preprocess ( image ) -> ['1st']
-/generate_3d ( image, seed, resolution, ss_guidance_strength=7.5, ss_guidance_rescale=0.7, ss_sampling_steps=12, ss_rescale_t=5.0, shape_slat_guidance_strength=7.5, shape_slat_guidance_rescale=0.5, shape_slat_sampling_steps=12, shape_slat_rescale_t=3.0, tex_slat_guidance_strength=1.0, tex_slat_guidance_rescale=0.0, tex_slat_sampling_steps=12, tex_slat_rescale_t=3.0, manual_fov=-1.0, fov_unit=deg, session_id= ) -> ['1st']
-/extract_glb_api ( state_path, decimation_target=250000, texture_size=1024, session_id= ) -> ['1st']
-===== z7 prithivMLmods/TRELLIS.2-Text-to-3D
-Loaded as API: https://prithivmlmods-trellis-2-text-to-3d.hf.space
-/start_session (  ) -> []
-/generate_txt2img ( prompt ) -> ['Input Image']
-/preprocess_image ( input ) -> ['Input Image']
-/preprocess_image_1 ( input ) -> ['Input Image']
-/get_seed ( randomize_seed=True, seed=0 ) -> ['Seed']
-/generate_3d ( image, seed=0, resolution=1024, decimation_target=150000, texture_size=1024, ss_guidance_strength=7.5, ss_guidance_rescale=0.7, ss_sampling_steps=12, ss_rescale_t=5.0, shape_guidance=7.5, shape_rescale=0.5, shape_steps=12, shape_rescale_t=3.0, tex_guidance=1.0, tex_rescale=0.0, tex_steps=12, tex_rescale_t=3.0 ) -> ['Rerun 3D Viewer', '3.Download GLB File']
+/image_to_glb 34.3 s /tmp/dl/84651af77d74c71b1ba9be29577717aacfc06bdeacc4edd533a942f00c531838/trellis2-1798524735845.glb
+Datei /tmp/dl/84651af77d74c71b1ba9be29577717aacfc06bdeacc4edd533a942f00c531838/trellis2-1798524735845.glb 8237816
+Dauer 34.7 s
+===== hirsch_turbo hugging-apps/trellis-2-turbo
+Loaded as API: https://hugging-apps-trellis-2-turbo.hf.space
+/generate ( image, resolution=1024, seed=0, randomize_seed=False, decimation_target=300000, texture_size=2048, ss_steps=12, ss_guidance=7.5, shape_steps=4, shape_guidance=1.0, tex_steps=12, tex_guidance=1.0 ) -> ['3D model', 'Download GLB', 'Preprocessed input', 'Seed']
+/generate 31.2 s ('/tmp/dl/7b1819c6a0e50676f429492450d66d0aa6c999c002194ba6752b3cd30c5bdfd9/trellis2_turbo_20261229T071247943475_42.glb', '/tmp/dl/7b1819c6a0e50676f429492450d66d0aa6c999c002194ba6752b3cd30c5bdfd9/trellis2_turbo_20261229T071247943475_42.glb', '/tmp/dl/ceb91ec2b457e980dfe21c83d1ab161ec5d4539d4bcdfa1e4aef0033e23d9128/image.webp', 42)
+Datei /tmp/dl/7b1819c6a0e50676f429492450d66d0aa6c999c002194ba6752b3cd30c5bdfd9/trellis2_turbo_20261229T071247943475_42.glb 11500972
+Datei /tmp/dl/7b1819c6a0e50676f429492450d66d0aa6c999c002194ba6752b3cd30c5bdfd9/trellis2_turbo_20261229T071247943475_42.glb 11500972
+Datei /tmp/dl/ceb91ec2b457e980dfe21c83d1ab161ec5d4539d4bcdfa1e4aef0033e23d9128/image.webp 21418
+Dauer 31.5 s
