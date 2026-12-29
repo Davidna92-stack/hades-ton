@@ -3,10 +3,14 @@
  "kerne": 4,
  "torch": "2.16.0+cpu",
  "zeilen": {
-  "kv_hungrig3_2": {
-   "ton": 5.84,
-   "zeit": 56.0
+  "kx_ff555762_2": {
+   "ton": 5.92,
+   "zeit": 37.7
+  },
+  "kx_b2ff08f7_2": {
+   "ton": 2.4,
+   "zeit": 19.7
   }
  },
- "laden_entwurf": 39
+ "laden_klon": 32
 }
