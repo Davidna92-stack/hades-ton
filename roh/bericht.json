@@ -1,0 +1,96 @@
+{
+ "rechner": "x86_64",
+ "kerne": 4,
+ "torch": "2.16.0+cpu",
+ "zeilen": {
+  "david_ruhig_1": {
+   "ton": 4.0,
+   "zeit": 37.3
+  },
+  "david_ruhig_2": {
+   "ton": 7.36,
+   "zeit": 66.7
+  },
+  "david_fluestert_1": {
+   "ton": 3.28,
+   "zeit": 30.2
+  },
+  "david_fluestert_2": {
+   "ton": 4.08,
+   "zeit": 37.3
+  },
+  "david_schreit_1": {
+   "ton": 3.92,
+   "zeit": 37.0
+  },
+  "david_schreit_2": {
+   "ton": 3.6,
+   "zeit": 33.6
+  },
+  "david_trauert_1": {
+   "ton": 4.32,
+   "zeit": 40.5
+  },
+  "david_trauert_2": {
+   "ton": 5.84,
+   "zeit": 53.9
+  },
+  "david_krypta_1": {
+   "ton": 3.04,
+   "zeit": 29.0
+  },
+  "david_krypta_2": {
+   "ton": 6.32,
+   "zeit": 60.2
+  },
+  "geist_1": {
+   "ton": 6.48,
+   "zeit": 62.5
+  },
+  "geist_2": {
+   "ton": 4.24,
+   "zeit": 40.6
+  },
+  "zombie_1": {
+   "ton": 11.84,
+   "zeit": 110.5
+  },
+  "zombie_2": {
+   "ton": 3.76,
+   "zeit": 34.8
+  },
+  "daemon_1": {
+   "ton": 6.24,
+   "zeit": 57.3
+  },
+  "daemon_2": {
+   "ton": 7.6,
+   "zeit": 69.7
+  },
+  "alte_frau_1": {
+   "ton": 5.2,
+   "zeit": 47.7
+  },
+  "alte_frau_2": {
+   "ton": 8.16,
+   "zeit": 74.2
+  },
+  "soldat_1": {
+   "ton": 6.0,
+   "zeit": 54.9
+  },
+  "erzaehler_1": {
+   "ton": 6.16,
+   "zeit": 56.6
+  },
+  "irrer_1": {
+   "ton": 7.84,
+   "zeit": 71.9
+  },
+  "irrer_2": {
+   "ton": 7.76,
+   "zeit": 71.3
+  }
+ },
+ "laden": 39
+}
