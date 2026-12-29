@@ -32,7 +32,7 @@ jobs:
           git clone --quiet --depth 1 --recurse-submodules --shallow-submodules "https://github.com/$PROGRAMM" prog
           cd prog; git rev-parse HEAD | tee ../raus/stand.txt
           cmake -B build -G Ninja -DCMAKE_BUILD_TYPE=Release > ../raus/bauen.txt 2>&1 || { tail -40 ../raus/bauen.txt; exit 1; }
-          cmake --build build -j4 >> ../raus/bauen.txt 2>&1 || { tail -60 ../raus/bauen.txt; exit 1; }
+          cmake --build build --target trellis-cli -j4 >> ../raus/bauen.txt 2>&1 || { tail -60 ../raus/bauen.txt; exit 1; }
           tail -3 ../raus/bauen.txt; ls -la build | head -40
           (find build -name trellis-cli -type f | head -1 | xargs -I{} sh -c '{} --help' ) > ../raus/hilfe.txt 2>&1 || true
       - name: Gewichte holen
