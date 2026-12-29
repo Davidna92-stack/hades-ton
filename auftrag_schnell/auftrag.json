@@ -1,1 +1,48 @@
-[{"id": "hirsch_kopf", "seite": "Upsampler/trellis-2", "schritte": [{"name": "/image_to_glb", "kw": {"image": "bild:bilder3d/hirsch_kopf.png", "seed": 42, "resolution": "1024", "decimation_target": 200000, "texture_size": 2048}, "behalten": 1}]}]
+[
+ {
+  "id": "gehaeutet_7",
+  "seite": "black-forest-labs/FLUX.1-schnell",
+  "schritte": [
+   {
+    "name": "/infer",
+    "kw": {
+     "prompt": "full body photograph of a life-size anatomical wax figure, écorché of a gaunt old man, standing upright in a neutral A-pose, arms slightly away from the body, palms facing the thighs, all skin removed, exposed dark red muscles with white tendons and thin patches of yellowish fat, sunken belly, visible ribs, bald head without skin, pale blue human eyes, dirty linen loincloth around the hips, wet glistening surface, whole figure from head to bare feet, front view, plain light grey background, soft even studio light, sharp focus, highly detailed",
+     "seed": 7,
+     "randomize_seed": false,
+     "width": 768,
+     "height": 1344,
+     "num_inference_steps": 4
+    },
+    "behalten": 1
+   }
+  ]
+ },
+ {
+  "id": "gehaeutet_21",
+  "seite": "black-forest-labs/FLUX.1-schnell",
+  "schritte": [
+   {
+    "name": "/infer",
+    "kw": {
+     "prompt": "full body photograph of a life-size anatomical wax figure, écorché of a gaunt old man, standing upright in a neutral A-pose, arms slightly away from the body, palms facing the thighs, all skin removed, exposed dark red muscles with white tendons and thin patches of yellowish fat, sunken belly, visible ribs, bald head without skin, pale blue human eyes, dirty linen loincloth around the hips, wet glistening surface, whole figure from head to bare feet, front view, plain light grey background, soft even studio light, sharp focus, highly detailed",
+     "seed": 21,
+     "randomize_seed": false,
+     "width": 768,
+     "height": 1344,
+     "num_inference_steps": 4
+    },
+    "behalten": 1
+   }
+  ]
+ },
+ {
+  "id": "zeig_z",
+  "seite": "Tongyi-MAI/Z-Image-Turbo",
+  "art": "zeig"
+ },
+ {
+  "id": "zeig_q",
+  "seite": "Qwen/Qwen-Image-2512",
+  "art": "zeig"
+ }
+]
