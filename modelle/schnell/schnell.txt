@@ -1,15 +1,7 @@
-===== hirsch_trellis2 Upsampler/trellis-2
+===== hirsch_kopf Upsampler/trellis-2
 Loaded as API: https://upsampler-trellis-2.hf.space
 /image_to_glb ( image, seed=-1, resolution=1024, decimation_target=200000, texture_size=2048 ) -> ['3D model (GLB)']
 /texture_mesh ( mesh_file, image, seed=-1, resolution=1024, texture_size=2048 ) -> ['Textured model (GLB)']
-/image_to_glb 34.3 s /tmp/dl/84651af77d74c71b1ba9be29577717aacfc06bdeacc4edd533a942f00c531838/trellis2-1798524735845.glb
-Datei /tmp/dl/84651af77d74c71b1ba9be29577717aacfc06bdeacc4edd533a942f00c531838/trellis2-1798524735845.glb 8237816
-Dauer 34.7 s
-===== hirsch_turbo hugging-apps/trellis-2-turbo
-Loaded as API: https://hugging-apps-trellis-2-turbo.hf.space
-/generate ( image, resolution=1024, seed=0, randomize_seed=False, decimation_target=300000, texture_size=2048, ss_steps=12, ss_guidance=7.5, shape_steps=4, shape_guidance=1.0, tex_steps=12, tex_guidance=1.0 ) -> ['3D model', 'Download GLB', 'Preprocessed input', 'Seed']
-/generate 31.2 s ('/tmp/dl/7b1819c6a0e50676f429492450d66d0aa6c999c002194ba6752b3cd30c5bdfd9/trellis2_turbo_20261229T071247943475_42.glb', '/tmp/dl/7b1819c6a0e50676f429492450d66d0aa6c999c002194ba6752b3cd30c5bdfd9/trellis2_turbo_20261229T071247943475_42.glb', '/tmp/dl/ceb91ec2b457e980dfe21c83d1ab161ec5d4539d4bcdfa1e4aef0033e23d9128/image.webp', 42)
-Datei /tmp/dl/7b1819c6a0e50676f429492450d66d0aa6c999c002194ba6752b3cd30c5bdfd9/trellis2_turbo_20261229T071247943475_42.glb 11500972
-Datei /tmp/dl/7b1819c6a0e50676f429492450d66d0aa6c999c002194ba6752b3cd30c5bdfd9/trellis2_turbo_20261229T071247943475_42.glb 11500972
-Datei /tmp/dl/ceb91ec2b457e980dfe21c83d1ab161ec5d4539d4bcdfa1e4aef0033e23d9128/image.webp 21418
-Dauer 31.5 s
+/image_to_glb 57.8 s /tmp/dl/5c541af4edc377cba0694d9cae165ce0a98b5abfae5b87a818340b9d36d48833/trellis2-1798525031235.glb
+Datei /tmp/dl/5c541af4edc377cba0694d9cae165ce0a98b5abfae5b87a818340b9d36d48833/trellis2-1798525031235.glb 7163056
+Dauer 58.2 s
