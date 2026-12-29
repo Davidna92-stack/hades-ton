@@ -1,0 +1,212 @@
+[
+ {
+  "id": "sb_1b_k",
+  "t": "Es war frei.",
+  "klon": "roh/david_ruhig_1.flac",
+  "kt": "Deine Leute sind lange tot, Majestät. Alle elf.",
+  "mal": 2
+ },
+ {
+  "id": "sb_1b_e",
+  "t": "Es war frei.",
+  "wie": "A German man in his mid-thirties, native German speaker, deep and slightly hoarse baritone, natural and grounded like a film actor, not a narrator. He answers curtly, puzzled, quiet, close to the microphone.",
+  "mal": 1,
+  "laenge": 150
+ },
+ {
+  "id": "sb_1d_k",
+  "t": "Es hat geatmet.",
+  "klon": "roh/david_fluestert_2.flac",
+  "kt": "Mach kein Licht. Es steht genau hinter dir.",
+  "mal": 2
+ },
+ {
+  "id": "sb_1d_e",
+  "t": "Es hat geatmet.",
+  "wie": "A German man in his mid-thirties, native German speaker, deep and slightly hoarse baritone, natural and grounded like a film actor, not a narrator. He whispers, realising something terrible, almost no voice, breath trembling.",
+  "mal": 1,
+  "laenge": 150
+ },
+ {
+  "id": "sb_2a_k",
+  "t": "Ich habe deinen Mann gefunden. Draußen im Moor.",
+  "klon": "roh/david_trauert_2.flac",
+  "kt": "Ich habe ihn zugedeckt. Er sah aus, als würde er nur schlafen.",
+  "mal": 2
+ },
+ {
+  "id": "sb_2a_e",
+  "t": "Ich habe deinen Mann gefunden. Draußen im Moor.",
+  "wie": "A German man in his mid-thirties, native German speaker, deep and slightly hoarse baritone, natural and grounded like a film actor, not a narrator. He brings the worst news, voice low and heavy, a long pause between the sentences, holding back tears.",
+  "mal": 1,
+  "laenge": 150
+ },
+ {
+  "id": "sb_2c_k",
+  "t": "Ja. Er hat sie an.",
+  "klon": "roh/david_trauert_2.flac",
+  "kt": "Ich habe ihn zugedeckt. Er sah aus, als würde er nur schlafen.",
+  "mal": 2
+ },
+ {
+  "id": "sb_2c_e",
+  "t": "Ja. Er hat sie an.",
+  "wie": "A German man in his mid-thirties, native German speaker, deep and slightly hoarse baritone, natural and grounded like a film actor, not a narrator. He lies out of pity, hesitating, voice breaking slightly, very quiet.",
+  "mal": 1,
+  "laenge": 150
+ },
+ {
+  "id": "sb_3b_k",
+  "t": "Da unten ruft doch jemand!",
+  "klon": "roh/david_schreit_2.flac",
+  "kt": "Lauf! Dreh dich nicht um! Lauf!",
+  "mal": 2
+ },
+ {
+  "id": "sb_3b_e",
+  "t": "Da unten ruft doch jemand!",
+  "wie": "A German man in his mid-thirties, native German speaker, deep and slightly hoarse baritone, natural and grounded like a film actor, not a narrator. He shouts in alarm, urgent, desperate to help, voice cracking.",
+  "mal": 1,
+  "laenge": 150
+ },
+ {
+  "id": "sb_3d_k",
+  "t": "Es kennt meinen Namen.",
+  "klon": "roh/david_fluestert_2.flac",
+  "kt": "Mach kein Licht. Es steht genau hinter dir.",
+  "mal": 2
+ },
+ {
+  "id": "sb_3d_e",
+  "t": "Es kennt meinen Namen.",
+  "wie": "A German man in his mid-thirties, native German speaker, deep and slightly hoarse baritone, natural and grounded like a film actor, not a narrator. He whispers in cold terror, slowly, almost no voice.",
+  "mal": 1,
+  "laenge": 150
+ },
+ {
+  "id": "sb_1a_k",
+  "t": "Du hast im dritten Bett geschlafen.",
+  "klon": "roh/alte_frau_1.flac",
+  "kt": "Iss, mein Junge. Es ist noch warm. Frag nicht, wer es war.",
+  "mal": 2
+ },
+ {
+  "id": "sb_1a_e",
+  "t": "Du hast im dritten Bett geschlafen.",
+  "wie": "A very old woman, native German speaker, thin, creaky, sweet and motherly on the surface, unsettling. She says it lightly, smiling, slow, as if it were nothing.",
+  "mal": 2,
+  "laenge": 150
+ },
+ {
+  "id": "sb_1c_k",
+  "t": "Frei nicht, mein Junge. Nur still.",
+  "klon": "roh/alte_frau_1.flac",
+  "kt": "Iss, mein Junge. Es ist noch warm. Frag nicht, wer es war.",
+  "mal": 2
+ },
+ {
+  "id": "sb_1c_e",
+  "t": "Frei nicht, mein Junge. Nur still.",
+  "wie": "A very old woman, native German speaker, thin, creaky, sweet and motherly on the surface, unsettling. She chuckles softly, tender, almost a whisper.",
+  "mal": 2,
+  "laenge": 150
+ },
+ {
+  "id": "sb_1e_k",
+  "t": "Dann mag es dich. Leg dich heute näher ran, es friert.",
+  "klon": "roh/alte_frau_1.flac",
+  "kt": "Iss, mein Junge. Es ist noch warm. Frag nicht, wer es war.",
+  "mal": 2
+ },
+ {
+  "id": "sb_1e_e",
+  "t": "Dann mag es dich. Leg dich heute näher ran, es friert.",
+  "wie": "A very old woman, native German speaker, thin, creaky, sweet and motherly on the surface, unsettling. She is delighted and warm, speaking in a low confiding whisper.",
+  "mal": 2,
+  "laenge": 150
+ },
+ {
+  "id": "sb_2b_k",
+  "t": "Hat er die Stiefel an? Er friert doch so an den Füßen.",
+  "klon": "roh/alte_frau_1.flac",
+  "kt": "Iss, mein Junge. Es ist noch warm. Frag nicht, wer es war.",
+  "mal": 2
+ },
+ {
+  "id": "sb_2b_e",
+  "t": "Hat er die Stiefel an? Er friert doch so an den Füßen.",
+  "wie": "A very old woman, native German speaker, thin, creaky, sweet and motherly on the surface, unsettling. She refuses to understand, bright and busy, too cheerful, her voice trembles underneath.",
+  "mal": 2,
+  "laenge": 150
+ },
+ {
+  "id": "sb_2d_k",
+  "t": "Du lügst schlecht. Sie stehen hier. Hinter der Tür.",
+  "klon": "roh/alte_frau_1.flac",
+  "kt": "Iss, mein Junge. Es ist noch warm. Frag nicht, wer es war.",
+  "mal": 2
+ },
+ {
+  "id": "sb_2d_e",
+  "t": "Du lügst schlecht. Sie stehen hier. Hinter der Tür.",
+  "wie": "A very old woman, native German speaker, thin, creaky, sweet and motherly on the surface, unsettling. Her voice breaks, grief comes through, long pauses, close to tears.",
+  "mal": 2,
+  "laenge": 150
+ },
+ {
+  "id": "sb_2e_k",
+  "t": "Setz dich. Ich habe für zwei gekocht.",
+  "klon": "roh/alte_frau_1.flac",
+  "kt": "Iss, mein Junge. Es ist noch warm. Frag nicht, wer es war.",
+  "mal": 2
+ },
+ {
+  "id": "sb_2e_e",
+  "t": "Setz dich. Ich habe für zwei gekocht.",
+  "wie": "A very old woman, native German speaker, thin, creaky, sweet and motherly on the surface, unsettling. She collects herself, exhausted, very quiet and kind, crying softly.",
+  "mal": 2,
+  "laenge": 150
+ },
+ {
+  "id": "sb_3a_k",
+  "t": "Mach die Klappe zu! Zu, sag ich!",
+  "klon": "roh/alte_frau_1.flac",
+  "kt": "Iss, mein Junge. Es ist noch warm. Frag nicht, wer es war.",
+  "mal": 2
+ },
+ {
+  "id": "sb_3a_e",
+  "t": "Mach die Klappe zu! Zu, sag ich!",
+  "wie": "A very old woman, native German speaker, thin, creaky, sweet and motherly on the surface, unsettling. She screams in panic, shrill, hoarse, commanding.",
+  "mal": 2,
+  "laenge": 150
+ },
+ {
+  "id": "sb_3c_k",
+  "t": "Das ruft jede Nacht. Wer runtergeht, ruft ab morgen mit.",
+  "klon": "roh/alte_frau_1.flac",
+  "kt": "Iss, mein Junge. Es ist noch warm. Frag nicht, wer es war.",
+  "mal": 2
+ },
+ {
+  "id": "sb_3c_e",
+  "t": "Das ruft jede Nacht. Wer runtergeht, ruft ab morgen mit.",
+  "wie": "A very old woman, native German speaker, thin, creaky, sweet and motherly on the surface, unsettling. Suddenly completely calm, matter-of-fact, slow and cold.",
+  "mal": 2,
+  "laenge": 150
+ },
+ {
+  "id": "sb_3e_k",
+  "t": "Meinen auch. Iss, sonst wird es kalt.",
+  "klon": "roh/alte_frau_1.flac",
+  "kt": "Iss, mein Junge. Es ist noch warm. Frag nicht, wer es war.",
+  "mal": 2
+ },
+ {
+  "id": "sb_3e_e",
+  "t": "Meinen auch. Iss, sonst wird es kalt.",
+  "wie": "A very old woman, native German speaker, thin, creaky, sweet and motherly on the surface, unsettling. Sweet and motherly again, smiling, soft.",
+  "mal": 2,
+  "laenge": 150
+ }
+]
