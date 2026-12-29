@@ -1,0 +1,23 @@
+name: Privat
+# Ein Bild, das niemand im Projekt sehen soll: Der Rechner macht sich einen Einmalschlüssel, bekommt das Bild verschlüsselt, schickt es an die Vorführseite und legt das Modell verschlüsselt ab. Nichts davon steht lesbar im Projekt.
+on:
+  push:
+    branches: [main]
+    paths: ['auftrag_privat/**']
+permissions:
+  contents: write
+concurrency:
+  group: privat
+jobs:
+  holen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet gradio_client cryptography
+      - run: |
+          git config user.name "Modelle von Hades"; git config user.email "modelle@users.noreply.github.com"
+          python werkzeug/privat.py

@@ -1,0 +1,11 @@
+{
+ "seite": "Upsampler/trellis-2",
+ "name": "/image_to_glb",
+ "kw": {
+  "seed": 42,
+  "resolution": "1024",
+  "decimation_target": 200000,
+  "texture_size": 2048
+ },
+ "zeit": 1798525215
+}
