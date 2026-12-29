@@ -1,0 +1,33 @@
+name: Modelle aus Bildern
+on:
+  push:
+    branches: [main]
+    paths: ['auftrag3d/**']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  liste:
+    runs-on: ubuntu-latest
+    outputs:
+      l: ${{ steps.a.outputs.l }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - id: a
+        run: echo "l=$(python3 -c 'import json; print(json.dumps(json.load(open("auftrag3d/auftrag.json"))))')" >> "$GITHUB_OUTPUT"
+  modell:
+    needs: liste
+    strategy:
+      fail-fast: false
+      matrix:
+        m: ${{ fromJson(needs.liste.outputs.l) }}
+    permissions:
+      contents: write
+    uses: ./.github/workflows/modell_eins.yml
+    with:
+      id: ${{ matrix.m.id }}
+      programm: ${{ matrix.m.programm }}
+      gewichte: ${{ matrix.m.gewichte }}
+      args: ${{ matrix.m.args }}

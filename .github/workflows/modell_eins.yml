@@ -1,0 +1,78 @@
+name: Ein Modell
+# Ein Bild (oder vier Ansichten) wird ein 3D-Modell. Rechnet ohne Grafikkarte. Das fremde Programm läuft ohne Schreibrecht, erst der zweite Schritt legt das Ergebnis im Zweig modelle3d ab.
+on:
+  workflow_call:
+    inputs:
+      id: { required: true, type: string }
+      programm: { required: true, type: string }
+      gewichte: { required: true, type: string }
+      args: { required: true, type: string }
+permissions:
+  contents: read
+jobs:
+  rechnen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Platz und Rechner
+        run: |
+          mkdir -p raus models
+          sudo rm -r /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL || true
+          { df -h /; free -g; lscpu | head -24; } | tee raus/rechner.txt
+      - name: Programm bauen
+        env:
+          PROGRAMM: ${{ inputs.programm }}
+        run: |
+          sudo apt-get install -y ninja-build > /dev/null
+          git clone --quiet --depth 1 --recurse-submodules --shallow-submodules "https://github.com/$PROGRAMM" prog
+          cd prog; git rev-parse HEAD | tee ../raus/stand.txt
+          cmake -B build -G Ninja -DCMAKE_BUILD_TYPE=Release > ../raus/bauen.txt 2>&1 || { tail -40 ../raus/bauen.txt; exit 1; }
+          cmake --build build -j4 >> ../raus/bauen.txt 2>&1 || { tail -60 ../raus/bauen.txt; exit 1; }
+          tail -3 ../raus/bauen.txt; ls -la build | head -40
+          (find build -name trellis-cli -type f | head -1 | xargs -I{} sh -c '{} --help' ) > ../raus/hilfe.txt 2>&1 || true
+      - name: Gewichte holen
+        env:
+          GEWICHTE: ${{ inputs.gewichte }}
+        run: python3 werkzeug/gewichte.py $GEWICHTE 2>&1 | tee raus/gewichte.txt
+      - name: Rechnen
+        env:
+          ARGS: ${{ inputs.args }}
+          ID: ${{ inputs.id }}
+        run: |
+          P=$(find prog/build -name trellis-cli -type f | head -1)
+          date +%s > raus/anfang.txt
+          /usr/bin/time -v timeout 20400 $P $ARGS "raus/$ID.glb" > raus/lauf.txt 2>&1; echo "ende $?" | tee -a raus/lauf.txt
+          date +%s > raus/schluss.txt; tail -30 raus/lauf.txt; ls -la raus
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: modell-${{ inputs.id }}
+          path: raus
+          retention-days: 5
+  ablegen:
+    needs: rechnen
+    if: always()
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: modelle3d
+      - uses: actions/download-artifact@v4
+        with:
+          name: modell-${{ inputs.id }}
+          path: neu
+      - name: Ablegen
+        env:
+          ID: ${{ inputs.id }}
+        run: |
+          mkdir -p "modelle/$ID"; find neu -maxdepth 1 -type f \( -name '*.glb' -o -name '*.txt' \) -size -95M -exec cp {} "modelle/$ID/" \;
+          git config user.name "Modelle von Hades"; git config user.email "modelle@users.noreply.github.com"
+          git add modelle; git diff --cached --quiet || git commit -m "Modell $ID"
+          for i in $(seq 1 12); do git pull --rebase && git push && break; sleep $((RANDOM % 7 + 2)); done
