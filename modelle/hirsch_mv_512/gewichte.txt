@@ -1,0 +1,54 @@
+ilintar/trellis2-gguf .gitattributes 0 MB
+ilintar/trellis2-gguf README.md 0 MB
+ilintar/trellis2-gguf birefnet.gguf 883 MB
+ilintar/trellis2-gguf dinov3.gguf 607 MB
+ilintar/trellis2-gguf q4/birefnet.gguf 883 MB
+ilintar/trellis2-gguf q4/dinov3.gguf 173 MB
+ilintar/trellis2-gguf q4/shape_dec.gguf 845 MB
+ilintar/trellis2-gguf q4/shape_flow_1024.gguf 731 MB
+ilintar/trellis2-gguf q4/shape_flow_512.gguf 731 MB
+ilintar/trellis2-gguf q4/ss_dec.gguf 147 MB
+ilintar/trellis2-gguf q4/ss_flow.gguf 730 MB
+ilintar/trellis2-gguf q4/tex_dec.gguf 845 MB
+ilintar/trellis2-gguf q4/tex_flow_1024.gguf 731 MB
+ilintar/trellis2-gguf q4/tex_flow_512.gguf 731 MB
+ilintar/trellis2-gguf q8/birefnet.gguf 883 MB
+ilintar/trellis2-gguf q8/dinov3.gguf 324 MB
+ilintar/trellis2-gguf q8/shape_dec.gguf 881 MB
+ilintar/trellis2-gguf q8/shape_flow_1024.gguf 1376 MB
+ilintar/trellis2-gguf q8/shape_flow_512.gguf 1376 MB
+ilintar/trellis2-gguf q8/ss_dec.gguf 147 MB
+ilintar/trellis2-gguf q8/ss_flow.gguf 1376 MB
+ilintar/trellis2-gguf q8/tex_dec.gguf 881 MB
+ilintar/trellis2-gguf q8/tex_flow_1024.gguf 1376 MB
+ilintar/trellis2-gguf q8/tex_flow_512.gguf 1376 MB
+ilintar/trellis2-gguf shape_dec.gguf 949 MB
+ilintar/trellis2-gguf shape_enc.gguf 709 MB
+ilintar/trellis2-gguf shape_flow_1024.gguf 2587 MB
+ilintar/trellis2-gguf shape_flow_512.gguf 2587 MB
+ilintar/trellis2-gguf ss_dec.gguf 147 MB
+ilintar/trellis2-gguf ss_flow.gguf 2586 MB
+ilintar/trellis2-gguf tex_dec.gguf 949 MB
+ilintar/trellis2-gguf tex_flow_1024.gguf 2587 MB
+ilintar/trellis2-gguf tex_flow_512.gguf 2587 MB
+geholt ilintar/trellis2-gguf q8/dinov3.gguf 323657920
+geholt ilintar/trellis2-gguf q8/ss_flow.gguf 1376059040
+geholt ilintar/trellis2-gguf q8/ss_dec.gguf 147379392
+geholt ilintar/trellis2-gguf q8/shape_flow_512.gguf 1376125952
+geholt ilintar/trellis2-gguf q8/shape_dec.gguf 881361568
+geholt ilintar/trellis2-gguf q8/tex_dec.gguf 881344576
+geholt ilintar/trellis2-gguf q8/birefnet.gguf 882749024
+geholt ilintar/trellis2-gguf q8/tex_flow_512.gguf 1376178176
+total 7075104
+drwxr-xr-x  2 runner runner       4096 Dec 29 06:22 .
+drwxr-xr-x 15 runner runner       4096 Dec 29 06:21 ..
+-rw-r--r--  1 runner runner  882749024 Dec 29 06:22 birefnet.gguf
+-rw-r--r--  1 runner runner  323657920 Dec 29 06:22 dinov3.gguf
+-rw-r--r--  1 runner runner  881361568 Dec 29 06:22 shape_dec.gguf
+-rw-r--r--  1 runner runner 1376125952 Dec 29 06:22 shape_flow_512.gguf
+-rw-r--r--  1 runner runner  147379392 Dec 29 06:22 ss_dec.gguf
+-rw-r--r--  1 runner runner 1376059040 Dec 29 06:22 ss_flow.gguf
+-rw-r--r--  1 runner runner  881344576 Dec 29 06:22 tex_dec.gguf
+-rw-r--r--  1 runner runner 1376178176 Dec 29 06:22 tex_flow_512.gguf
+/dev/root       145G   47G   98G  33% /
+
