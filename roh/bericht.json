@@ -3,94 +3,142 @@
  "kerne": 4,
  "torch": "2.16.0+cpu",
  "zeilen": {
-  "david_ruhig_1": {
-   "ton": 4.0,
-   "zeit": 37.3
+  "l_treffer_1": {
+   "ton": 3.68,
+   "zeit": 21.3
   },
-  "david_ruhig_2": {
-   "ton": 7.36,
-   "zeit": 66.7
+  "l_treffer_2": {
+   "ton": 1.6,
+   "zeit": 9.8
   },
-  "david_fluestert_1": {
-   "ton": 3.28,
-   "zeit": 30.2
+  "l_schwer_1": {
+   "ton": 11.68,
+   "zeit": 68.2
   },
-  "david_fluestert_2": {
-   "ton": 4.08,
-   "zeit": 37.3
-  },
-  "david_schreit_1": {
-   "ton": 3.92,
-   "zeit": 37.0
-  },
-  "david_schreit_2": {
+  "l_schwer_2": {
    "ton": 3.6,
-   "zeit": 33.6
+   "zeit": 21.6
   },
-  "david_trauert_1": {
-   "ton": 4.32,
-   "zeit": 40.5
+  "l_sterben_1": {
+   "ton": 7.12,
+   "zeit": 41.1
   },
-  "david_trauert_2": {
-   "ton": 5.84,
-   "zeit": 53.9
+  "l_sterben_2": {
+   "ton": 6.4,
+   "zeit": 38.1
   },
-  "david_krypta_1": {
-   "ton": 3.04,
-   "zeit": 29.0
-  },
-  "david_krypta_2": {
+  "l_roecheln_1": {
    "ton": 6.32,
-   "zeit": 60.2
+   "zeit": 36.7
   },
-  "geist_1": {
-   "ton": 6.48,
-   "zeit": 62.5
+  "l_roecheln_2": {
+   "ton": 7.52,
+   "zeit": 44.0
   },
-  "geist_2": {
+  "l_weinen_1": {
+   "ton": 40.88,
+   "zeit": 243.5
+  },
+  "l_weinen_2": {
    "ton": 4.24,
-   "zeit": 40.6
+   "zeit": 25.6
   },
-  "zombie_1": {
-   "ton": 11.84,
-   "zeit": 110.5
+  "l_lachen_1": {
+   "ton": 10.8,
+   "zeit": 63.6
   },
-  "zombie_2": {
-   "ton": 3.76,
-   "zeit": 34.8
+  "l_lachen_2": {
+   "ton": 7.04,
+   "zeit": 41.7
   },
-  "daemon_1": {
-   "ton": 6.24,
-   "zeit": 57.3
+  "l_husten_1": {
+   "ton": 6.08,
+   "zeit": 36.5
   },
-  "daemon_2": {
-   "ton": 7.6,
-   "zeit": 69.7
+  "l_husten_2": {
+   "ton": 4.4,
+   "zeit": 26.1
   },
-  "alte_frau_1": {
-   "ton": 5.2,
-   "zeit": 47.7
+  "l_keuchen_1": {
+   "ton": 15.84,
+   "zeit": 93.0
   },
-  "alte_frau_2": {
-   "ton": 8.16,
-   "zeit": 74.2
+  "l_keuchen_2": {
+   "ton": 10.88,
+   "zeit": 64.3
   },
-  "soldat_1": {
+  "l_schrei_1": {
+   "ton": 8.72,
+   "zeit": 51.5
+  },
+  "l_schrei_2": {
+   "ton": 3.92,
+   "zeit": 23.0
+  },
+  "l_stoehnen_1": {
+   "ton": 13.52,
+   "zeit": 80.6
+  },
+  "l_stoehnen_2": {
    "ton": 6.0,
-   "zeit": 54.9
+   "zeit": 35.9
   },
-  "erzaehler_1": {
-   "ton": 6.16,
-   "zeit": 56.6
+  "l_bruellen_1": {
+   "ton": 6.96,
+   "zeit": 41.8
   },
-  "irrer_1": {
-   "ton": 7.84,
-   "zeit": 71.9
+  "l_bruellen_2": {
+   "ton": 4.0,
+   "zeit": 23.8
   },
-  "irrer_2": {
-   "ton": 7.76,
-   "zeit": 71.3
+  "l_klagen_1": {
+   "ton": 7.52,
+   "zeit": 45.0
+  },
+  "l_klagen_2": {
+   "ton": 7.6,
+   "zeit": 45.7
+  },
+  "l_beten_1": {
+   "ton": 5.2,
+   "zeit": 31.0
+  },
+  "l_beten_2": {
+   "ton": 5.04,
+   "zeit": 29.9
+  },
+  "v_magd_1": {
+   "ton": 4.32,
+   "zeit": 25.5
+  },
+  "v_wirt_1": {
+   "ton": 4.88,
+   "zeit": 29.3
+  },
+  "v_fischer_1": {
+   "ton": 7.12,
+   "zeit": 42.1
+  },
+  "v_dame_1": {
+   "ton": 4.88,
+   "zeit": 28.8
+  },
+  "v_schmied_1": {
+   "ton": 4.24,
+   "zeit": 25.5
+  },
+  "v_schreiber_1": {
+   "ton": 4.56,
+   "zeit": 27.6
+  },
+  "v_nonne_1": {
+   "ton": 5.68,
+   "zeit": 34.0
+  },
+  "v_soeldner_1": {
+   "ton": 6.08,
+   "zeit": 37.0
   }
  },
- "laden": 39
+ "laden": 38
 }
