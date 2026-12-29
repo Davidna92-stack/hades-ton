@@ -3,10 +3,14 @@
  "kerne": 4,
  "torch": "2.16.0+cpu",
  "zeilen": {
-  "kv_hungrig3_3": {
-   "ton": 9.36,
-   "zeit": 80.0
+  "kx_892acd25_1": {
+   "ton": 2.64,
+   "zeit": 36.1
+  },
+  "kx_2bbf921d_1": {
+   "ton": 3.68,
+   "zeit": 49.8
   }
  },
- "laden_entwurf": 21
+ "laden_klon": 24
 }
