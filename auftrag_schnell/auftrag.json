@@ -1,2 +1,1 @@
-[{"id": "hirsch_trellis2", "seite": "microsoft/TRELLIS.2", "schritte": [{"name": "/start_session"}, {"name": "/generate_glb", "kw": {"image": "bild:bilder3d/hirsch_1.png", "seed": 42, "resolution": "1024"}, "behalten": 1}]},
- {"id": "suche", "art": "suche", "worte": ["pixal3d", "trellis.2", "trellis2"]}]
+[{"id": "z1", "seite": "vpyr/pixal3d-multiview-glb", "art": "zeig"}, {"id": "z2", "seite": "hugging-apps/trellis-2-turbo", "art": "zeig"}, {"id": "z3", "seite": "Upsampler/trellis-2", "art": "zeig"}, {"id": "z4", "seite": "cpuai/TRELLIS-2", "art": "zeig"}, {"id": "z5", "seite": "victor/pixal3d-studio", "art": "zeig"}, {"id": "z6", "seite": "douccana/Pixal3D", "art": "zeig"}, {"id": "z7", "seite": "prithivMLmods/TRELLIS.2-Text-to-3D", "art": "zeig"}]
