@@ -1,0 +1,74 @@
+[
+ {
+  "id": "david_ruhig",
+  "t": "Deine Leute sind lange tot, Majestät. Alle elf.",
+  "wie": "A German man in his mid-thirties, native German speaker, deep and slightly hoarse baritone, natural and grounded like a film actor, not a narrator. He is tired and serious, speaks quietly and slowly, close to the microphone, with restrained pity.",
+  "mal": 2
+ },
+ {
+  "id": "david_fluestert",
+  "t": "Mach kein Licht. Es steht genau hinter dir.",
+  "wie": "A German man in his mid-thirties, native German speaker, deep and slightly hoarse baritone, natural and grounded like a film actor, not a narrator. He whispers in terror, breathless, almost no voice, trembling, trying not to be heard.",
+  "mal": 2
+ },
+ {
+  "id": "david_schreit",
+  "t": "Lauf! Dreh dich nicht um! Lauf!",
+  "wie": "A German man in his mid-thirties, native German speaker, deep and slightly hoarse baritone, natural and grounded like a film actor, not a narrator. He screams in panic at the top of his lungs across a burning street, voice cracking.",
+  "mal": 2
+ },
+ {
+  "id": "david_trauert",
+  "t": "Ich habe ihn zugedeckt. Er sah aus, als würde er nur schlafen.",
+  "wie": "A German man in his mid-thirties, native German speaker, deep and slightly hoarse baritone, natural and grounded like a film actor, not a narrator. He fights back tears, voice breaking, long pauses, exhausted grief.",
+  "mal": 2
+ },
+ {
+  "id": "david_krypta",
+  "t": "Ist da jemand? Antworte mir.",
+  "wie": "A German man in his mid-thirties, native German speaker, deep and slightly hoarse baritone, natural and grounded like a film actor, not a narrator. He calls out cautiously into the dark, tense, listening, with a long pause between the sentences.",
+  "mal": 2
+ },
+ {
+  "id": "geist",
+  "t": "Du hast mich hier unten vergessen. Es ist so kalt unter dem Stein.",
+  "wie": "A dead young woman, native German speaker, very soft and airy, breathy, slow, distant and sorrowful, no warmth in the voice, eerie calm.",
+  "mal": 2
+ },
+ {
+  "id": "zombie",
+  "t": "Hunger. Gib mir dein Gesicht.",
+  "wie": "A rotting dead man, native German speaker, extremely low, guttural, wet rattling throat, slurred, groaning, painfully slow, each word dragged out of the lungs.",
+  "mal": 2
+ },
+ {
+  "id": "daemon",
+  "t": "Knie nieder, kleiner Dieb. Deine Knochen kennen mich schon.",
+  "wie": "An ancient demon, native German speaker, enormous deep bass voice, gravelly, slow, amused and cruel, savouring every word.",
+  "mal": 2
+ },
+ {
+  "id": "alte_frau",
+  "t": "Iss, mein Junge. Es ist noch warm. Frag nicht, wer es war.",
+  "wie": "A very old woman, native German speaker, thin, creaky, sweet and motherly on the surface, unsettling, smiling while she speaks.",
+  "mal": 2
+ },
+ {
+  "id": "soldat",
+  "t": "Zurück in die Reihe! Heute stirbt hier keiner ohne Befehl!",
+  "wie": "A battle-hardened sergeant, native German speaker, around fifty, barking orders at full volume, furious, hoarse from shouting.",
+  "mal": 1
+ },
+ {
+  "id": "erzaehler",
+  "t": "In jener Nacht läuteten die Glocken, obwohl niemand am Seil zog.",
+  "wie": "An elderly male storyteller, native German speaker, warm dark voice, slow, intimate, ominous, like telling a horror story by the fire.",
+  "mal": 1
+ },
+ {
+  "id": "irrer",
+  "t": "Sie haben mir die Zunge genommen. Und trotzdem rede ich! Hörst du mich lachen?",
+  "wie": "A madman, native German speaker, high and unstable male voice, giggling, swinging between whisper and shriek, laughing and sobbing.",
+  "mal": 2
+ }
+]
